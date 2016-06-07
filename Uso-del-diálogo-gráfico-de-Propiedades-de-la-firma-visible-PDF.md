@@ -1,0 +1,47 @@
+Este interfaz permite configurar las siguientes propiedades para la firma visible:
+
+* Texto a incluir en la firma.
+* Formato del texto, en el que se pueden configurar los siguientes atributos del texto:
+* * Fuente.
+* * Tamaño.
+* * Color.
+* * Estilo.
+* Incluir imagen.
+
+(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelpdfpreview.png)
+
+El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedaran las propiedades elegidas en el fragmento de Pdf seleccionado anteriormente.
+
+Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa.
+
+(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelprev.png)
+
+La segunda sección contiene los atributos del texto que podemos seleccionar.
+
+(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelfont.png)
+
+La tercera sección está compuesta por un área para introducir el texto que se desee incluir en la firma.
+
+Este texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
+
+**$$SUBJECTCN$$**
+
+Nombre común (CN, Common Name) dentro del X.500 Principal del titular del certificado de firma.
+
+**$$ISSUERCN$$**
+
+Nombre común (CN, Common Name) dentro del X.500 Principal del emisor del certificado de firma.
+
+**$$CERTSERIAL$$**
+
+Número de serie del certificado de firma.
+
+**$$SIGNDATE=PATRÓN$$**
+
+Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
+
+Así, por ejemplo, el texto “Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.” resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es Juan Ejemplo Español y que la firma se realiza el 04/01/2016.
+
+Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
+
+(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/paneltexto.png)
