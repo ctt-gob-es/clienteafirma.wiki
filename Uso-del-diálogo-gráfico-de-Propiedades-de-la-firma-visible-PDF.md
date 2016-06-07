@@ -2,10 +2,10 @@ Este interfaz permite configurar las siguientes propiedades para la firma visibl
 
 * Texto a incluir en la firma.
 * Formato del texto, en el que se pueden configurar los siguientes atributos del texto:
-* * Fuente.
-* * Tamaño.
-* * Color.
-* * Estilo.
+ * Fuente.
+ * Tamaño.
+ * Color.
+ * Estilo.
 * Incluir imagen.
 
 ![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelpdfpreev.png)
@@ -13,11 +13,14 @@ Este interfaz permite configurar las siguientes propiedades para la firma visibl
 El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedaran las propiedades elegidas en el fragmento de Pdf seleccionado anteriormente.
 
 Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa.
+Para quitar una imagen incluida, se debe hacer click derecho sobre la vista previa (en caso de hacer click derecho sin que se haya incluido ninguna imagen permitirá incluir en lugar de quitar).
 
 ![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelprev.png)
+
 La segunda sección contiene los atributos del texto que podemos seleccionar.
 
 ![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelfont.png)
+
 La tercera sección está compuesta por un área para introducir el texto que se desee incluir en la firma.
 
 Este texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
