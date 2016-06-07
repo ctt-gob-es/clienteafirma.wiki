@@ -8,18 +8,16 @@ Este interfaz permite configurar las siguientes propiedades para la firma visibl
 * * Estilo.
 * Incluir imagen.
 
-(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelpdfpreview.png)
+![]((https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelpdfpreview.png))
 
 El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedaran las propiedades elegidas en el fragmento de Pdf seleccionado anteriormente.
 
 Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa.
 
-(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelprev.png)
-
+![]((https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelprev.png))
 La segunda sección contiene los atributos del texto que podemos seleccionar.
 
-(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelfont.png)
-
+![]((https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelfont.png))
 La tercera sección está compuesta por un área para introducir el texto que se desee incluir en la firma.
 
 Este texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
@@ -44,4 +42,4 @@ Así, por ejemplo, el texto “Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/M
 
 Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
 
-(https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/paneltexto.png)
+![]((https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/paneltexto.png))
