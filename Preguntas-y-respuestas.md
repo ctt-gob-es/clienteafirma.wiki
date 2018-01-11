@@ -7,4 +7,4 @@
 ## Tarjetas inteligentes
 * [General](/ctt-gob-es/clienteafirma/wiki/Tarjetas:-General)
 * [DNI Electrónico](/ctt-gob-es/clienteafirma/wiki/Tarjetas:-DNI-Electr%C3%B3nico)
-* [FNMT/CERES](/ctt-gob-es/clienteafirma/wiki/Tarjetas:-CERES)
+* [FNMT CERES y tarjetas de empleado público](/ctt-gob-es/clienteafirma/wiki/Tarjetas:-CERES)
