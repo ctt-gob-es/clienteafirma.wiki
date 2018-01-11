@@ -1,6 +1,6 @@
-# Tarjetas FNMT CERES
+# Tarjetas FNMT CERES / Empleado Público
 
-El Cliente @firma utiliza la biblioteca JMulticard para hacer uso de las tarjetas CERES. El Cliente @firma sólo hará uso de los controladores de la tarjeta instalados en el sistema en caso de que se produzca un error durante la carga de la biblioteca, no pueda identificar la tarjeta CERES insertada o se cancele alguno de sus diálogos. En esos casos, se utilizará el controlador CSP o PKCS#11 de la tarjeta según acceda el Cliente al almacén de Windows o al de Mozilla, respectivamente.
+El Cliente @firma utiliza la biblioteca JMulticard para hacer uso de las tarjetas CERES de la FNMT, incluyendo las tarjetas de empleado público. El Cliente @firma sólo hará uso de los controladores de la tarjeta instalados en el sistema en caso de que se produzca un error durante la carga de la biblioteca, no pueda identificar la tarjeta CERES insertada o se cancele alguno de sus diálogos. En esos casos, se utilizará el controlador CSP o PKCS#11 de la tarjeta según acceda el Cliente al almacén de Windows o al de Mozilla, respectivamente.
 
 Se han detectado diversos problemas relacionados con el uso del controlador oficial de FNMT.
 
@@ -20,11 +20,11 @@ Si no aparecen los certificados de su tarjeta en el diálogo de selección cuand
 
 - Durante el trámite no se ha extraído en ningún momento la tarjeta o se ha forzado a la recarga del almacén mediante el botón actualizar del diálogo de selección de certificados.
 
-## Error en la firma con tarjetas de la FNMT desde Firefox
+## Error en la firma con tarjetas CERES desde Firefox
 
-Debido a un problema de compatibilidad con el controlador PKCS#11 de las tarjetas de la FNMT, se sabe que en determinados casos la firma con los certificados de tarjetas produce un error. Este caso es común en las firmas posteriores a la primera con AutoFirma (comunicación con sockets). También ocurre que si se realizan firmas consecutivas de forma inmediata, todas suelen terminar correctamente, mientras que si existe al menos una pequeña espera entre ellas, el controlador no es capaz de acceder a las claves y falla la operación de firma.
+Debido a un problema de compatibilidad con el controlador PKCS#11 de las tarjetas CERES (incluyendo las de empleado público), se sabe que en determinados casos la firma con los certificados de tarjetas produce un error. Este caso es común en las firmas posteriores a la primera con AutoFirma (comunicación con sockets). También ocurre que si se realizan firmas consecutivas de forma inmediata, todas suelen terminar correctamente, mientras que si existe al menos una pequeña espera entre ellas, el controlador no es capaz de acceder a las claves y falla la operación de firma.
 
-Este problema carece de solución actualmente. Se recomienda al usuario que al hacer uso de las tarjetas de la FNMT utilice los navegadores Chrome, Internet Explorer o Edge.
+Este problema carece de solución actualmente. Se recomienda al usuario que al hacer uso de las tarjetas de la FNMT utilice los navegadores Chrome, Internet Explorer o Edge. En caso de necesitar o preferir el uso de Firefox, se recomienda instalar la versión de AutoFirma de 32 bits para minimizar el el problema.
 
 ## Multiples solicitudes de PIN en diversas operaciones de firma
 
