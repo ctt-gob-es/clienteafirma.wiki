@@ -6,7 +6,7 @@ Este diálogo tiene el siguiente aspecto, con sus distintas partes numeradas:
 
 Estas partes del diálogo son:
 1. **Botón de refresco**: Recarga los certificados del almacén actual. Muy útil cuando se inserta una tarjeta inteligente tras la carga del aplicativo y queremos que el diálogo refleje este cambio. También puede usarse la tecla F5 refrescar el diálogo.
-2. **Botón de cambio de almacén de certificados**: Si no queremos usar el almacén de certificados por defecto, podemos aquí seleccionar otro almacén de certificados, soportándose los formatos PKCS#12/PFX y Java, seleccionando el fichero de almacén en disco. A partir de la versión 1.7 también se soportará PKCS#11, seleccionando la biblioteca dinámica (.dll, .so, etc.) correspondiente. Si no aparece este botón o aparece desactivado, es posible que la aplicación web haya restringido que sólo se puede usar el almacén cargado actualmente.
+2. **Botón de cambio de almacén de certificados**: Si no queremos usar el almacén de certificados por defecto, podemos aquí seleccionar otro almacén de certificados, soportándose los formatos PKCS#12/PFX y Java, seleccionando el fichero de almacén en disco. Si no aparece este botón o aparece desactivado, es posible que la aplicación web haya restringido que sólo se puede usar el almacén cargado actualmente. A partir de la versión 1.7 también se soportará PKCS#11, seleccionando la biblioteca dinámica (.dll, .so, etc.) correspondiente.
 3. **Botón de ayuda**: Abre el navegador Web con esta misma página de ayuda.
 4. **Línea de certificado**: Por cada certificado disponible para firmar, se muestra una línea con sus detalles.
 
