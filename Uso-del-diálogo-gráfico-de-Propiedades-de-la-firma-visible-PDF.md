@@ -1,6 +1,7 @@
 Este interfaz permite configurar las siguientes propiedades para la firma visible:
 
 * Texto a incluir en la firma.
+* Rotación del texto.
 * Formato del texto, en el que se pueden configurar los siguientes atributos del texto:
  * Fuente.
  * Tamaño.
@@ -10,20 +11,21 @@ Este interfaz permite configurar las siguientes propiedades para la firma visibl
 
 ![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelpdfpreev.png)
 
-El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedaran las propiedades elegidas en el fragmento de Pdf seleccionado anteriormente.
+El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedarán las propiedades elegidas en el área seleccionada anteriormente del documento.
 
-Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa.
+Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa
+o a través del diálogo de selección accesible mediante el botón "Examinar".
 Para quitar una imagen incluida, se debe hacer click derecho sobre la vista previa (en caso de hacer click derecho sin que se haya incluido ninguna imagen permitirá incluir en lugar de quitar).
 
 ![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelprev.png)
 
-La segunda sección contiene los atributos del texto que podemos seleccionar.
+La segunda sección contiene el área para introducir el texto que se desee incluir en la firma y las propiedades configurables del texto.
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelfont.png)
+![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/conffirmapdf.png)
 
-La tercera sección está compuesta por un área para introducir el texto que se desee incluir en la firma.
+Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
 
-Este texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
+El texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
 
 **$$SUBJECTCN$$**
 
@@ -67,6 +69,6 @@ Información de contacto del firmante del PDF. Este valor podría no aparecerse 
 
 Así, por ejemplo, el texto “Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.” resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es Juan Ejemplo Español y que la firma se realiza el 04/01/2016.
 
-Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
+Las opciones de configuración del texto aplicarán a todo el texto y no a porciones concretas del mismo.
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/paneltexto.png)
+Si la casilla "Recordar configuración" está marcada, las opciones configuradas ya aparecerán establecidas en futuras operaciones de firma visible. 
