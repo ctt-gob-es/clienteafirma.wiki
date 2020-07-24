@@ -1,8 +1,8 @@
 Las aplicaciones iOS utilizan certificados electrónicos para firmar. Sin embargo, las aplicaciones de terceros no tienen permisos para acceder al almacén de claves del sistema, por lo que se deberán importar los certificados a la propia aplicación.
 
 La importación de certificados en el aplicación se puede realizar mediante dos mecanimos:
-* Importación de un certificado desde "Archivos" ("Files")
-* Importación de un certificado desde iTunes
+* [Importación de un certificado desde "Archivos" ("Files")](https://github.com/ctt-gob-es/clienteafirma/wiki/Importaci%C3%B3n-de-certificados-en-iOS/_edit#importaci%C3%B3n-de-un-certificado-desde-archivos-files)
+* [Importación de un certificado desde iTunes](https://github.com/ctt-gob-es/clienteafirma/wiki/Importaci%C3%B3n-de-certificados-en-iOS/_edit#importaci%C3%B3n-de-un-certificado-desde-itunes)
 
 ## Importación de un certificado desde "Archivos" ("Files")
 Para importar un certificado desde “Archivos” deberemos seguir los siguientes pasos:
