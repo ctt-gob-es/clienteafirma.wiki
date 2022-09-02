@@ -27,47 +27,26 @@ Este área tiene un texto por defecto al iniciar el diálogo que, si no es modif
 
 El texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
 
-**$$SUBJECTCN$$**
+* `$$SUBJECTCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del titular del certificado de firma.
+* `$$ISSUERCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del emisor del certificado de firma.
 
-Nombre común (CN, Common Name) dentro del X.500 Principal del titular del certificado de firma.
+* `$$CERTSERIAL$$`: Número de serie del certificado de firma.
 
-**$$ISSUERCN$$**
+* `$$SIGNDATE=PATRÓN$$`: Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
 
-Nombre común (CN, Common Name) dentro del X.500 Principal del emisor del certificado de firma.
+* `$$GIVENNAME$$`: Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
 
-**$$CERTSERIAL$$**
+* `$$SURNAME$$`: Apellidos del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
 
-Número de serie del certificado de firma.
+* `$$ORGANIZATION$$`: Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
 
-**$$SIGNDATE=PATRÓN$$**
+* `$$REASON$$`: Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
 
-Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
+* `$$LOCATION$$`: Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
 
-**$$GIVENNAME$$** (A partir de AutoFirma 1.6.4)
+* `$$CONTACT$$`: Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
 
-Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
-
-**$$SURNAME$$** (A partir de AutoFirma 1.6.4)
-
-Apellidos del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
-
-**$$ORGANIZATION$$** (A partir de AutoFirma 1.6.4)
-
-Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
-
-**$$REASON$$** (A partir de AutoFirma 1.6.4)
-
-Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía.
-
-**$$LOCATION$$** (A partir de AutoFirma 1.6.4)
-
-Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía.
-
-**$$CONTACT$$** (A partir de AutoFirma 1.6.4)
-
-Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía.
-
-Así, por ejemplo, el texto “Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.” resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es Juan Ejemplo Español y que la firma se realiza el 04/01/2016.
+Así, por ejemplo, el texto `Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.` resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es "Juan Ejemplo Español" y que la firma se realiza el "04/01/2016".
 
 Las opciones de configuración del texto aplicarán a todo el texto y no a porciones concretas del mismo.
 
