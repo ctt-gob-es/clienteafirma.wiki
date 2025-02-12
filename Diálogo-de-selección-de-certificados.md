@@ -1,4 +1,4 @@
-Las aplicaciones Cliente @firma comparte un diálogo de selección de certificados con una funcionalidad ampliada respecto al de Microsoft Windows 7, al que emula.
+Autofirma dispone de un diálogo de selección de certificados con una funcionalidad ampliada respecto al de Microsoft Windows 7, al que emula.
 Este diálogo tiene el siguiente aspecto, con sus distintas partes numeradas:
 
 ![Diálogo de selección](https://github.com/ctt-gob-es/clienteafirma/wiki/autofirma_images/dialogo_seleccion_marcado.png?raw=true "Diálogo de selección")
