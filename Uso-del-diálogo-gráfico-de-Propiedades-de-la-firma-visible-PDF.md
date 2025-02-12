@@ -9,7 +9,7 @@ Este interfaz permite configurar las siguientes propiedades para la firma visibl
  * Estilo.
 * Incluir imagen.
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/panelpdfpreev.png)
+![](https://github.com/ctt-gob-es/clienteafirma/blob/master/media/wiki/panelpdfpreev.png)
 
 El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedarán las propiedades elegidas en el área seleccionada anteriormente del documento.
 
