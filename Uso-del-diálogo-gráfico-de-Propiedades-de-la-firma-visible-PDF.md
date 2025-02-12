@@ -34,17 +34,25 @@ El texto puede incluir una serie de palabras clave que serán sustituidas por lo
 
 * `$$SIGNDATE=PATRÓN$$`: Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
 
-* `$$GIVENNAME$$`: Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
+* `$$GIVENNAME$$`: Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
 
 * `$$SURNAME$$`: Apellidos del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
 
-* `$$ORGANIZATION$$`: Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
+* `$$ORGANIZATION$$`: Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
 
-* `$$REASON$$`: Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
+* `$$REASON$$`: Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
 
-* `$$LOCATION$$`: Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
+* `$$LOCATION$$`: Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
 
-* `$$CONTACT$$`: Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en AutoFirma 1.6.4.
+* `$$CONTACT$$`: Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+
+* `$$PSEUDONYM$$`: Seudónimo del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+
+* `$$OU$$`: Unidad Organizativa (OU, Organization Unit) del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+
+* `$$OUS$$`: Unidades Organizativas del certificado, en el caso de que el certificado tenga información sobre una o más unidades organizativas. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+
+* `$$TITLE$$`: Información sobre el puesto o rol del titular del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
 
 Así, por ejemplo, el texto `Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.` resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es "Juan Ejemplo Español" y que la firma se realiza el "04/01/2016".
 
