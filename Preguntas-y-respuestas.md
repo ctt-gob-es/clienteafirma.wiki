@@ -1,5 +1,5 @@
 ## Autofirma
-* [Problemas en la instalación](/ctt-gob-es/clienteafirma/wiki/Autofirma:-Problemas-en-la-instalaci%C3%B3n)
+* [Problemas en la instalación](/ctt-gob-es/clienteafirma/wiki/Autofirma:-Problemas-en-la-instalaci%C3%B3n-y-el-arranque)
 * [Problemas de compatibilidad](/ctt-gob-es/clienteafirma/wiki/Autofirma:-Problemas-en-la-compatibilidad)
 
 ## MiniApplet
