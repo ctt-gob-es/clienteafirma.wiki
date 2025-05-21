@@ -1,5 +1,8 @@
-* **[Presentación](/ctt-gob-es/clienteafirma/wiki)**
+Contenido
+***
 
-* **[Preguntas y respuestas](/ctt-gob-es/clienteafirma/wiki/Preguntas-y-respuestas)**
+* **[Principal](/ctt-gob-es/clienteafirma/wiki/Home)**
 
-* **[Artículos](/ctt-gob-es/clienteafirma/wiki/Artículos)**
+* **[Preguntas y respuestas](/ctt-gob-es/clienteafirma/wiki/Faq)**
+
+* **[Ayuda](/ctt-gob-es/clienteafirma/wiki/Help)**
