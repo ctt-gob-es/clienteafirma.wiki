@@ -1,4 +1,6 @@
-<h3>Opciones de configuraci&oacute;n de firmas CAdES</h3>
+# Propiedades de configuración de los formatos de firma
+
+## Firmas CAdES
   <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas CAdES. Algunas de estas opciones pueden no tener efecto en casos de firma en las que no apliquen, como en el caso de las contrafirmas.</p>  
   <ul>
   <li style="margin-top: 15pt"><code>mode</code>:</li>
@@ -84,7 +86,7 @@
   </ul>
   
   
-  <h3>Opciones de configuraci&oacute;n de firmas XAdES</h3>
+## Firmas XAdES
   <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas XAdES. Algunas de estas opciones pueden no tener efecto en casos de firma en las que no apliquen, como en el caso de las contrafirmas.</p>  
   <ul>
   <li style="margin-top: 10pt"><code>insertEnvelopedSignatureOnNodeByXPath</code>:</li>
@@ -299,7 +301,7 @@
   </ul>
 
 
-  <h3>Opciones de configuraci&oacute;n de firmas de Factura Electr&oacute;nica</h3>
+## Firmas Factura Electr&oacute;nica
   <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas de factura electr&oacute;nica (FacturaE).</p>  
   <ul>
   <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
@@ -353,7 +355,7 @@
   </ul>
 
 
-  <h3>Opciones de configuraci&oacute;n de firmas PAdES</h3>
+## Firmas PAdES
   <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas PAdES.</p>
   <ul>  
   <li style="margin-top: 10pt"><code>includeOnlySignningCertificate</code>:</li>

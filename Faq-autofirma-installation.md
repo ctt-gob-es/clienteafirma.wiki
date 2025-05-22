@@ -22,7 +22,7 @@ Primeramente, se debería reiniciar el equipo para asegurar que ningún recurso 
 ### Error de escritura durante la instalación
 Es posible que durante la instalación se le muestre un error como el que sigue:
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/autofirma_faq_error_instalacion-1.png "Pantalla de instalación de Autofirma")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-error-1.png "Pantalla de instalación de Autofirma")
 
 Si ya tenía instalado Autofirma, compruebe que este no se está ejecutando, en cuyo caso el instalador no podrá sobreescribir los ficheros de instalación. Cierre Autofirma y pulse el botón reintentar. Si Autofirma no se está ejecutando, es posible que el archivo en cuestión se encuentre bloqueado por una ejecución o intento de instalación previo. Reinicie su equipo y pruebe a instalar nuevamente la aplicación.
 

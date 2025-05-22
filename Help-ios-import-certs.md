@@ -1,28 +1,25 @@
-Las aplicaciones iOS utilizan certificados electrónicos para firmar. Sin embargo, las aplicaciones de terceros no tienen permisos para acceder al almacén de claves del sistema, por lo que se deberán importar los certificados a la propia aplicación.
+# Importación de certificados en Autofirma iOS
 
-## Importación de un certificado desde "Archivos" ("Files")
-Para importar un certificado desde “Archivos” deberemos seguir los siguientes pasos:
-1. Abrir la aplicación Autofirma App para iOS/Portafirmas iOS.
-2. Acceder al listado de certificados de la aplicación a través de la opción “CERTIFICADO” de la pantalla principal.
-3. Pulsar sobre el símbolo ‘+’ situado en la esquina superior derecha de la pantalla.
-4. Seleccionar el enlace “Añadir más almacenes desde Files App”, tras lo cual se nos abrirá la aplicación “Archivos”.
-5. Desde la aplicación Archivos, seleccionar el archivo PKCS#12 (P12/PFX) con nuestras claves y certificados de firma. Se puede cargar este fichero desde el almacenamiento interno de nuestro dispositivo móvil, iCloud o cualquier otra ubicación disponible.
+Los dispositivos iOS disponen de un almacén de claves en el que se pueden almacenar los certificados del usuario. Sin embargo, sólo las aplicaciones de Apple tienen permisos para acceder a este almacén. Por eso, por ejemplo, un usuario puede identificarse en una Web con certificado desde Safari, pero no con otros navegadores.
 
-![Añadir almacenes](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_import_files_1.png)
-![Seleccionar ubicación](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_import_files_2.png)
-![Selección almacén PKCS#12](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_import_files_3.png)
+Para solventar este aspecto, Autofirma App permite importar los certificados de firma directamente en la aplicación, para después poder usar esos certificados para firmar. Para importar los certificados en Autofirma App siga las siguientes instrucciones:
 
-Una vez importados los almacenes de claves en la aplicación, aparecerá disponible en el listado de “Almacenes Disponibles”. Para seleccionar el certificado que se desea utilizar de entre los importados deberemos seguir los pasos descritos en el apartado [Selección de certificado](#selecci%C3%B3n-de-certificado).
+1. Envíe su almacén de claves (.pfx/.p12) a su dispositivo mediante correo electrónico o súbalo a algún alojamiento en la nube al que tenga acceso desde su dispositivo.
 
-## Selección de certificado
-Una vez añadido un certificado a la aplicación deberemos registrarlo como aquí se describe:
-1. Desde la pantalla de inicio accederemos al apartado “CERTIFICADO” que aparecerá con el valor “Sin especificar” o mostrará los datos de un certificado previamente seleccionado.
-2. En la nueva pantalla aparecerá el listado de certificados, primeramente, vacío. Para agregar el certificado importado, pulsaremos el símbolo ‘+’ de la esquina superior derecha.
-3. En la nueva pantalla seleccionaremos el almacén importado en la aplicación, introducimos la contraseña del almacén y pulsamos el botón “Registrar” . 
-4. En el listado de certificados, ahora seleccionaremos el certificado registrado y la aplicación nos mostrará un mensaje con el resultado del proceso.
+2. Pulse el botón "Añadir nuevo certificado" de la pantalla principal de Autofirma App.
 
-![Selección de almacén](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_select_cert_1.png)
-![Inserción de contraseña](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_select_cert_2.png)
-![Resultado de la carga](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_select_cert_3.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-1.png "Pantalla principal de Autofirma App iOS")
 
-**ADVERTENCIA:** Se han encontrado algunos tipos de certificados que presentan problemas al seleccionarlos. Se está trabajando en la resolución de esta incidencia.
+3. Recorre las pantallas del asistente y pulsa el botón "Añadir certificado".
+
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-2.png "Asistente de importación de certificados")
+
+4. Seleccione el fichero con el certificado que quiere importar en la aplicación.
+
+5. Inserte la contraseña del almacén que desea importar.
+
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-3.png "Pantalla de inserción de contraseña de la App")
+
+6. Si el proceso finaliza correctamente, se le mostrará un diálogo informando de ello y el certificado aparecerá listado en la pantalla principal de la aplicación.
+
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-4.png "Diálogo con el mensaje que informa que la importación finalizó correctamente")

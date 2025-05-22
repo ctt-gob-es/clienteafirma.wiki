@@ -1,3 +1,5 @@
+# Diálogo de selección de certificados
+
 Autofirma dispone de un diálogo de selección de certificados con una funcionalidad ampliada respecto al de Microsoft Windows 7, al que emula.
 Este diálogo tiene el siguiente aspecto, con sus distintas partes numeradas:
 

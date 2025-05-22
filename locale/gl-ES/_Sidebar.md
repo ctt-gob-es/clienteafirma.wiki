@@ -11,6 +11,7 @@
 * **[Diálogo de selección de certificados](/ctt-gob-es/clienteafirma/wiki/Help-desktop-select-certs-gl-ES)**
 * **[Firma visible PDF](/ctt-gob-es/clienteafirma/wiki/Help-desktop-visible-pdf-gl-ES)**
 * **[Importación de certificados en la aplicación iOS](/ctt-gob-es/clienteafirma/wiki/Help-ios-import-certs-gl-ES)**
+* **[Propiedades de configuración de firma](/ctt-gob-es/clienteafirma/wiki/Help-web-extraparams-gl-ES)**
 
 
 ## Problemas conocidos

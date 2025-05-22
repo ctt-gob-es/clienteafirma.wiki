@@ -1,3 +1,5 @@
+# Diálogo de configuración de la firma visible PDF
+
 Este interfaz permite configurar las siguientes propiedades para la firma visible:
 
 * Texto a incluir en la firma.
