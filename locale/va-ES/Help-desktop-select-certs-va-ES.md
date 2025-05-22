@@ -1,28 +1,61 @@
-VALENCIANO - Autofirma dispone de un diálogo de selección de certificados con una funcionalidad ampliada respecto al de Microsoft Windows 7, al que emula.
-Este diálogo tiene el siguiente aspecto, con sus distintas partes numeradas:
+VALENCIANO - Este interfaz permite configurar las siguientes propiedades para la firma visible:
 
-![Diálogo de selección](https://github.com/ctt-gob-es/clienteafirma/wiki/autofirma_images/dialogo_seleccion_marcado.png?raw=true "Diálogo de selección")
+* Texto a incluir en la firma.
+* Rotación del texto.
+* Formato del texto, en el que se pueden configurar los siguientes atributos del texto:
+ * Fuente.
+ * Tamaño.
+ * Color.
+ * Estilo.
+* Incluir imagen.
 
-Estas partes del diálogo son:
-1. **Botón de refresco**: Recarga los certificados del almacén actual. Muy útil cuando se inserta una tarjeta inteligente tras la carga del aplicativo y queremos que el diálogo refleje este cambio. También puede usarse la tecla F5 refrescar el diálogo.
-2. **Botón de cambio de almacén de certificados**: Si no queremos usar el almacén de certificados por defecto, podemos seleccionar aquí otro almacén de entre las opciones disponibles para el sistema operativo actual (PKCS#12/PFX, almacén de Firefox, DNI, etc). En el caso de Linux, no será posible cambiar entre el almacén del sistema y el del navegador (se cargará el correspondiente al navegador), aunque sí se podrá cambiar a DNIe o almacenes en fichero. Si no aparece este botón o aparece desactivado, la operación se habrá ejecutado desde una aplicación web y ésta habrá restringido el uso al almacén cargado actualmente.
-3. **Botón de vista de certificados**: Permite cambiar entre varias vistas de certificados. Esta opción está enfocada a usuarios que utilizan tipos de certificados de los que no pueden ver los datos relevantes mediante la vista por defecto.
-4. **Botón de ayuda**: Abre el navegador Web con esta misma página de ayuda.
-5. **Línea de certificado**: Por cada certificado disponible para firmar, se muestra una línea con sus detalles.
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/va-ES/help/desktop-panelpdf-1.png)
 
-A su vez, la línea de certificados tiene los siguientes elementos:
+El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedarán las propiedades elegidas en el área seleccionada anteriormente del documento.
 
-![Certificado](https://github.com/ctt-gob-es/clienteafirma/wiki/autofirma_images/linea_certificado_marcada.png?raw=true "Certificado")
+Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa
+o a través del diálogo de selección accesible mediante el botón "Examinar".
+Para quitar una imagen incluida, se debe hacer click derecho sobre la vista previa (en caso de hacer click derecho sin que se haya incluido ninguna imagen permitirá incluir en lugar de quitar).
 
-1. **Icono del certificado**: Algunos tipos de certificados (DNIe, FNMT, CNP, etc.) tendrá un icono personalizado para distinguirlo más fácilmente, el resto aparecerán un icono genérico.
-2. **Datos del certificado**: Información extraída del certificado para permitir su identificación. Por defecto, se destacará el nombre común del propietario del certificado y se mostrará también el emisor y el uso declarado. Sin embargo, estos datos pueden cambiar según la vista de certificado seleccionada.
-3. **Periodo de validez del certificado**: Intervalo de tiempo dentro del que el certificado es válido. Si el certificado se encuentra fuera del periodo de validez o está próximo a caducar, se mostrará un icono de advertencia junto al icono del certificado.
-4. **Enlace para ver detalles del certificado**: Llama al visor de certificados del sistema operativo.
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/va-ES/help/desktop-panelpdf-2.png)
 
-El primer elemento, el icono del certificado, se mostrará con distinta apariencia según el estado del periodo de validez del certificado:
+La segunda sección contiene el área para introducir el texto que se desee incluir en la firma y las propiedades configurables del texto.
 
-![Icono del certificado](https://github.com/ctt-gob-es/clienteafirma/blob/master/media/wiki/certicon.png?raw=true "Icono del certificado") **Certificado en periodo de validez.**
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/va-ES/help/desktop-panelpdf-3.png)
 
-![Icono de certificado con advertencia](https://github.com/ctt-gob-es/clienteafirma/blob/master/media/wiki/certicon_w.png?raw=true "Icono de certificado con advertencia") **Certificado próximo a caducar.**
+Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
 
-![Icono de certificado caducado](https://github.com/ctt-gob-es/clienteafirma/blob/master/media/wiki/certicon_e.png?raw=true "Icono de certificado caducado") **Certificado caducado o aún no válido. Es posible que la aplicación configure que no se muestren este tipo de certificados.**
+El texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
+
+* `$$SUBJECTCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del titular del certificado de firma.
+* `$$ISSUERCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del emisor del certificado de firma.
+
+* `$$CERTSERIAL$$`: Número de serie del certificado de firma.
+
+* `$$SIGNDATE=PATRÓN$$`: Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
+
+* `$$GIVENNAME$$`: Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+
+* `$$SURNAME$$`: Apellidos del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
+
+* `$$ORGANIZATION$$`: Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+
+* `$$REASON$$`: Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+
+* `$$LOCATION$$`: Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+
+* `$$CONTACT$$`: Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+
+* `$$PSEUDONYM$$`: Seudónimo del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+
+* `$$OU$$`: Unidad Organizativa (OU, Organization Unit) del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+
+* `$$OUS$$`: Unidades Organizativas del certificado, en el caso de que el certificado tenga información sobre una o más unidades organizativas. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+
+* `$$TITLE$$`: Información sobre el puesto o rol del titular del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+
+Así, por ejemplo, el texto `Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.` resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es "Juan Ejemplo Español" y que la firma se realiza el "04/01/2016".
+
+Las opciones de configuración del texto aplicarán a todo el texto y no a porciones concretas del mismo.
+
+Si la casilla "Recordar configuración" está marcada, las opciones configuradas ya aparecerán establecidas en futuras operaciones de firma visible. 

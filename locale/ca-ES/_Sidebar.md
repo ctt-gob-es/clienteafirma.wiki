@@ -1,5 +1,22 @@
-* **[CATALÁN - Principal](/ctt-gob-es/clienteafirma/wiki/Home)**
+# CATALÁN - Contenido
+***
 
-* **[Preguntas y respuestas](/ctt-gob-es/clienteafirma/wiki/Faq)**
+## Básico
 
-* **[Ayuda](/ctt-gob-es/clienteafirma/wiki/Help)**
+* **[Presentación](/ctt-gob-es/clienteafirma/wiki/Home-ca-ES)**
+
+
+## Ayuda
+
+* **[Diálogo de selección de certificados](/ctt-gob-es/clienteafirma/wiki/Help-desktop-select-certs-ca-ES)**
+* **[Firma visible PDF](/ctt-gob-es/clienteafirma/wiki/Help-desktop-visible-pdf-ca-ES)**
+* **[Importación de certificados en la aplicación iOS](/ctt-gob-es/clienteafirma/wiki/Help-ios-import-certs-ca-ES)**
+
+
+## Problemas conocidos
+
+* **[Instalación](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-installation-ca-ES)**
+* **[Ejecución](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-execution-ca-ES)**
+* **[Tarjetas inteligentes](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-general-ca-ES)**
+* **[DNI Electrónico](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-dnie-ca-ES)**
+* **[FNMT CERES y empleado público](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-ceres-ca-ES)**

@@ -1,5 +1,22 @@
-* **[EUSKERA - Principal](/ctt-gob-es/clienteafirma/wiki/Home)**
+# EUSKERA - Contenido
+***
 
-* **[Preguntas y respuestas](/ctt-gob-es/clienteafirma/wiki/Faq)**
+## Básico
 
-* **[Ayuda](/ctt-gob-es/clienteafirma/wiki/Help)**
+* **[Presentación](/ctt-gob-es/clienteafirma/wiki/Home-eu-ES)**
+
+
+## Ayuda
+
+* **[Diálogo de selección de certificados](/ctt-gob-es/clienteafirma/wiki/Help-desktop-select-certs-eu-ES)**
+* **[Firma visible PDF](/ctt-gob-es/clienteafirma/wiki/Help-desktop-visible-pdf-eu-ES)**
+* **[Importación de certificados en la aplicación iOS](/ctt-gob-es/clienteafirma/wiki/Help-ios-import-certs-eu-ES)**
+
+
+## Problemas conocidos
+
+* **[Instalación](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-installation-eu-ES)**
+* **[Ejecución](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-execution-eu-ES)**
+* **[Tarjetas inteligentes](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-general-eu-ES)**
+* **[DNI Electrónico](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-dnie-eu-ES)**
+* **[FNMT CERES y empleado público](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-ceres-eu-ES)**
