@@ -11,7 +11,7 @@ Interfaze honen bidez, propietate hauek konfigura daitezke sinadura ikusgairako:
 - Estiloa.
 - Irudia erantsi.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
 
 Interfazeak hiru atal ditu. Lehen atalean, dokumentuaren lehen hautatutako eremuan hautatutako propietateak nola geratuko diren azaltzen duen aurrebista dago, gutxi gorabehera.
 
@@ -19,42 +19,43 @@ Sinaduran irudi bat sartzeko, aurrebista horren gainean klik egin behar da, eta 
 edo "Arakatu" botoiaren bidez eskuragarri dagoen aukeraketa-elkarrizketaren bidez.
 Sartutako irudi bat kentzeko, aurrebistaren gainean eskuineko klik egin behar da (eskuineko klik egin eta irudirik sartu ez bada, kendu ordez sartu ahal izango da).
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png
 
 Bigarren atalak sinaduran sartu nahi den testua sartzeko eremua eta testuaren propietate konfiguragarriak ditu.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
 
 Eremu honek testu bat du lehenespenez elkarrizketari ekitean, eta, aldatzen ez bada, PDFan inprimatuko da.
 
 Testuak gako-hitz batzuk izan ditzake, eta horiek sinadura-ziurtagiriaren titularraren edo jaulkitzailearen testu egokiekin ordezkatuko dira:
 
-- just$$SUBJECTCN$`Izena arrunta (CN, Common Name) sinadura ziurtagiriaren titularraren X.500 Nagusiaren barruan.
-- just$$ISSUERCN$`Izena arrunta (CN, Common Name) sinadura ziurtagiriaren jaulkitzailearen X.500 Nagusiaren barruan.
+- `$$SUBJECTCN$$`Izena arrunta (CN, Common Name) sinadura ziurtagiriaren titularraren X.500 Nagusiaren barruan.
 
-- sim$$CERTSERIAL$`: Sinadura-ziurtagiriaren serie-zenbakia.
+- `$$ISSUERCN$$`Izena arrunta (CN, Common Name) sinadura ziurtagiriaren jaulkitzailearen X.500 Nagusiaren barruan.
 
-- sim$$SIGNDATE=PATROIA$ ’: Sinaduraren data, non PATROIAK data zein formatutan erakutsi behar den adierazi behar duen, Oraclek Simple DateFormat klaserako definitutako eskemari jarraituz.
+- `$$CERTSERIAL$$`: Sinadura-ziurtagiriaren serie-zenbakia.
 
-- sim$$GIVENNAME$$`: Ziurtagirian aitortutako titularraren izena. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. 1.6.4 Autofirman sartua.
+- `$$SIGNDATE=PATROIA$$`: Sinaduraren data, non PATROIAK data zein formatutan erakutsi behar den adierazi behar duen, Oraclek `ple DateFormat klaserako definitutako eskemari jarraituz.
 
-- sim$SURNAME$$`: Ziurtagirian aitortutako titularraren abizenak. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da.
+- `$$GIVENNAME$$`: Ziurtagirian aitortutako titularraren izena. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. 1.6.4 Autofirman sartua.
 
-- just$$ORGANIZATION$`Ziurtagirian adierazitako titularraren erakundea. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. 1.6.4 Autofirman sartua.
+- `$SURNAME$$`: Ziurtagirian aitortutako titularraren abizenak. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da.
 
-PDFa sinatzeko arrazoia: PDFa sinatzeko arrazoia. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
+- `$$ORGANIZATION$$`Ziurtagirian adierazitako titularraren erakundea. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. 1.6.4 Autofirman sartua.
 
-PDFa sinatzen den hiria. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
+- `$$REASON$$`: PDFa sinatzeko arrazoia: PDFa sinatzeko arrazoia. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
 
-- sim$$CONTACT$`: PDFko sinatzailearen harremanetarako informazioa. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
+- `$$LOCATION$$`: PDFa sinatzen den hiria. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
 
-- sim$$pseudonym$$`Ziurtagiriaren izengoitia. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
+- `$$CONTACT$$`: PDFko sinatzailearen harremanetarako informazioa. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
 
-- ´$$OU$`: Ziurtagiriaren Antolakuntza Unitatea (OU, Organization Unit). Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
+- `$$PSEUDONYM$$`Ziurtagiriaren izengoitia. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
 
-Ziurtagiriaren Antolaketa Unitateak, baldin eta ziurtagiriak antolakuntza-unitate bati edo gehiagori buruzko informazioa badu. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
+- `$$OU$$`: Ziurtagiriaren Antolakuntza Unitatea (OU, Organization Unit). Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
 
-- sim$$TITLE$$`: Ziurtagiriaren titularraren lanpostuari edo rolari buruzko informazioa. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
+- `$$OUS$$`: Ziurtagiriaren Antolaketa Unitateak, baldin eta ziurtagiriak antolakuntza-unitate bati edo gehiagori buruzko informazioa badu. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
+
+- `$$TITLE$$`: Ziurtagiriaren titularraren lanpostuari edo rolari buruzko informazioa. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
 
 Adibidez, "Nork sinatua: $$SUBJECTCN$ egun honetan: $$SIGNDATE=dd/MM/yyyy$". Azkenean, PDFan, honela agertuko da: "Juan Etsenplu Españolek sinatua 2016/01/04an". Sinatze-ziurtagiriaren titularraren CN "Juan Etsenplu Español" dela eta sinadura "2016/01/04" dela suposatzen da.
 

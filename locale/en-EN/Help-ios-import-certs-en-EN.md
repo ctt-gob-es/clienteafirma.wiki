@@ -8,18 +8,18 @@ To solve this aspect, the Automarca App allows you to import the signature certi
 
 2. Press the "Add New Certificate" button on the main screen of the AutoFirm App.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-1.png "AutoSign App iOS Main Screen")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-1.png "AutoSign App iOS Main Screen")
 
 3. Scroll through the wizard's screens and press the "Add Certificate" button.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-2.png "Certificate Import Wizard")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-2.png "Certificate Import Wizard")
 
 4. Select the file with the certificate you want to import into the application.
 
 5. Insert the password for the store you want to import.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-3.png "App password insertion screen")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-3.png "App password insertion screen")
 
 6. If the process ends correctly, you will be shown a dialog informing about it and the certificate will be listed on the main screen of the application.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-4.png "Dialog with the message informing that the import ended correctly")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-4.png "Dialog with the message informing that the import ended correctly")

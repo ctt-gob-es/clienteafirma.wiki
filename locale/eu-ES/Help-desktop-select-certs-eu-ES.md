@@ -3,7 +3,7 @@
 Autofirmak ziurtagiriak hautatzeko elkarrizketa bat du, eta Microsoft Windows 7-k baino funtzionalitate zabalagoa du, hura emulatzen baitu.
 Elkarrizketa horrek itxura hau du, zenbakitutako atal desberdinekin:
 
-! [Hautaketa-elkarrizketa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-1.png "Hautaketa-elkarrizketa")
+![Hautaketa-elkarrizketa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-1.png "Hautaketa-elkarrizketa")
 
 Hauek dira elkarrizketaren zati horiek:
 
@@ -15,7 +15,7 @@ Hauek dira elkarrizketaren zati horiek:
 
 Era berean, ziurtagiri-lerroak elementu hauek ditu:
 
-! [Ziurtagiria](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-2.png "Ziurtagiria")
+![Ziurtagiria](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-2.png "Ziurtagiria")
 
 1. Ingalaterra **Ziurtagiriaren ikonoa**: Ziurtagiri-mota batzuk (NANe, FNMT, CNP, etab.) ikono pertsonalizatu bat izango du, errazago bereizteko; gainerako guztiek ikono generiko bat izango dute.
 2. Ingalaterra **Ziurtagiriaren datuak**: Ziurtagiritik ateratako informazioa, identifikatzeko. Lehenespenez, ziurtagiriaren jabearen izen arrunta nabarmenduko da, eta igorlea eta aitortutako erabilera ere agertuko dira. Hala ere, datu horiek aldatu egin daitezke hautatutako ziurtagiri-ikuspegiaren arabera.
@@ -24,8 +24,8 @@ Era berean, ziurtagiri-lerroak elementu hauek ditu:
 
 Lehen elementua, ziurtagiriaren ikonoa, itxura desberdinarekin agertuko da ziurtagiriaren balio-epearen egoeraren arabera:
 
-! [Ziurtagiriaren ikonoa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Ziurtagiriaren ikonoa") **Ziurtagiria balio-epean. **
+![Ziurtagiriaren ikonoa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Ziurtagiriaren ikonoa") **Ziurtagiria balio-epean. **
 
-! [Ohartarazpena duen ziurtagiriaren ikonoa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Ohartarazpena duen ziurtagiriaren ikonoa") **Iraungitzear dagoen ziurtagiria. **
+![Ohartarazpena duen ziurtagiriaren ikonoa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Ohartarazpena duen ziurtagiriaren ikonoa") **Iraungitzear dagoen ziurtagiria. **
 
-! [Ziurtagiriaren ikonoa iraungita](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Ziurtagiriaren ikonoa iraungita") **Ziurtagiria iraungita dago edo oraindik ez du balio. Baliteke aplikazioak konfiguratzea ziurtagiri-mota horiek ez bistaratzea. **
+![Ziurtagiriaren ikonoa iraungita](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Ziurtagiriaren ikonoa iraungita") **Ziurtagiria iraungita dago edo oraindik ez du balio. Baliteke aplikazioak konfiguratzea ziurtagiri-mota horiek ez bistaratzea. **

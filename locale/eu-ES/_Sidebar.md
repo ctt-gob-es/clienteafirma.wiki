@@ -4,19 +4,19 @@
 
 ## Oinarrizkoa
 
-- **[Aurkezpena](/ctt-gob-es/clientedice/wiki/Home)**
+- **[Aurkezpena](/ctt-gob-es/clienteafirma/wiki/Home-eu-ES)**
 
 ## Laguntza
 
-- **[Ziurtagiriak aukeratzeko elkarrizketa](/ctt-gob-es/clientedice/wiki/Help-desktop-select-certs)**
-- **[Sinadura ikusgaia PDF](/ctt-gob-es/clientedice/wiki/Help-desktop-via-pdf)**
-- **[Ziurtagiriak inportatzea iOS aplikazioan](/ctt-gob-es/clientedice/wiki/Help-ios-import-certs)**
-- **[Sinadura konfiguratzeko propietateak](/ctt-gob-es/clientedice/wiki/Help-web-extraparams)**
+- **[Ziurtagiriak aukeratzeko elkarrizketa](/ctt-gob-es/clienteafirma/wiki/Help-desktop-select-certs-eu-ES)**
+- **[Sinadura ikusgaia PDF](/ctt-gob-es/clienteafirma/wiki/Help-desktop-via-pdf-eu-ES)**
+- **[Ziurtagiriak inportatzea iOS aplikazioan](/ctt-gob-es/clienteafirma/wiki/Help-ios-import-certs-eu-ES)**
+- **[Sinadura konfiguratzeko propietateak](/ctt-gob-es/clienteafirma/wiki/Help-web-extraparams-eu-ES)**
 
 ## Arazo ezagunak
 
-- **[Instalazioa](/ctt-gob-es/clientedice/wiki/Faq-autofirma-installation)**
-  **[Exekuzioa](/ctt-gob-es/clientedice/wiki/Faq-autofirma-execution)**
-- **[Txartel adimendunak](/ctt-gob-es/clientedice/wiki/Faq-smartcards-general)**
-- **[NAN elektronikoa](/ctt-gob-es/clientedice/wiki/Faq-smartcards-dnie)**
-- **[FNMT CERES eta langile publikoa](/ctt-gob-es/clientedice/wiki/Faq-smartcards-ceres)**
+- **[Instalazioa](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-installation-eu-ES)**
+  **[Exekuzioa](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-execution-eu-ES)**
+- **[Txartel adimendunak](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-general-eu-ES)**
+- **[NAN elektronikoa](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-dnie-eu-ES)**
+- **[FNMT CERES eta langile publikoa](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-ceres-eu-ES)**

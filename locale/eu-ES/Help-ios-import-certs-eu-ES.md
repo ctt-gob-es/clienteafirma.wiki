@@ -8,18 +8,18 @@ Alderdi hori konpontzeko, Autofirma App-ek sinadura-ziurtagiriak zuzenean aplika
 
 2. Ingalaterra Sakatu Autofirma App-en pantaila nagusiko "Gehitu ziurtagiri berria" botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-1.png "App iOS autofirmaren pantaila nagusia")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-1.png "App iOS autofirmaren pantaila nagusia")
 
 3. Olaizola II Joan laguntzailearen pantailetara eta sakatu "Gehitu ziurtagiria" botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-2.png "Ziurtagiriak inportatzeko laguntzailea")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-2.png "Ziurtagiriak inportatzeko laguntzailea")
 
 4. Ingalaterra Hautatu aplikazioan inportatu nahi duzun ziurtagiria duen fitxategia.
 
 5. Tiran +29.53 Sartu inportatu nahi duzun biltegiaren pasahitza.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-3.png "Aplikazioaren pasahitza sartzeko pantaila")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-3.png "Aplikazioaren pasahitza sartzeko pantaila")
 
 6. D.B. Prozesua behar bezala amaitzen bada, elkarrizketa bat agertuko da horren berri emanez, eta ziurtagiria zerrenda agertuko da aplikazioaren pantaila nagusian.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-4.png "Elkarrizketa inportazioa behar bezala amaitu dela jakinarazten duen mezuarekin")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-4.png "Elkarrizketa inportazioa behar bezala amaitu dela jakinarazten duen mezuarekin")

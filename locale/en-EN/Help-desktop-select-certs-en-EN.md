@@ -3,7 +3,7 @@
 Automarca has a certificate selection dialog with an extended functionality with respect to that of Microsoft Windows 7, which it emulates.
 This dialogue has the following aspect, with its different numbered parts:
 
-! [Selection dialog](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-1.png "Selection dialog")
+![Selection dialog](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-1.png "Selection dialog")
 
 These parts of the dialogue are:
 
@@ -15,7 +15,7 @@ These parts of the dialogue are:
 
 In turn, the certificate line has the following elements:
 
-! [Certificate](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-2.png "Certificate")
+![Certificate](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-2.png "Certificate")
 
 1. **Certificate icon**: Some types of certificates (DNIe, FNMT, CNP, etc.) You will have a custom icon to distinguish it more easily, the rest will appear a generic icon.
 2. **Certificate Data**: Information extracted from the certificate to allow its identification. By default, the common name of the certificate owner will be highlighted and the issuer and the declared use will also be displayed. However, these data may change depending on the selected certificate view.
@@ -24,8 +24,8 @@ In turn, the certificate line has the following elements:
 
 The first element, the certificate icon, will be displayed with different appearance depending on the state of the certificate’s validity period:
 
-! [Certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Certificate icon") **Certificate in period of validity. **
+![Certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Certificate icon") **Certificate in period of validity. **
 
-! [Certificate icon with warning](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Certificate icon with warning") **Certificate about to expire. **
+![Certificate icon with warning](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Certificate icon with warning") **Certificate about to expire. **
 
-! [Expired certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Expired certificate icon") **Expired or not yet valid certificate. The application may configure that these types of certificates are not displayed. **
+![Expired certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Expired certificate icon") **Expired or not yet valid certificate. The application may configure that these types of certificates are not displayed. **

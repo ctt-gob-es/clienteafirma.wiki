@@ -4,19 +4,19 @@
 
 ## Bàsic
 
-- **[Presentació](/ctt-gob-és/clienteafirma/wiki/Home)**
+- **[Presentació](/ctt-gob-es/clienteafirma/wiki/Home-va-ES)**
 
 ## Ajuda
 
-- **[Diàleg de selecció de certificats](/ctt-gob-és/clienteafirma/wiki/Help-desktop-select-certs)**
-- **[Signatura visible PDF](/ctt-gob-és/clienteafirma/wiki/Help-desktop-visible-pdf)**
-- **[Importació de certificats en l'aplicació iOS](/ctt-gob-és/clienteafirma/wiki/Help-ios-import-certs)**
-- **[Propietats de configuració de signatura](/ctt-gob-és/clienteafirma/wiki/Help-web-extraparams)**
+- **[Diàleg de selecció de certificats](/ctt-gob-es/clienteafirma/wiki/Help-desktop-select-certs-va-ES)**
+- **[Signatura visible PDF](/ctt-gob-es/clienteafirma/wiki/Help-desktop-visible-pdf-va-ES)**
+- **[Importació de certificats en l'aplicació iOS](/ctt-gob-es/clienteafirma/wiki/Help-ios-import-certs-va-ES)**
+- **[Propietats de configuració de signatura](/ctt-gob-es/clienteafirma/wiki/Help-web-extraparams-va-ES)**
 
 ## Problemes coneguts
 
-- **[Instal·lació](/ctt-gob-és/clienteafirma/wiki/Faq-autofirma-installation)**
-- **[Execució](/ctt-gob-és/clienteafirma/wiki/Faq-autofirma-execution)**
-- **[Targetes intel·ligents](/ctt-gob-és/clienteafirma/wiki/Faq-smartcards-general)**
-- **[DNI Electrònic](/ctt-gob-és/clienteafirma/wiki/Faq-smartcards-dnie)**
-- **[FNMT CERES i empleat públic](/ctt-gob-és/clienteafirma/wiki/Faq-smartcards-ceres)**
+- **[Instal·lació](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-installation-va-ES)**
+- **[Execució](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-execution-va-ES)**
+- **[Targetes intel·ligents](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-general-va-ES)**
+- **[DNI Electrònic](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-dnie-va-ES)**
+- **[FNMT CERES i empleat públic](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-ceres-va-ES)**
