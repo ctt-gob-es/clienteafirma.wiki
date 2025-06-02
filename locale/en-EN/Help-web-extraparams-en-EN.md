@@ -1,641 +1,647 @@
-<h3>INGLÉS - Opciones de configuraci&oacute;n de firmas CAdES</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas CAdES. Algunas de estas opciones pueden no tener efecto en casos de firma en las que no apliquen, como en el caso de las contrafirmas.</p>  
-  <ul>
+# Configuration properties of signature formats
+
+## Signatures CAdES
+
+The configuration properties supported by the CAdES signatures are listed below. Some of these options may have no effect in signing cases where they do not apply, such as in the case of counter-signatures.</p>
+
+  <ul>>
   <li style="margin-top: 15pt"><code>mode</code>:</li>
-  	<ul>
-  	<li><code>explicit</code>:	La firma resultante no incluir&aacute; los datos firmados. Si no se indica el par&aacute;metro mode se configura autom&aacute;ticamente este comportamiento.</li>
-  	<li><code>implicit</code>:	La firma resultante no incluir&aacute; los datos firmados. La firma resultante incluir&aacute; internamente una copia de los datos firmados. El uso de este valor podr&iacute;a generar firmas de gran tama&ntilde;o. En las cofirmas, este par&aacute;metro se ignorar&aacute; si los datos ya estaban contenidos en la firma original o si no se proporcionan los datos.</li>
+  	<ul>>
+  	<li><code>explicit</code>:The resulting signature will not include&aacute; the signed data. If the parameter mode is not indicated, this behavior is automatically configured.</li>
+  	<li><code>implicit</code>:The resulting signature will not include;the signed data. The resulting signature includes&aacute; internally a copy of the signed data. The use of this value could generate large size signatures. In cosignatures, this parameter is ignored; if the data was already contained in the original signature or if the data is not provided.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>contentTypeOid</code>:</li>
-  <ul>
-  	<li>Identificador del tipo de dato firmado.</li>
+  <ul>>
+  	<li>Identifier of the type of data signed.</li>
   </ul>
   <li style="margin-top: 10pt"><code>contentDescription</code>:</li>
-  <ul>
-  	<li>Descripci&oacute;n textual del tipo de datos firmado.</li>
+  <ul>>
+  	Textual description of the type of data signed.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
-  <ul>
-  	<li>Identificador de la pol&iacute;tica de firma, necesario para generar firmas CAdES-EPES.</li>
+  <ul>>
+  	Identifier of the signature policy, needed to generate CAdES-EPES signatures.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
-  <ul>
-  	<li>Cadena Base 64 con la huella digital de la pol&iacute;tica de firma. Es obligatorio indicar este par&aacute;metro si de indic&oacute; tambi&eacute;n policyIdentifier, al igual que es obligatorio tambi&eacute;n dar valor al par&aacute;metro policyIdentifierHashAlgorithm.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier Hash</code>:</li>
+  <ul>>
+  	Base Chain 64 with the fingerprint of the signature policy. It is mandatory to indicate this parameter if of indic&oacute; also policyIdentifier, as it is also mandatory to give value to the parameter policyIdentifier HashAlgorithm.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
-  	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier HashAlgorithm</code>:</li>
+  	<ul>>
+  	<li><code>SHA1</code>: Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed; by the SHA1 algorithm.</li>
+  	<li><code>SHA-256</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-256 algorithm.</li>
+  	<li><code>SHA-384</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is calculated; by the SHA-384 algorithm.</li>
+  	<li><code>SHA-512</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-512 algorithm.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
-  <ul>
-  	<li>URL accesible hacia el documento (normalmente PDF) que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma. Este par&aacute;metro es opcional incluso si se desea generar firmas CAdES-EPES.</li>
+  <ul>>
+  	<li>URL accessible to the document (usually PDF) containing a textual description of the signature policy. This parameter is optional even if you want to generate CAdES-EPES signatures.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>includeOnlySignningCertificate</code>:</li>
-  	<ul>
-  	<li><code>true</code>:	Indica que debe incluirse en la firma &uacute;nicamente el certificado del firmante.</li>
-  	<li><code>false</code>:	Indica que debe incluirse en la firma toda la cadena de certificaci&oacute;n del certificado firmante. Valor por defecto.</li>
+  <li style="margin-top: 10pt"><code>SelectSignningCertificate</code>:</li>
+  	<ul>>
+  	<li><code>true</code>:Indicates that the signer's certificate should be included in the signature only.</li>
+  	<li><code>false</code>:Indicates that the entire certification chain of the signing certificate should be included in the signature. Default value.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
-  <ul>
-  	<li>URL accesible hacia el documento (normalmente PDF) que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma. Este par&aacute;metro es opcional incluso si se desea generar firmas CAdES-EPES.</li>
+  <ul>>
+  	<li>URL accessible to the document (usually PDF) containing a textual description of the signature policy. This parameter is optional even if you want to generate CAdES-EPES signatures.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con la ciudad en la que se realiza la firma. La codificaci&oacute;n debe ser UTF-8.</li>
+  <li style="margin-top: 10pt"><code>firmProductionCity</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the city in which the signature is made. The encoding must be UTF-8.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionPostalCode</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con el c&oacute;digo postal en donde se realiza la firma. La codificaci&oacute;n debe ser UTF-8.</li>
+  <li style="margin-top: 10pt"><code>firmProductionPostalCode</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the postal code where the signature is made. The encoding must be UTF-8.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionCountry</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con el pa&iacute;s en la que se realiza la firma. La codificaci&oacute;n debe ser UTF-8.</li>
+  <li style="margin-top: 10pt"><code>firmProductionCountry</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the page where the signature is made. The encoding must be UTF-8.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
-  <ul>
-  	<li>Agrega a la firma campos con los cargos atribuidos al firmante. Deben separarse los cargos con el car&aacute;cter "|" (y este no puede estar en el propio texto de ning&uacute;n cargo).</li>
+  <li style="margin-top: 10pt"><code>signerOnRoles</code>:</li>
+  <ul>>
+  	<li>Add fields to the signature with the charges attributed to the signer. The charges must be separated with the "|" car&aacute;cter (and this cannot be in the same text of ning&uacute;n charge).</li>
   </ul>		
-  <li style="margin-top: 10pt"><code>commitmentTypeIndications</code>:</li>
-  <ul>
-  	<li>N&uacute;mero de CommitmentTypeIndications que se van a declarar. Estos son los motivos que se declaran para la firma. Los valores concretos se especifican con commitmentTypeIndicationnIdentifier y commitmentTypeIndicationnDescription, donde ‘n’ va desde 0 hasta el valor indicado en esta propiedad menos 1.</li>
+  <li style="margin-top: 10pt"><code>disentTypeIndications</code>:</li>
+  <ul>>
+  	<li>N&uacute;mer of ConflicttypeIndications to be declared. These are the reasons that are stated for the signature. The particular values are specified with both disclaimer TypeIndicationnIdentifier and disclaimer TypeIndicationnDescription, where ‘n’ goes from 0 to the value indicated in this property minus 1.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Identifier</code>:</li>
-  	<ul>
-  	<li><code>1</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de origen".</li>
-  	<li><code>2</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de recepci&oacute;n".</li>
-  	<li><code>3</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de entrega".</li>
-  	<li><code>4</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de env&iacute;o".</li>
-  	<li><code>5</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de aprobaci&oacute;n".</li>
-  	<li><code>6</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de creaci&oacute;n".</li>
+  <li style="margin-top: 10pt"><code>discTypeIndication<i><b>n</b></i>Identifier</code>:</li>
+  	<ul>>
+  	<li><code>1</code>:Sets the nth (counting from zero) Disclaimer TypeIndications to be "Proof of Origin".</li>
+  	<li><code>2</code>:Sets the nth (counting from zero) DiscTypeIndications to be "Reception test".</li>
+  	<li><code>3</code>:Sets the n&uacute;mer n (counting from zero) Disclaimer to be "Proof of Delivery".</li>
+  	<li><code>4</code>:Sets the nth(counting from zero) RangeTypeIndications to be "nth(counting from zero)".</li>
+  	<li><code>5</code>:Sets the nth(counting from zero) RangeTypeIndications to be "Troubleshooting test".</li>
+  	<li><code>6</code>: Sets the DiscTypeIndications (counting from zero) to "Creation test".</li>
 	</ul>
-  <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>CommitmentTypeQualifiers</code>:</li>
-  <ul>
-  	<li>Lista de indicadores textuales separados por el car&aacute;cter '|' que se aportan como calificadores adicionales del CommitmentTypeIndication n&uacute;mero n (atributo opcional). Normalmente son OID. Los elementos de la lista no pueden contener el car&aacute;cter '|' (ya que este se usa como separador).</li>
+  <li style="margin-top: 10pt"><code>discounttypeIndication<i><b>n</b></i>DiscounttypeQualifiers</code>:</li>
+  <ul>>
+  	<li>List of textual indicators separated by the car&aacute;cter '|' that are provided as additional qualifiers of the Engagement TypeIndication n&uacute;mer n (optional attribute). They are usually OID. The items in the list cannot contain the car&aacute;cter '|' (as this is used as a separator).</li>
   </ul>
-  <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Identifier</code>:</li>
-  	<ul>
-  	<li><code>true</code>:	Se incluir&aacute; el atributo SigningCertificateV2 en la firma.</li>
-  	<li><code>false</code> (U otro valor):	Se incluir&aacute; el atributo SigningCertificate en la firma.</li>
-  	<li>Sin especificar:	Se incluir&aacute; SigningCertificate si la firma utiliza un algoritmo de firma SHA1 y SigningCertificateV2 para el resto de algoritmos.</li>
+  <li style="margin-top: 10pt"><code>discTypeIndication<i><b>n</b></i>Identifier</code>:</li>
+  	<ul>>
+  	<li><code>true</code>:Include&aacute; the attribute ｟<X_2/>｠ CertificateV2 in the signature.</li>
+  	<li><code>false</code> (or other value):	Include&aacute; the ｟<X_2/>｠ Certificate attribute in the signature.</li>
+  	<li>Unspecified:	Sign Certificate if the signature uses a SHA1 signature algorithm and ｟<X_2/>｠ CertificateV2 for all other algorithms.</li>
 	</ul>
   </ul>
   
   
-  <h3>Opciones de configuraci&oacute;n de firmas XAdES</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas XAdES. Algunas de estas opciones pueden no tener efecto en casos de firma en las que no apliquen, como en el caso de las contrafirmas.</p>  
-  <ul>
-  <li style="margin-top: 10pt"><code>insertEnvelopedSignatureOnNodeByXPath</code>:</li>
-  <ul>
-  	<li>Expresi&oacute;n XPath (v1) que indica el nodo bajo el cual debe insertarse el nodo de firma en el caso de una firma Enveloped. Si la expresi&oacute;n devuelve m&aacute;s de un nodo, se usa solo el primero. Si la expresi&oacute;n no devuelve nodos o est&aacute; mal construida se lanzar&aacute; una excepci&oacute;n. Este par&aacute;metro solo tiene efecto en firmas Enveloped.</li>
+## Signatures XAdES
+  The configuration properties supported by the XAdES signatures are listed below. Some of these options may have no effect in signing cases where they do not apply, such as in the case of counter-signatures.</p>  
+  <ul>>
+  <li style="margin-top: 10pt"><code>insertEnvelopedFirmOnNodeByXPath</code>:</li>
+  <ul>>
+  	<li>Expresi&oacute;n XPath (v1) indicating the node under which the signature node is to be inserted in the case of an Enveloped signature. If the expression returns more than one node, only the first one is used. If the expression does not return nodes or stain; poorly constructed is thrown; an exception. This parameter only has effect on enveloped signatures.</li>
   </ul>
   <li style="margin-top: 10pt"><code>useManifest</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Usa un Manifest de XMLDSig con las referencias de firma en vez de firmar directamente estas referencias. Se ignora en la operaci&oacute;n de cofirma. Esto permite que sea opcional la comprobaci&oacute;n del destino y huellas digitales de las referencias.</li>
-  	<li><code>false</code>: Genera las firmas normalmente, sin Manifest (comportamiento por defecto).</li>
+  	<ul>>
+  	<li><code>true</code>: Use an XMLDSig Manifest with the signature references instead of signing these references directly. It is ignored in the co-signature operation. This allows the destination check and fingerprints of the references to be optional.</li>
+  	<li><code>false</code>: Generates the signatures normally, without Manifest (default behavior).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>uri<i><b>n</b></i></code>:</li>
-  <ul>
-  	<li>URI que referencia a los datos que se desean firma dentro de una firma manifest. ‘n’ indica el n&uacute;mero de referencia de entre las que se quieren firmar, empezando en ‘1’.</li>
+  <ul>>
+  	<li>URI that refers to the data that is desired to be signed within a manifest signature. ‘n’ indicates the reference number of those to be signed, starting from ‘1’.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>precalculatedHashAlgorithm</code>:</li>
-  	<ul>
-  	<li><code>SHA1</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA-284.</li>
-  	<li><code>SHA-512</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA-512.</li>
+  <li style="margin-top: 10pt"><code>pre HashAlgorithm</code>:</li>
+  	<ul>>
+  	<li><code>SHA1</code>: Indicates that fingerprints of the data referenced in the manifest were calculated by the SHA1 algorithm.</li>
+  	<li><code>SHA-256</code>: Indicates that fingerprints of the data referenced in the manifest were calculated by the SHA-256 algorithm.</li>
+  	<li><code>SHA-384</code>: Indicates that fingerprints of the data referenced in the manifest were calculated by the SHA-284 algorithm.</li>
+  	<li><code>SHA-512</code>: Indicates that fingerprints of the data referenced in the manifest were calculated by the SHA-512 algorithm.</li>
 	</ul>
 <li style="margin-top: 10pt"><code>md<i><b>n</b></i></code>:</li>
-  <ul>
-  	<li>Base 64 con la huella digital de los datos asociados a la referencia ‘n’. El algoritmo de huella ser&aacute; el indicado en <code>precalculatedHashAlgorithm</code></li>
+  <ul>>
+  	<li>Base 64 with the fingerprint of the data associated with the reference ‘n’. The fingerprint algorithm ser&aacute; the one indicated in <code>pre HashAlgorithm</code></li>
   </ul>
 
   <li style="margin-top: 10pt"><code>mimetype<i><b>n</b></i></code>:</li>
-  <ul>
-  	<li>MIME-Type de los datos asociados a la referencia ‘n’ en una firma manifest. Si no se indica este par&aacute;metro, se utilizar&aacute; el tipo ‘application/octet-stream’.</li>
+  <ul>>
+  	<li>MIME-Type of the data associated with the reference ‘n’ in a manifest signature. If this parameter is not indicated, be used; the ‘application/octet-stream’ type.</li>
   </ul>
   <li style="margin-top: 10pt"><code>contentTypeOid<i><b>n</b></i></code>:</li>
-  <ul>
-  	<li>OID o URN del tipo de dato firmado para la referencia n&uacute;mero ‘n’ en una firma manifest. Este par&aacute;metro es complementario (que no excluyente) al par&aacute;metro <code>mimetype<i><b>n</b></i></code>.</li>
+  <ul>>
+  	OID or URN of the signed datatype for the reference number ‘n’ in a manifest signature. This parameter is complementary (not exclusive) to the parameter <code>mimetype<i><b>n</b></i></code>.
   </ul>
   <li style="margin-top: 10pt"><code>encoding<i><b>n</b></i></code>:</li>
-  <ul>
-  	<li>Codificaci&oacute;n de los datos asociados a la referencia n&uacute;mero ‘n’ en una firma manifest. Un uso incorrecto de este par&aacute;metro puede provocar la generaci&oacute;n de una firma inv&aacute;lida.</li>
+  <ul>>
+  	Encoding the data associated with the unique reference ‘n’ into a manifest signature. Incorrect use of this parameter may result in the generation of a valid signature.</li>
   </ul>
   <li style="margin-top: 10pt"><code>addKeyInfoKeyValue</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Incluye el nodo KeyValue dentro de KeyInfo de XAdES (comportamiento por defecto).</li>
-  	<li><code>false</code>: No incluye el nodo KeyValue dentro de KeyInfo de XAdES.</li>
+  	<ul>>
+  	<li><code>true</code>: Includes the KeyValue node within XAdES KeyInfo (default behavior).</li>
+  	<li><code>false</code>: Does not include the KeyValue node within XAdES KeyInfo.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>addKeyInfoKeyName</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Incluye el nodo KeyName dentro de KeyInfo de XAdES.</li>
-  	<li><code>false</code>: No incluye el nodo KeyName dentro de KeyInfo de XAdES (comportamiento por defecto).</li>
+  	<ul>>
+  	<li><code>true</code>: Includes the KeyName node within XAdES KeyInfo.</li>
+  	<li><code>false</code>: Does not include the KeyName node within XAdES KeyInfo (default behavior).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>avoidXpathExtraTransformsOnEnveloped</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Evita la inclusi&oacute;n de la transformaci&oacute;n XPATH2 que normalmente se a&ntilde;ade para posibilitar las cofirmas y que elimina todas las firmas del documento para dejar &uacute;nicamente el contenido. ADVERTENCIA: La cofirma de un documento en el que al menos una de las firmas no incluye la transformaci&oacute;n XPATH, dar&aacute; lugar a un documento de firma que potencialmente ser&aacute; validado incorrectamente por los validadores de firma. Por este motivo, s&oacute;lo se permite el uso de este par&aacute;metro en la operaci&oacute;n de firma (no en la de cofirma).</li>
-  	<li><code>false</code>: Incluye la transformaci&oacute;n XPATH2 posibilita las cofirmas eliminando todas las firmas del documento para dejar &uacute;nicamente el contenido (comportamiento por defecto).</li>
+  	<ul>>
+  	<li><code>true</code>: Avoids the inclusion of the XPATH2 transformation that is normally called out to enable cosignatures and that removes all signatures from the document to leave the content only. WARNING: The co-signature of a document in which at least one of the signatures does not include the XPATH transformation, leading to a signature document that will potentially be validated incorrectly by the signature validators. For this reason, the use of this parameter is permitted in the signature operation (not in the co-signature operation).
+  	<li><code>false</code>: Includes XPATH2 transformation enables co-signatures by removing all signatures from the document to uniquely leave the content (default behavior).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>format</code>:</li>
-  	<ul>
-  	<li><code>XAdES Enveloping</code>: Genera firmas en formato Enveloping. Este es el formato que se utiliza por defecto cuando no se indica ninguno.</li>
-  	<li><code>XAdES Enveloped</code>: Genera firmas en formato Enveloped.</li>
-  	<li><code>XAdES Detached</code>: Genera firmas en formato Internally Detached.</li>
-  	<li><code>XAdES Externally Detached</code>:Genera firmas en formato Externally Detached.</li>
+  	<ul>>
+  	<li><code>XAdES Enveloping</code>: Generates signatures in Enveloping format. This is the format that is used by default when none is indicated.</li>
+  	<li><code>XAdES Enveloped</code>: Generate signatures in Enveloped format.</li>
+  	<li><code>XAdES Detached</code>: Generates signatures in Internally Detached format.</li>
+  	<li><code>XAdES Externally Detached</code>:Generates signatures in Externally Detached format.</li>
 	</ul>
-  <li style="margin-top: 10pt"><code>includeOnlySignningCertificate</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Indica que debe incluirse en la firma &uacute;nicamente el certificado del firmante.</li>
-  	<li><code>false</code>: Indica que debe incluirse en la firma toda la cadena de certificaci&oacute;n del certificado firmante. Valor por defecto.</li>
+  <li style="margin-top: 10pt"><code>SelectSignningCertificate</code>:</li>
+  	<ul>>
+  	<li><code>true</code>: Indicates that the signer's certificate should be included in the signature only.</li>
+  	<li><code>false</code>: Indicates that the entire certification chain of the signing certificate should be included in the signature. Default value.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
-  <ul>
-  	<li>Identificador de la pol&iacute;tica de firma (normalmente una URL hacia la pol&iacute;tica en formato XML procesable), necesario para generar firmas XAdES-EPES.</li>
+  <ul>>
+  	Identifier of the signature policy (usually a URL to the policy in processible XML format), needed to generate XAdES-EPES signatures.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
-  <ul>
-  	<li>Cadena Base 64 con la huella digital de la pol&iacute;tica de firma. Es obligatorio indicar este par&aacute;metro si de indic&oacute; tambi&eacute;n policyIdentifier, al igual que es obligatorio tambi&eacute;n dar valor al par&aacute;metro policyIdentifierHashAlgorithm.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier Hash</code>:</li>
+  <ul>>
+  	Base Chain 64 with the fingerprint of the signature policy. It is mandatory to indicate this parameter if of indic&oacute; also policyIdentifier, as it is also mandatory to give value to the parameter policyIdentifier HashAlgorithm.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
-  	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier HashAlgorithm</code>:</li>
+  	<ul>>
+  	<li><code>SHA1</code>: Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed; by the SHA1 algorithm.</li>
+  	<li><code>SHA-256</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-256 algorithm.</li>
+  	<li><code>SHA-384</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is calculated; by the SHA-384 algorithm.</li>
+  	<li><code>SHA-512</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-512 algorithm.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
-  <ul>
-  	<li>URL accesible hacia el documento (normalmente PDF) que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma. Este par&aacute;metro es opcional incluso si se desea generar firmas XAdES-EPES.</li>
+  <ul>>
+  	<li>URL accessible to the document (usually PDF) containing a textual description of the signature policy. This parameter is optional even if you want to generate XAdES-EPES signatures.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyDescription</code>:</li>
-  <ul>
-  	<li>Descripci&oacute;n textual de la pol&iacute;tica de firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado. Este par&aacute;metro es opcional incluso si se desea generar firmas XAdES-EPES.</li>
+  <ul>>
+  	Textual description of the signature policy. In the event that an XML is signed, the encoding of the used text must conform to the signed XML. This parameter is optional even if you want to generate XAdES-EPES signatures.</li>
   </ul>		
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
-  <ul>
-  	<li>Agrega a la firma campos con los cargos atribuidos al firmante. Deben separarse los cargos con el car&aacute;cter "|" (y este no puede estar en el propio texto de ning&uacute;n cargo). En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>signerOnRoles</code>:</li>
+  <ul>>
+  	<li>Add fields to the signature with the charges attributed to the signer. The charges must be separated with the "|" car&aacute;cter (and this cannot be in the same text of ning&uacute;n charge). In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con la ciudad en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>firmProductionCity</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the city in which the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionProvince</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con la provincia en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>firmProductionProvince</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the province in which the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signatureProductionPostalCode</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con el c&oacute;digo postal en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>firmProductionPostalCode</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the postal code in which the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signatureProductionCountry</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con el pa&iacute;s en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>firmProductionCountry</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the page where the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>referencesDigestMethod</code>:</li>
-  	<ul>
-  	<li><code>http://www.w3.org/2000/09/xmldsig#sha1</code>:	Usa el algoritmo SHA1 para el c&aacute;lculo de las huellas digitales de las referencias XML firmadas.</li>
-  	<li><code>http://www.w3.org/2001/04/xmlenc#sha256</code>:	Usa el algoritmo SHA-256 para el c&aacute;lculo de las huellas digitales de las referencias XML firmadas.</li>
-  	<li><code>http://www.w3.org/2001/04/xmlenc#sha512</code>:	Usa el algoritmo SHA-512 para el c&aacute;lculo de las huellas digitales de las referencias XML firmadas. Este es el comportamiento por defecto.</li>
+  <li style="margin-top: 10pt"><code> DigestMethod</code>:</li>
+  	<ul>>
+  	<li><code>http://www.w3.org/2000/09/xmldsig#sha1</code>:Uses the SHA1 algorithm to calculate fingerprints of signed XML references.</li>
+  	<li><code>http://www.w3.org/2001/04/xmlenc#sha256</code>:Uses the SHA-256 algorithm to calculate fingerprints of signed XML references.</li>
+  	<li><code>http://www.w3.org/2001/04/xmlenc#sha512</code>:Uses the SHA-512 algorithm for calculating fingerprints of signed XML references. This is the default behavior.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>mimeType</code>:</li>
-  <ul>
-  	<li>MIME-Type de los datos a firmar. Si no se indica este par&aacute;metro el sistema intenta auto-detectar el tipo, estableciendo el m&aacute;s aproximado (que puede no ser el estrictamente correcto).</li>
+  <ul>>
+  	<li>MIME-Type of the data to be signed. If this parameter is not indicated, the system tries to self-detect the type, establishing the approximate parameter (which may not be the strictly correct one).
   </ul>	
   <li style="margin-top: 10pt"><code>encoding</code>:</li>
-  <ul>
-  	<li>URI con la codificaci&oacute;n de los datos a firmar (ver la  documentaci&oacute;n del elemento Object de XMLDSig para m&aacute;s informaci&oacute;n). Un uso incorrecto de este par&aacute;metro puede provocar la generaci&oacute;n de una firma inv&aacute;lida. Si se proporcionan datos a firmar previamente codificados en Base64 pero se desea sean considerados como su forma descodificada, debe establecerse este valor a http://www.w3.org/2000/09/xmldsig#base64 y especificarse el tipo real en el par&aacute;metro mimeType. Por ejemplo, para firmar una imagen PNG haciendo que la firma se refiera a su forma binaria directa, puede proporcionarse la imagen directamente codificada en Base64 indicando el encoding como http://www.w3.org/2000/09/xmldsig#base64 y el mimeType como image/png. El valor debe ser siempre una URI.</li>
+  <ul>>
+  	URI with the encoding of the data to be signed (see the documentation of the Object element of XMLDSig for further information). Improper use of this parameter may result in the generation of a valid signature. If pre-encoded data to be signed is provided in Base64 but is desired to be considered as its decoded form, this value must be set to http://www.w3.org/2000/09/xmldsig#base64 and the actual type specified in the mimeType parameter. For example, to sign a PNG image by having the signature refer to its direct binary form, the image directly encoded in Base64 can be provided with the encoding as http://www.w3.org/2000/09/xmldsig#base64 and the mimeType as image/png. The value should always be a URI.</li>
   </ul>
   <li style="margin-top: 10pt"><code>outputXmlEncoding</code>:</li>
-  <ul>
-  	<li>Codificaci&oacute;n del XML de salida. Si no se indica este valor se intenta auto-detectar a partir del XML de entrada (si los datos a firmar son un XML).</li>
+  <ul>>
+  	Encoding the output XML. If this value is not indicated, try to auto-detect from the input XML (if the data to be signed is an XML).</li>
   </ul>
   <li style="margin-top: 10pt"><code>contentTypeOid</code>:</li>
-  <ul>
-  	<li>OID o URN de tipo OID con el identificador del tipo de dato firmado. Este par&aacute;metro es complementario (que no excluyente) al par&aacute;metro mimeType.</li>
+  <ul>>
+  	<li>OID or URN type OID with the identifier of the type of data signed. This parameter is complementary (not exclusive) to the parameter mimeType.</li>
   </ul>
   <li style="margin-top: 10pt"><code>canonicalizationAlgorithm</code>:</li>
-  	<ul>
-  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315</code>:	Se firma el XML con canonizado XML 1.0 inclusivo (valor por defecto). </li>
-  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments</code>:	Se firma el XML con canonizado XML 1.0  inclusivo con comentarios.</li>
-  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#</code>: Se firma el XML con canonizado XML 1.0 exclusivo.</li>
-  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#WithComments</code>: Se firma el XML con canonizado XML 1.0 exclusivo con comentarios.</li>
+  	<ul>>
+  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315</code>:XML is signed with inclusive XML 1.0 canonization (default value). </li>
+  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments</code>:XML is signed with inclusive XML 1.0 canonization with comments.</li>
+  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#</code>: The XML is signed with exclusive XML 1.0 canonization.</li>
+  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#WithComments</code>: The XML is signed with exclusive XML 1.0 canonization with comments.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>xadesNamespace</code>:</li>
-  	<ul>
-  	<li><code>http://uri.etsi.org/01903/v1.3.2#</code>:	URL de definici&oacute;n del espacio de nombres de XAdES correspondiente a la versi&oacute;n 1.3.2 de XAdES. Este es el valor por defecto.</li>
-  	<li><code>http://uri.etsi.org/01903/v1.4.1#</code>:	URL de definici&oacute;n del espacio de nombres de XAdES correspondiente a la versi&oacute;n 1.4.1 de XAdES. Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro signedPropertiesTypeUrl para evitar incoherencias en la versi&oacute;n de XAdES.</li>
+  	<ul>>
+  	<li><code>http://uri.etsi.org/01903/v1.3.2#</code>:Definition URL of the XAdES namespace corresponding to versi&oacute;n 1.3.2 of XAdES. This is the default value.</li>
+  	<li><code>http://uri.etsi.org/01903/v1.4.1#</code>:definition URL of the XAdES namespace corresponding to versi&oacute;n 1.4.1 of XAdES. If you set this parameter you may also need to set the parameter signedPropertiesTypeUrl to avoid inconsistencies in the versi&oacute;n of XAdES.</li>
 	</ul>
  <li style="margin-top: 10pt"><code>signedPropertiesTypeUrl</code>:</li>
-  	<ul>
-  	<li><code>http://uri.etsi.org/01903#SignedProperties</code>:	URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES. Este es el valor por defecto.</li>
-  	<li><code>http://uri.etsi.org/01903/1.3.2#SignedProperties</code>:	URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES v1.3.2.</li>
-  	<li><code>http://uri.etsi.org/01903/1.4.1#SignedProperties</code>:	URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES v1.4.1. Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro xadesNamespace para evitar incoherencias en la versi&oacute;n de XAdES.</li>
+  	<ul>>
+  	<li><code>http://uri.etsi.org/01903#SignedProperties</code>:URL of definici&oacute;n type of the signed properties (Signed Properties) of XAdES. This is the default value.</li>
+  	<li><code>http://uri.etsi.org/01903/1.3.2#SignedProperties</code>:URL of definici&oacute;n of the type of the signed properties (Signed Properties) of XAdES v1.3.2.</li>
+  	<li><code>http://uri.etsi.org/01903/1.4.1#SignedProperties</code>:definici&oacute URL of the type of the signed properties (Signed Properties) of XAdES v1.4.1. If this parameter is set, the parameter xadesNamespace may also need to be set to avoid inconsistencies in the versi&oacute of XAdES.</li>
 	</ul>
-  <li style="margin-top: 10pt"><code>ignoreStyleSheets</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Si se firma un XML con hojas de estilo, ignora &eacute;stas dej&aacute;ndolas sin firmar.</li>
-  	<li><code>false</code>: Si se firma un XML con hojas de estilo, firma tambi&eacute;n las hojas de estilo (valor por defecto, consultar notas adicionales sobre firma de hojas de estilo).</li>
+  <li style="margin-top: 10pt"><code>｟<EX_3/>｠ StyleSheets</code>:</li>
+  	<ul>>
+  	<li><code>true</code>: If you sign an XML with stylesheets, ignore unsigned dej&aacute;ndolas.</li>
+  	<li><code>false</code>: If you sign an XML with stylesheets, also sign the stylesheets (default value, refer to additional notes on stylesheet signing).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>avoidBase64Transforms</code>:</li>
-  	<ul>
-  	<li><code>true</code>: No declara transformaciones Base64 incluso si son necesarias.</li>
-  	<li><code>false</code>: Declara las transformaciones Base64 cuando se han codificado internamente los datos a firmar en Base64 (valor por defecto).</li>
+  	<ul>>
+  	<li><code>true</code>: Does not declare Base64 transformations even if they are needed.</li>
+  	<li><code>false</code>: Declares Base64 transformations when the data to be signed in Base64 has been encoded internally (default value).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>headless</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Evita que se muestren di&aacute;logos gr&aacute;ficos adicionales al usuario (como por ejemplo, para la dereferenciaci&oacute;n de hojas de estilo enlazadas con rutas relativas).</li>
-  	<li><code>false</code>: Permite que se muestren di&aacute;logos gr&aacute;ficos adicionales al usuario.</li>
+  	<ul>>
+  	<li><code>true</code>: Prevents additional graphical logos from being displayed to the user (such as for referencing style sheets linked to relative paths).
+  	<li><code>false</code>: Allows additional graphic logos to be displayed to the user.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>xmlTransforms</code>:</li>
-  <ul>
-  	<li>N&uacute;mero de transformaciones a aplicar al contenido firmado. Debe indicarse posteriormente igual n&uacute;mero de par&aacute;metros xmlTransformnType, sustituyendo n por un ordinal consecutivo, comenzando en 0 (ver notas adicionales sobre indicaci&oacute;n de transformaciones adicionales).</li>
+  <ul>>
+  	<li>Number of transformations to apply to the signed content. The same number of xmlTransformnType parameters should be indicated later, replacing with a consecutive ordinal, starting at 0 (see additional notes on indication of additional transformations).</li>
   </ul>
  <li style="margin-top: 10pt"><code>xmlTransformnType</code>:</li>
-  	<ul>
-  	<li><code>http://www.w3.org/2000/09/xmldsig#base64</code>:	Indica que los datos que se proporcionan para firmar ya est&aacute;n codificados en Base64 y se debe declarar esta transformaci&oacute;n adicional para que se decodifiquen antes de firmarlos. Esta transformaci&oacute;n Base64 es adicional a la transformaci&oacute;n necesaria para pasar los datos a trav&eacute;s de los m&eacute;todos de firma de Autofirma.</li>
-  	<li><code>http://www.w3.org/TR/1999/REC-xpath-19991116</code>:	El contenido se debe procesar mediante esta transformaci&oacute;n XPATH antes de ser firmado. &uacute;nicamente es aplicable cuando se firma contenido XML.</li>
-  	<li><code>http://www.w3.org/2002/06/xmldsig-filter2</code>:	El contenido se debe procesar mediante esta transformaci&oacute;n XPATH2 antes de ser firmado. &uacute;nicamente es aplicable cuando se firma contenido XML.</li>
+  	<ul>>
+  	<li><code>http://www.w3.org/2000/09/xmldsig#base64</code>: Indicates that the data that is provided for signing is already encoded in Base64 and this additional transformation must be declared so that it is decoded before signing. This Base64 transformation is in addition to the transformation needed to pass the data through the Autosignature signature methods.
+  	<li><code>http://www.w3.org/TR/1999/REC-xpath-19991116</code>: Content must be processed by this XPATH transform before being signed. This is only applicable when signing XML content.</li>
+  	<li><code>http://www.w3.org/2002/06/xmldsig-filter2</code>: The content must be processed by this XPATH2 transformation before being signed. This is only applicable when signing XML content.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>xmlTransformnSubtype</code>:</li>
-  <ul>
-  	<li>Subtipo de la transformaci&oacute;n n. Los valores aceptados y sus funcionalidades dependen del valor indicado en xmlTransformnType.</li>
+  <ul>>
+  	Subtype of transformation n. Accepted values and their functionalities depend on the value indicated in xmlTransformnType.</li>
   </ul>
   <li style="margin-top: 10pt"><code>xmlTransformnBody</code>:</li>
-  <ul>
-  	<li>Cuerpo de la transformaci&oacute;n n. Los valores aceptados y sus funcionalidades dependen del valores indicados en xmlTransformnType y en xmlTransformnSubtype.</li>
+  <ul>>
+  	Body of the transformation n. Accepted values and their functionalities depend on the values indicated in xmlTransformnType and xmlTransformnSubtype.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>nodeToSign</code>:</li>
-  <ul>
-  	<li>Identificador del nodo (establecido mediante el atributo "Id") que se desea firmar dentro de un XML.</li>
+  <ul>>
+  	<li>Node identifier (set by the "Id" attribute) to be signed within an XML.</li>
   </ul>	
-<li style="margin-top: 10pt"><code>commitmentTypeIndications</code>:</li>
-  <ul>
-  	<li>N&uacute;mero de CommitmentTypeIndications que se van a declarar. Estos son los motivos que se declaran para la firma. Los valores concretos se especifican con commitmentTypeIndicationnIdentifier y commitmentTypeIndicationnDescription, donde ‘n’ va desde 0 hasta el valor menos 1 indicado en esta propiedad.</li>
+<li style="margin-top: 10pt"><code>disentTypeIndications</code>:</li>
+  <ul>>
+  	<li>N&uacute;mer of ConflicttypeIndications to be declared. These are the reasons that are stated for the signature. The particular values are specified with both diskTypeIndicationnIdentifier and diskTypeIndicationnDescription, where ‘n’ goes from 0 to the minus 1 value indicated in this property.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Identifier</code>:</li>
-  	<ul>
-  	<li><code>1</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de origen".</li>
-  	<li><code>2</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de recepci&oacute;n".</li>
-  	<li><code>3</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de entrega".</li>
-  	<li><code>4</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de env&iacute;o".</li>
-  	<li><code>5</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de aprobaci&oacute;n".</li>
-  	<li><code>6</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de creaci&oacute;n".</li>
+  <li style="margin-top: 10pt"><code>discTypeIndication<i><b>n</b></i>Identifier</code>:</li>
+  	<ul>>
+  	<li><code>1</code>: Sets the n&uacute DiscTypeIndications; mer <i><b>n</b></i> (counting from zero) to be "Proof of origin".</li>
+  	<li><code>2</code>:Sets the n&uacute;mer Disclaimer <i><b><n</b><i> (counting from zero) to be "Receptionist test".</li>
+  	<li><code>3</code>:Sets the n&uacute;mer Disclaimer <i><b>n</b></i> (counting from zero) to be "Proof of Delivery".</li>
+  	<li><code>4</code>:Sets the n&uacute DiscTypeIndications <i><b><n</b></i> (counting from zero) to be "Test of env&iacute;o".
+  	<li><code>5</code>:Sets the n&uacute;mer <i><b>n</b></i> (counting from zero) to be "Approval test;n".</li>
+  	<li><code>6</code>: Sets the DiscectonTypeIndications (number <i><b><n</b><i> (count from zero) to be "Creation test".
 	</ul>
-  <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Description</code>:</li>
-  <ul>
-  	<li>Establece la descripci&oacute;n del CommitmentTypeIndications n&uacute;mero <i><b>n</b></i>. Este atributo es opcional.</li>
+  <li style="margin-top: 10pt"><code>discTypeIndication<i><b>n</b></i>Description</code>:</li>
+  <ul>>
+  	<li> Sets the description of the JitTypeIndications n&uacute;mer <i><b>n</b></i>. This attribute is optional.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>DocumentationReferences</code>:</li>
-  <ul>
-  	<li>Lista de URL separadas por el car&aacute;cter '|' que se aportan como referencias documentales del CommitmentTypeIndication n&uacute;mero <i><b>n</b></i> (atributo opcional). Las URL de la lista no pueden contener el car&aacute;cter '|' (ya que este se usa como separador).</li>
+  <li style="margin-top: 10pt"><code>discTypeIndication<i><b>n</b></i>Documentation References</code>:</li>
+  <ul>>
+  	<li>List of URLs separated by the car&aacute;cter '|' that are provided as documentary references of the Engagement TypeIndication n&uacute;mer <i><b>n</b></i> (optional attribute). The URLs in the list cannot contain the car&aacute;cter '|' (as this is used as a separator).</li>
   </ul>
-  <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>CommitmentTypeQualifiers</code>:</li>
-  <ul>
-  	<li>Lista de indicadores textuales separados por el car&aacute;cter '|' que se aportan como calificadores adicionales del CommitmentTypeIndication n&uacute;mero <i><b>n</b></i> (atributo opcional). Normalmente son OID. Los elementos de la lista no pueden contener el car&aacute;cter '|' (ya que este se usa como separador).</li>
+  <li style="margin-top: 10pt"><code>discounttypeIndication<i><b>n</b></i>DiscounttypeQualifiers</code>:</li>
+  <ul>>
+  	<li>List of textual indicators separated by the car&aacute;cter '|' that are provided as additional qualifiers of the Engagement TypeIndication n&uacute;mer <i><b>n</b></i> (optional attribute). They are usually OID. The items in the list cannot contain the car&aacute;cter '|' (as this is used as a separator).</li>
   </ul>
   </ul>
 
+## Signatures Invoice Electr&oacute;nica
 
-  <h3>Opciones de configuraci&oacute;n de firmas de Factura Electr&oacute;nica</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas de factura electr&oacute;nica (FacturaE).</p>  
-  <ul>
-  <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con la ciudad en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+The configuration properties supported by the electronic invoice signatures (Invoice E) are listed below.
+
+  <ul>>
+  <li style="margin-top: 10pt"><code>firmProductionCity</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the city in which the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionProvince</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con la provincia en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>firmProductionProvince</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the province in which the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signatureProductionPostalCode</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con el c&oacute;digo postal en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>firmProductionPostalCode</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the postal code in which the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signatureProductionCountry</code>:</li>
-  <ul>
-  	<li>Agrega a la firma un campo con el pa&iacute;s en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  <li style="margin-top: 10pt"><code>firmProductionCountry</code>:</li>
+  <ul>>
+  	<li>Add to the signature a field with the page where the signature is made. In the event that an XML is signed, the encoding of the used text must conform to the signed XML.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>xadesNamespace</code>:</li>
-  <ul>
-  	<li>URL de definici&oacute;n del espacio de nombres de XAdES (el uso de este par&aacute;metro puede condicionar la declaraci&oacute;n de versi&oacute;n de XAdES). Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro signedPropertiesTypeUrl para evitar incoherencias en la versi&oacute;n de XAdES.</li>
+  <ul>>
+  	definition URL of the XAdES namespace (the use of this parameter may condition the XAdES version statement). If you set this parameter you may also need to set the parameter signedPropertiesTypeUrl to avoid inconsistencies in the versi&oacute;n of XAdES.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>signedPropertiesTypeUrl</code>:</li>
-  <ul>
-  	<li>URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES. Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro xadesNamespace para evitar incoherencias en la versi&oacute;n de XAdES. Si no se establece se usa el valor por defecto: http://uri.etsi.org/01903#SignedProperties.</li>
+  <ul>>
+  	<li>URL defining the type of the signed properties (Signed Properties) of XAdES. If this parameter is set, the parameter xadesNamespace may also need to be set to avoid inconsistencies in the XAdES version. If it is not set, the default value is used: http://uri.etsi.org/01903#SignedProperties.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
-  	<ul>
-  	<li><code>emisor</code>:	Declara que el firmante es el emisor de la factura. Este es el valor por defecto.</li>
-  	<li><code>receptor</code>:	Declara que el firmante es el receptor de la factura.</li>
-  	<li><code>tercero</code>:	Declara que el firmante es un tercero con respecto a la factura.</li>
-  	<li><code>supplier</code>:	Declara que el firmante es el emisor de la factura.</li>
-  	<li><code>customer</code>:	Declara que el firmante es el receptor de la factura.</li>
-  	<li><code>third party</code>:	Declara que el firmante es un tercero con respecto a la factura.</li>
+  <li style="margin-top: 10pt"><code>signerOnRoles</code>:</li>
+  	<ul>>
+  	<li><code>issuer</code>:Declares that the signer is the issuer of the invoice. This is the default value.</li>
+  	<li><code>receiver</code>:Declares that the signer is the recipient of the invoice.</li>
+  	<li><code>third</code>:Declares that the signer is a third party with respect to the invoice.</li>
+  	<li><code>supplier</code>:Declares that the signer is the issuer of the invoice.</li>
+  	<li><code>customer</code>:Declares that the signer is the recipient of the invoice.</li>
+  	<li><code>third party</code>:Declares that the signer is a third party with respect to the invoice.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
-  <ul>
-  	<li><code>http://www.facturae.es/politica_de_firma_formato_facturae/politica_de_firma_formato_facturae_v3_1.pdf</code>:	Identificador de la pol&iacute;tica de firma 3.1. Este es el valor por defecto.</li>
+  <ul>>
+  	<li><code>http://www.facturae.es/politica_de_firma_formato_facturae/politica_de_firma_formato_facturae_v3_1.pdf</code>: Signature policy identifier 3.1. This is the default value.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
-  <ul>
-  	<li><code>Ohixl6upD6av8N7pEvDABhEL6hM=</code>:	Huella digital para configurar la pol&iacute;tica de firma 3.1. Este es el valor por defecto.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier Hash</code>:</li>
+  <ul>>
+  	<li><code>Ohixl6upD6av8N7pEvDABhEL6hM=</code>:Fingerprint to configure signature policy 3.1. This is the default value.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
-  	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier HashAlgorithm</code>:</li>
+  	<ul>>
+  	<li><code>SHA1</code>: Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed; by the SHA1 algorithm.</li>
+  	<li><code>SHA-256</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-256 algorithm.</li>
+  	<li><code>SHA-384</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is calculated; by the SHA-384 algorithm.</li>
+  	<li><code>SHA-512</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-512 algorithm.</li>
 	</ul>
   </ul>
 
+## Signatures PAdES
 
-  <h3>Opciones de configuraci&oacute;n de firmas PAdES</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas PAdES.</p>
-  <ul>  
-  <li style="margin-top: 10pt"><code>includeOnlySignningCertificate</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Indica que debe incluirse en la firma &uacute;nicamente el certificado del firmante.</li>
-  	<li><code>false</code>: Indica que debe incluirse en la firma toda la cadena de certificaci&oacute;n del certificado firmante. Valor por defecto.</li>
+The configuration properties supported by the PAdES signatures are listed below.
+
+  <ul>>  
+  <li style="margin-top: 10pt"><code>SelectSignningCertificate</code>:</li>
+  	<ul>>
+  	<li><code>true</code>: Indicates that the signer's certificate should be included in the signature only.</li>
+  	<li><code>false</code>: Indicates that the entire certification chain of the signing certificate should be included in the signature. Default value.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>alwaysCreateRevision</code>:</li>
-  	<ul>
-  	<li><code>true</code>: Siempre crear&aacute; una revisi&oacute;n al firmar. Requiere que el documento cumpla la especificaci&oacute;n PDF 1.7 (ISO 32000-1:2008)</li>
-  	<li><code>false</code>: No crear&aacute; revisi&oacute;n en la primera firma y s&iacute; en las siguientes.</li>
+  	<ul>>
+  	<li><code>true</code>: Always create&aacute; a review when signing. Requires the document to comply with the specification PDF 1.7 (ISO 32000-1:2008)</li>
+  	<li><code>false</code>: Do not create&aacute; check in the first signature and s&iacute; in the following.</li>
 	</ul>
-  <li style="margin-top: 10pt"><code>signatureField</code>:</li>
-  <ul>
-  	<li>Nombre del campo de firma preexistente en el que insertar la firma.</li>
+  <li style="margin-top: 10pt"><code>firmField</code>:</li>
+  <ul>>
+  	<li>Name of the pre-existing signature field in which to insert the signature.</li>
   </ul>
-   <li style="margin-top: 10pt"><code>signaturePages</code>:</li>
-  <ul>
-  	<li>Indica las p&aacute;ginas en las que debe aparecer visible la firma.</li>
-  	<li>Admite los siguientes valores:</li>
-  	<ul>
-	  <li><code>all</code>: Para indicar que la firma visible aparezca en todas las p&aacute;ginas del documento, se le deber&aacute; de dar este valor. </li>
-	  <li><code>append</code>: Si la firma visible debe de aparecer en una nueva p&aacute;gina en blanco a&ntilde;adida al final del documento, se le deber&aacute; de dar este valor.</li>
-	  <li>P&aacute;gina o listado de p&aacute;ginas: En esta opci&oacute;n se permite seleccionar la p&aacute;gina o rango de p&aacute;ginas donde aparecer&aacute; la firma
-	  	visible. Si se desea indicar una p&aacute;gina o varias p&aacute;ginas donde estampar la firma visible, es posible indicando p&aacute;gina a p&aacute;gina con una 
-	  	separaci&oacute;n de comas (<code>1,4,7</code>: Se estampa en las p&aacute;ginas 1, 4 y 7) o indicando un rango de p&aacute;ginas a trav&eacute;s de un gui&oacute;n 
-	  	(<code>1-8</code>: Se estampa en las p&aacute;ginas desde la 1 hasta la 8). Tal y como se explica en el p&aacute;rrafo anterior, se permite indicar las p&aacute;ginas 
-	  	con un valor negativo, donde se comenzar&aacute; desde el final (<code>1,-1</code>: Se estampar&aacute; en la primera y &uacute;ltima p&aacute;gina).</li>
+   <li style="margin-top: 10pt"><code>firmPages</code>:</li>
+  <ul>>
+  	<li>Indicates the pages where the signature should be visible.</li>
+  	<li>Supports the following values:</li>
+  	<ul>>
+	  <li><code>all</code>: To indicate that the visible signature appears on all pages of the document, you must give this value. </li>
+	  <li><code>append</code>: If the visible signature should appear on a new page, click on a blank page at the end of the document, it should be added; if this value is given.</li>
+	  <li>p&aacute;gina or listing of p&aacute;gina: In this option it is allowed to select the page or range of pages where to appear; the signature
+	  	Visible. If it is desired to indicate a page or several pages where to stamp the visible signature, it is possible to indicate page to page with a page. 
+	  	separation of commas (<code>1,4,7</code>: Stamped on pages 1, 4 and 7) or indicating a range of pages through a guide 
+	  	(<code>1-8</code>: Stamped on pages 1 through 8). As explained in the previous paragraph, the pages are allowed to be indicated. 
+	  	with a negative value, where it will start; from the end (<code>1,-1</code>: It will be stamped; in the first and last page).</li>
   	</ul>
   </ul>
-  <li style="margin-top: 10pt"><code>signaturePositionOnPageLowerLeftX</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda  del campo de firma visible.</li>
+  <li style="margin-top: 10pt"><code>firmPositionOnPageLowerLeftX</code>:</li>
+  <ul>>
+  	Integer with the horizontal coordinate from the lower left corner of the page to the lower left corner of the visible signature field.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signaturePositionOnPageLowerLeftY</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda  del campo de firma visible.</li>
+  <li style="margin-top: 10pt"><code>firmPositionOnPageLowerLeftY</code>:</li>
+  <ul>>
+  	Integer with vertical coordinate from the lower left corner of the page to the lower left corner of the visible signature field.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signaturePositionOnPageUpperRightX</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha  del campo de firma visible.</li>
+  <li style="margin-top: 10pt"><code>firmPositionOnPageUpperRightX</code>:</li>
+  <ul>>
+  	Integer with the horizontal coordinate from the lower left corner of the page to the upper right corner of the visible signature field.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signaturePositionOnPageUpperRightY</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha  del campo de firma visible.</li>
+  <li style="margin-top: 10pt"><code>firmPositionOnPageUpperRightY</code>:</li>
+  <ul>>
+  	Integer with the vertical coordinate from the lower left corner of the page to the upper right corner of the visible signature field.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureRubricImage</code>:</li>
-  <ul>
-  	<li>Ruta del fichero con la imagen JPEG de la imagen a mostrar aplicar en la firma visible PDF. Tambi&eacute;n puede indicarse directamente el Base 64 de la imagen.</li>
+  <li style="margin-top: 10pt"><code>RubricImage</code>:</li>
+  <ul>>
+  	<li>File path with the JPEG image of the image to be displayed apply in the visible PDF signature. The Base 64 of the image can also be indicated directly.</li>
   </ul>
   <li style="margin-top: 10pt"><code>layer2Text</code>:</li>
-  <ul>
-  	<li>Texto que mostrar en el campo de firma visible.</li>
+  <ul>>
+  	<li>Text to display in the visible signature field.</li>
   </ul>
   <li style="margin-top: 10pt"><code>layer2FontFamily</code>:</li>
-  <ul>
-  	<li><code>0</code>: El texto de la firma visible se mostrar&aacute; con fuente Courier. Este es el valor por defecto.</li>
-  	<li><code>1</code>: El texto de la firma visible se mostrar&aacute; con fuente Helv&eacute;tica.</li>
-  	<li><code>2</code>: El texto de la firma visible se mostrar&aacute; con fuente Times Roman.</li>
-  	<li><code>3</code>: El texto de la firma visible se mostrar&aacute; con fuente Symbol.</li>
-  	<li><code>4</code>: El texto de la firma visible se mostrar&aacute; con fuente ZapfDingBats.</li>
+  <ul>>
+  	<li><code>0</code>: Visible signature text will be displayed; with Courier font. This is the default value.</li>
+  	<li><code>1</code>: The visible signature text will be displayed; with Helv&eacute font;tica.</li>
+  	<li><code>2</code>: Visible signature text will be shown&aacute; with Times Roman font.</li>
+  	<li><code>3</code>: Visible signature text will be displayed; with Symbol font.</li>
+  	<li><code>4</code>: Visible signature text will be shown&aacute; with ZapfDingBats font.</li>
   </ul>
   <li style="margin-top: 10pt"><code>layer2FontSize</code>:</li>
-  <ul>
-  	<li>Tama&ntilde;o de fuente del texto de la firma visible.</li>
+  <ul>>
+  	<li>Tama&ntilde;o of visible signature text font.</li>
   </ul>
   <li style="margin-top: 10pt"><code>layer2FontStyle</code>:</li>
-  <ul>
-  	<li><code>0</code>: Texto de la firma visible sin estilo. Valor por defecto.</li>
-  	<li><code>1</code>: Texto de la firma visible en negrita.</li>
-  	<li><code>2</code>: Texto de la firma visible en cursiva.</li>
-  	<li><code>4</code>: Texto de la firma visible subrayado.</li>
-  	<li><code>8</code>: Texto de la firma visible tachado.</li>
+  <ul>>
+  	<li><code>0</code>: Signature text visible without style. Default value.</li>
+  	<li><code>1</code>: Signature text visible in bold.</li>
+  	<li><code>2</code>: Signature text visible in italics.</li>
+  	<li><code>4</code>: Signature text visible underlined.</li>
+  	<li><code>8</code>: Visible signature text crossed out.</li>
   </ul>
   <li style="margin-top: 10pt"><code>layer2FontColor</code>:</li>
-  <ul>
-  	<li><code>black</code>: Texto de la firma visible sin estilo. Valor por defecto.</li>
-  	<li><code>white</code>: El texto de la firma visible ser&aacute; de color blanco.</li>
-  	<li><code>gray</code>: El texto de la firma visible ser&aacute; de color gris.</li>
-  	<li><code>lightGray</code>: El texto de la firma visible ser&aacute; de color gris claro.</li>
-  	<li><code>darkGray</code>: El texto de la firma visible ser&aacute; de color gris oscuro.</li>
-  	<li><code>red</code>: El texto de la firma visible ser&aacute; de color rojo.</li>
-  	<li><code>pink</code>: El texto de la firma visible ser&aacute; de color rosa.</li>
+  <ul>>
+  	<li><code>black</code>: Signature text visible without style. Default value.</li>
+  	<li><code>white</code>: The text of the visible signature is&aacute; white.</li>
+  	<li><code>gray</code>: The text of the visible signature ser&aacute; gray.</li>
+  	<li><code>lightGray</code>: The text of the visible signature ser&aacute; light gray.</li>
+  	<li><code>darkGray</code>: The text of the visible signature ser&aacute; dark gray.</li>
+  	<li><code>red</code>: The text of the visible signature ser&aacute; red.</li>
+  	<li><code>pink</code>: The text of the visible signature ser&aacute; pink.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>obfuscateCertText</code>:</li>
-  <ul>
-  	<li><code>true</code>: Se ofuscan los identificadores de usuario extraidos del CN o DN del certificado y mostrados en la firma visible PDF. No se ofuscan los datos de los certificados de seud&oacute;nimo. Este es el valor por defecto.</li>
-  	<li><code>false</code>: No se ofusca la informaci&oacute;n de los certificados.</li>
+  <li style="margin-top: 10pt"><code>obfuscatCertText</code>:</li>
+  <ul>>
+  	<li><code>true</code>: The user identifiers extracted from the CN or DN of the certificate and displayed in the visible signature PDF are obfuscated. The data of the minimum certificates are not obfuscated. This is the default value.</li>
+  	<li><code>false</code>: Certificate information is not obfuscated.</li>
   </ul>
   <li style="margin-top: 10pt"><code>obfuscationMask</code>:</li>
-  <ul>
-  	<li>Criterios de ofuscaci&oacute;n de los identificadores de usuario en las firmas visibles PDF. Debe mostrar el siguiente patr&oacute;n:</li>
-		<ul><li><code>caracter;longitudDigitos;posiciones;desplazamiento</code></li></ul>
-	<li>En este patr&oacute;n:</li>
-	<ul>
-	  <li><code>caracter</code>: Es el car&aacute;cter que usar para ofuscar caracteres.</li>
-	  <li><code>longitudDigitos</code>: N&uacute;mero m&iacute;nimo de d&iacute;gitos que debe tener una cadena de texto para que se considere que debe ofuscarse.</li>
-	  <li><code>posiciones</code>: Listado de posiciones que indica qu&eacute; caracteres deben mostrarse. El listado se expresa con una sucesi&oacute;n de <code>true/false</code> separados por comas (','), en donde <code>true</code> indica que el car&aacute;cter debe mostrarse y <code>false</code> que no.</li>
-	  <li><code>desplazamiento</code>: Indica si se admite el desplazamiento de posiciones de la m&aacute;scara para mostrar todos los caracteres indicados (<code>true</code>) o si esta debe respetarse (<code>false</code>).</li>
+  <ul>>
+  	<li>Ofuscaci&oacute criteria of user identifiers in visible signatures PDF. It should show the following patr&oacute;n:</li>
+		<ul><li><code>character;lengthDigits;positions;offset</code></li></ul>
+	<li>In this patr&oacute;n:</li>
+	<ul>>
+	  <li><code>character</code>: It is the car&aacute;cter to use to obfuscate characters.</li>
+	  <li><code>length Digits</code>: The minimum number of digits a text string must have to be considered to be obfuscated.</li>
+	  <li><code>positions</code>: List of positions indicating qu&eacute; characters should be displayed. The listing is expressed with an event of <code>true/false</code> separated by commas (','), where <code>true</code> indicates that the car&aacute;cter should be displayed and <code>false</code> not.</li>
+	  <li><code>offset</code>: Indicates whether the shift of positions of the m&aacute;scara is supported to show all the indicated characters (<code>true</code>) or whether this should be respected (<code>false</code>).
 	</ul>
   </ul>
-  <li style="margin-top: 10pt"><code>visibleSignature</code>:</li>
-  <ul>
-  	<li><code>default</code>: Se realizar&aacute; firma visible PDF si se han proporcionado los par&aacute;metros con el &aacute;rea y la p&aacute;gina de firma. Este es el valor por defecto.</li>
-  	<li><code>want</code>: El usuario debe seleccionar el &aacute;rea de firma visible. En caso de cancelar el proceso:</li>
-	<ul>
-	  <li>Si la petici&oacute;n tambi&eacute;n incluye los par&aacute;metros de &aacute;rea de firma visible (posici&oacute;n y p&aacute;gina), se usar&aacute;n dichos par&aacute;metros y se continuar&aacute; con el proceso de firma.</li>
-	  <li>Si la petici&oacute;n no incluye los par&aacute;metros de &aacute;rea de firma visible, se cancelar&aacute; el proceso de firma.</li>
+  <li style="margin-top: 10pt"><code>displaySignature</code>:</li>
+  <ul>>
+  	<li><code>default</code>: Perform&aacute; PDF visible signature if the parameters with the signature tab and the signature tab have been provided. This is the default value.</li>
+  	<li><code>want</code>: The user must select the visible signature area. If you cancel the process:</li>
+	<ul>>
+	  If the profile also includes the visible signature parameters (posici&oacute;n and pagina), those parameters will be used and continued with the signature process.
+	  If the request does not include the visible signature parameters, it is cancelled; the signature process.</li>
     </ul>
-	<li><code>optional</code>: El usuario podr&aacute; elegir si desea incluir o no el &aacute;rea de firma visible. En caso de cancelar el proceso:</li>
-	<ul>
-	  <li>Si la petici&oacute;n tambi&eacute;n incluye los par&aacute;metros de &aacute;rea de firma visible (posici&oacute;n y p&aacute;gina), se usar&aacute;n dichos par&aacute;metros y se continuar&aacute; con el proceso de firma.</li>
-	  <li>Si la petici&oacute;n no incluye los par&aacute;metros de &aacute;rea de firma visible, se realizar&aacute; una firma no visible.</li>
+	<li><code>optional</code>: The user will be able to choose whether or not to include the visible signature area. If you cancel the process:</li>
+	<ul>>
+	  If the profile also includes the visible signature parameters (posici&oacute;n and pagina), those parameters will be used and continued with the signature process.
+	  If the request does not include the visible signature parameters, it will be performed; a non-visible signature.</li>
     </ul>
   </ul>
-  <li style="margin-top: 10pt"><code>visibleAppearance</code>:</li>
-  <ul>
-  	<li><code>default</code>: Se aplicar&aacute; el aspecto por defecto para la firma visible PDF o, si se proporcionaron los par&aacute;metros de aspecto, el aspecto configurado. Este es el valor por defecto.</li>
-  	<li><code>custom</code>: El usuario puede elegir el aspecto de la firma visible. En caso de cancelar el proceso, se usar&aacute; el aspecto por defecto.</li>
+  <li style="margin-top: 10pt"><code>displayAppearance</code>:</li>
+  <ul>>
+  	<li><code>default</code>: The default appearance for the visible PDF signature or, if the aspect parameters were provided, the configured appearance. This is the default value.</li>
+  	<li><code>custom</code>: The user can choose the appearance of the visible signature. If you cancel the process, use&aacute; the default aspect.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureRotation</code>:</li>
-  <ul>
-  	<li><code>0</code>: No rota el texto del campo de firma. Este es el valor por defecto.</li>
-  	<li><code>90</code>: Rota 90 grados en sentido horario el texto del campo de firma. Se ignorará cualquier configuración de imagen de firma.</li>
-  	<li><code>180</code>: Rota 180 grados en sentido horario el texto del campo de firma. Se ignorará cualquier configuración de imagen de firma.</li>
-  	<li><code>270</code>: Rota 270 grados en sentido horario el texto del campo de firma. Se ignorará cualquier configuración de imagen de firma.</li>
+  <li style="margin-top: 10pt"><code>firmRotation</code>:</li>
+  <ul>>
+  	<li><code>0</code>: Does not rotate the signature field text. This is the default value.</li>
+  	<li><code>90</code>: Rotate the signature field text 90 degrees clockwise. Any signature image settings will be ignored.</li>
+  	<li><code>180</code>: Rotate the signature field text 180 degrees clockwise. Any signature image settings will be ignored.</li>
+  	<li><code>270</code>: Rotate 270 degrees clockwise the signature field text. Any signature image settings will be ignored.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>includeQuestionMark</code>:</li>
-  <ul>
-  	<li><code>true</code>: Permitirse al lector de PDF mostrar junto a la firma visible una marca que índique el resultado obtenido al validarla. La apariencia de esta marca depende completamente del lector de PDF utilizado y es este el que decide si se muestra. Por ejemplo, la marca podría no mostrarse cuando se definiese una imagen de fondo en la firma.</li>
-  	<li><code>false</code>: No permite mostrar la marca con el resultado de la validación. Este es el valor por defecto.</li>
+  <li style="margin-top: 10pt"><code>Include questionMark</code>:</li>
+  <ul>>
+  	<li><code>true</code>: Allow the PDF reader to display next to the visible signature a mark indicating the result obtained by validating it. The appearance of this brand completely depends on the PDF reader used and it is this one that decides if it is displayed. For example, the mark might not be displayed when a background image is defined in the signature.</li>
+  	<li><code>false</code>: Does not allow to display the mark with the result of the validation. This is the default value.</li>
   </ul>
   <li style="margin-top: 10pt"><code>image</code>:</li>
-  <ul>
-  	<li>Ruta del fichero de imagen JPEG que insertar en el documento antes de firmarlo. Tambi&eacute;n puede indicarse directamente el Base 64 de la imagen. Este par&aacute;metro s&oacute;lo se puede utilizar en la primera firma del documento.</li>
+  <ul>>
+  	<li>Path of the JPEG image file to insert into the document before signing it. The Base 64 of the image may also be indicated directly. This parameter can be used in the first signature of the document.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePage</code>:</li>
-  <ul>
-  	<li>N&uacute;mero de la p&aacute;gina del documento PDF en la que insertar la imagen.</li>
-  	<li><code>0</code>: Insertar en todas las p&aacute;ginas</li>
-  	<li><code>-1</code>: Insertar imagen en la &uacute;ltima p&aacute;gina.</li>
+  <ul>>
+  	<li>Page number of the PDF document in which to insert the image.</li>
+  	<li><code>0</code>: Insert in all pages</li>
+  	<li><code>-1</code>: Insert image in the last page.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageLowerLeftX</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda de la imagen.</li>
+  <ul>>
+  	Integer with the horizontal coordinate from the lower left corner of the page to the lower left corner of the image.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageLowerLeftY</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda de la imagen.</li>
+  <ul>>
+  	Integer with the vertical coordinate from the lower left corner of the page to the lower left corner of the image.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageUpperRightX</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha de la imagen.</li>
+  <ul>>
+  	Integer with the horizontal coordinate from the bottom left corner of the page to the top right corner of the image.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageUpperRightY</code>:</li>
-  <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha de la imagen.</li>
+  <ul>>
+  	Integer with the vertical coordinate from the bottom left corner of the page to the top right corner of the image.</li>
   </ul>
   <li style="margin-top: 10pt"><code>attach</code>:</li>
-  <ul>
-  	<li>Ruta del fichero con el contenido a a&ntilde;adir como adjunto al PDF. Tambi&eacute;n puede indicarse directamente el Base 64 de los datos. Requiere establecer attachFileName.</li>
+  <ul>>
+  	<li>File path with content a&ntilde;adir as attachment to PDF. The Database 64 of the data may also be indicated directly. Requires you to set attachFileName.</li>
   </ul>
   <li style="margin-top: 10pt"><code>attachFileName</code>:</li>
-  <ul>
-  	<li>Nombre del que asignar al fichero adjunto.</li>
+  <ul>>
+  	<li>Name of the one to assign to the attached file.</li>
   </ul>
   <li style="margin-top: 10pt"><code>attachDescription</code>:</li>
-  <ul>
-  	<li>Descripci&oacute;n del documento adjunto.</li>
+  <ul>>
+  	<li>Description of the attached document.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>certificationLevel</code>:</li>
-  <ul>
-  	<li><code>0</code>: Firma sin certificar. Esta ser&iacute;a una firma de aprobaci&oacute;n. Es el valor por defecto.</li>
-  	<li><code>1</code>: Firma certificada de autor. Tras este tipo de firma certificada, no se permite ning&uacute;n cambio posterior en el documento (no se pueden agregar firmas, ni rellenar formularios).</li>
-  	<li><code>2</code>: Firma certificada de autor para formularios. Tras este tipo de firma certificada, s&oacute;lo se permite el relleno de los campos de formulario (no se pueden agregar firmas).</li>
-  	<li><code>3</code>: Firma certificada com&uacute;n. Tras este tipo de firma certificada, s&oacute;lo se permite el relleno de los campos de formulario y la creaci&oacute;n de firmas de aprobaci&oacute;n.</li>
+  <li style="margin-top: 10pt"><code>certificlevel</code>:</li>
+  <ul>>
+  	<li><code>0</code>: Uncertified signature. This will be a successful signature. It is the default value.</li>
+  	<li><code>1</code>: Certified author signature. After this type of certified signature, no subsequent change in the document is allowed (you cannot add signatures, or fill out forms).</li>
+  	<li><code>2</code>: Certified author signature for forms. After this type of certified signature, s&oacute;lo the filling of the form fields is allowed (you cannot add signatures).</li>
+  	<li><code>3</code>: Certified firm com&uacute;n. After this type of certified signature, it is allowed to fill in the form fields and create approval signatures.</li>
   </ul>
   <li style="margin-top: 10pt"><code>compressPdf</code>:</li>
-  <ul>
-  	<li><code>true</code>: Comprime el PDF firmado para que ocupe menos tama&ntilde;o. S&oacute;lo se aplica si se trata de un PDF v4 o superior. Este es el valor por defecto.</li>
-  	<li><code>false</code>: Nunca se comprime el PDF firmado.</li>
+  <ul>>
+  	<li><code>true</code>: Compresses the signed PDF to take less size; or It applies if it is a PDF v4 or higher. This is the default value.</li>
+  	<li><code>false</code>: Never compress the signed PDF.</li>
   </ul>
   <li style="margin-top: 10pt"><code>pdfVersion</code>:</li>
-  <ul>
-  	<li><code>2</code>: Se declara que la versi&oacute;n del PDF de salida es 1.2.</li>
-  	<li><code>3</code>: Se declara que la versi&oacute;n del PDF de salida es 1.3.</li>
-  	<li><code>4</code>: Se declara que la versi&oacute;n del PDF de salida es 1.4.</li>
-  	<li><code>5</code>: Se declara que la versi&oacute;n del PDF de salida es 1.5.</li>
-  	<li><code>6</code>: Se declara que la versi&oacute;n del PDF de salida es 1.6.</li>
-  	<li><code>7</code>: Se declara que la versi&oacute;n del PDF de salida es 1.7.</li>
+  <ul>>
+  	<li><code>2</code>: The versi&oacute;n of the output PDF is declared to be 1.2.</li>
+  	<li><code>3</code>: The versi&oacute;n of the output PDF is declared to be 1.3.</li>
+  	<li><code>4</code>: The versi&oacute;n of the output PDF is declared to be 1.4.</li>
+  	<li><code>5</code>: The versi&oacute;n of the output PDF is declared to be 1.5.</li>
+  	<li><code>6</code>: The versi&oacute;n of the output PDF is declared to be 1.6.</li>
+  	<li><code>7</code>: The versi&oacute;n of the output PDF is declared to be 1.7.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureSubFilter</code>:</li>
-  <ul>
-  	<li>Subfiltro declarado. Por defecto se utiliza el de las firmas b&aacute;sicas (adbe.pkcs7.detached). Puede usarse la cadena "ETSI.CAdES.detached" para crear firmas BES.</li>
+  <li style="margin-top: 10pt"><code>firmSubFilter</code>:</li>
+  <ul>>
+  	<li>Subfilter declared. By default the one of the b&aacute;sicas signatures (adbe.pkcs7.detached) is used. The string "ETSI.CAdES.detached" can be used to create BES signatures.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signReason</code>:</li>
-  <ul>
-  	<li>Raz&oacute;n por la que se realiza la firma.</li>
+  <ul>>
+  	<li>Raz&oacute;n for which the signature is made.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
-  <ul>
-  	<li>Ciudad en la que se realiza la firma.</li>
+  <li style="margin-top: 10pt"><code>firmProductionCity</code>:</li>
+  <ul>>
+  	<li>City in which the signature is made.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signerContact</code>:</li>
-  <ul>
-  	<li>Informaci&oacute;n de contacto del firmante.</li>
+  <ul>>
+  	<li>Contact information of the signer.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
-  <ul>
-  	<li>Listado de roles declarados por el firmante (separados por "|").</li>
+  <li style="margin-top: 10pt"><code>signerOnRoles</code>:</li>
+  <ul>>
+  	<li>List of roles declared by the signer (separated by "|").</li>
   </ul>  
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
-  <ul>
-  	<li>Identificador de la pol&iacute;tica de firma (normalmente una URL hacia la pol&iacute;tica en formato XML procesable), necesario para generar firmas XAdES-EPES.</li>
+  <ul>>
+  	Identifier of the signature policy (usually a URL to the policy in processible XML format), needed to generate XAdES-EPES signatures.</li>
   </ul>  
-  <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
-  <ul>
-  	<li>Texto Base 64 con la huella digital de la pol&iacute;tica de firma. Es obligatorio indicar este par&aacute;metro si el valor indicado en policyIdentifier no es universalmente accesible. Si se da valor a este par&aacute;metro es obligatorio tambi&eacute;n dar valor al par&aacute;metro policyIdentifierHashAlgorithm.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier Hash</code>:</li>
+  <ul>>
+  	<li>Text Base 64 with fingerprint of signature policy. It is mandatory to indicate this parameter if the value indicated in policyIdentifier is not universally accessible. If this parameter is given value, it is also mandatory to give value to the parameter policyIdentifier HashAlgorithm.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
-  	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  <li style="margin-top: 10pt"><code>policyIdentifier HashAlgorithm</code>:</li>
+  	<ul>>
+  	<li><code>SHA1</code>: Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed; by the SHA1 algorithm.</li>
+  	<li><code>SHA-256</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-256 algorithm.</li>
+  	<li><code>SHA-384</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is calculated; by the SHA-384 algorithm.</li>
+  	<li><code>SHA-512</code>:Indicates that the fingerprint indicated in the policyIdentifier Hash parameter is computed by the SHA-512 algorithm.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
-  <ul>
-  	<li>URL hacia el documento que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma.</li>
+  <ul>>
+  	<li>URL to the document containing a textual description of the signature policy.</li>
   </ul>
   <li style="margin-top: 10pt"><code>ownerPassword</code>:</li>
-  <ul>
-  	<li>Contrase&ntilde;a de apertura del PDF. No se soporta la firma de documentos PDF cifrados con certificados o algoritmo AES-256.</li>
+  <ul>>
+  	<li>PDF Opening Agreement. Signing encrypted PDF documents with certificates or AES-256 algorithm is not supported.</li>
   </ul>
   <li style="margin-top: 10pt"><code>headless</code>:</li>
-  <ul>
-  	<li><code>true</code>: No interrumpe el proceso de firma solicitando interacci&oacute;n del usuario.</li>
-  	<li><code>false</code>: Muestra di&aacute;logos al usuario si requiere de su autorizaci&oacute;n o alg&uacute;n dato adicional para firmar. Este es el valor por defecto.</li>
+  <ul>>
+  	<li><code>true</code>: Does not interrupt the signing process by requesting user interaction.</li>
+  	<li><code>false</code>: Shows logos to the user if he requires his authorization or additional data to sign. This is the default value.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>allowSigningCertifiedPdfs</code>:</li>
-  <ul>
-  	<li><code>true</code>: Permite la firma de documentos PDF certificados. El resultado podr&iacute;a invalidar firmas anteriores del PDF.</li>
-  	<li><code>false</code>: Produce un error al firmar documentos PDF certificados.</li>
-  	<li>Se omite: En caso de detectar que el documento PDF de entrada est&aacute; certificado, se advertir&aacute; al usuario de que la firma podr&iacute;a invalidar firmas anteriores y se le permitir&aacute; elegir si firmar o cancelar la operaci&oacute;n.</li>
+  <li style="margin-top: 10pt"><code>allowFirmPdfs</code>:</li>
+  <ul>>
+  	<li><code>true</code>: Allows signing of certified PDF documents. The result could invalidate previous signatures of the PDF.</li>
+  	<li><code>false</code>: Creates an error when signing certified PDF documents.</li>
+  	<li>Omitted: In case of detecting that the input PDF document is certified, the user will be warned that the signature could invalidate previous signatures and be allowed to; choose whether to sign or cancel the operation.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>allowSigningCertifiedPdfs</code>:</li>
-  <ul>
-  	<li><code>true</code>: Permite la firma de documentos PDF certificados. El resultado podr&iacute;a invalidar firmas anteriores del PDF.</li>
-  	<li><code>false</code>: Produce un error al firmar documentos PDF certificados.</li>
-  	<li>Se omite: En caso de detectar que el documento PDF de entrada est&aacute; certificado, se advertir&aacute; al usuario de que la firma podr&iacute;a invalidar firmas anteriores y se le permitir&aacute; elegir si firmar o cancelar la operaci&oacute;n.</li>
+  <li style="margin-top: 10pt"><code>allowFirmPdfs</code>:</li>
+  <ul>>
+  	<li><code>true</code>: Allows signing of certified PDF documents. The result could invalidate previous signatures of the PDF.</li>
+  	<li><code>false</code>: Creates an error when signing certified PDF documents.</li>
+  	<li>Omitted: In case of detecting that the input PDF document is certified, the user will be warned that the signature could invalidate previous signatures and be allowed to; choose whether to sign or cancel the operation.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>allowCosigningUnregisteredSignatures</code>:</li>
-  <ul>
-  	<li><code>true</code>: Permite firmar documentos PDF con firmas previas no registradas.</li>
-  	<li><code>false</code>: No permite firmar documentos PDF con firmas previas no registradas.</li>
+  <li style="margin-top: 10pt"><code>allowCo｟<X_2/>｠ Unregistered Signatures</code>:</li>
+  <ul>>
+  	<li><code>true</code>: Allows you to sign PDF documents with previously unregistered signatures.</li>
+  	<li><code>false</code>: Does not allow signing PDF documents with previously unregistered signatures.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signingCertificateV2</code>:</li>
-  <ul>
-  	<li><code>true</code>: Se utiliza el atributo signingCertificateV2 en las firmas.</li>
-  	<li><code>false</code>: Se utiliza el atributo signingCertificateV1 en las firmas.</li>
-  	<li>Se omite: Se utiliza el atributo signingCertificateV1 en las firmas SHA1withRSA y signingCertificateV2 en el resto.</li>
+  <li style="margin-top: 10pt"><code>｟<X_2/>｠ CertificateV2</code>:</li>
+  <ul>>
+  	<li><code>true</code>: The attribute Certificate V2 is used in signatures.</li>
+  	<li><code>false</code>: The attribute of the signing is used.</li>
+  	<li>Omitted: We use the attribute ｟<X_2/>｠ CertificateV1 in the signatures SHA1withRSA and SHA1withCertificate V2 in the rest.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signReservedSize</code>:</li>
-  <ul>
-  	<li>Tama&ntilde;o m&aacute;ximo en bytes de la firma que se incorporará al PDF. Por defecto, 27000.</li>
+  <ul>>
+  	<li>Tama&ntilde;o m&aacute;maximum in bytes of the signature to be incorporated into the PDF. By default, 27000.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signingCertificateV2</code>:</li>
-  <ul>
-  	<li><code>true</code>: Se utiliza el atributo signingCertificateV2 en las firmas.</li>
-  	<li><code>false</code>: Se utiliza el atributo signingCertificateV1 en las firmas.</li>
-  	<li>Se omite: Se utiliza el atributo signingCertificateV1 en las firmas SHA1withRSA y signingCertificateV2 en el resto.</li>
+  <li style="margin-top: 10pt"><code>｟<X_2/>｠ CertificateV2</code>:</li>
+  <ul>>
+  	<li><code>true</code>: The attribute Certificate V2 is used in signatures.</li>
+  	<li><code>false</code>: The attribute of the signing is used.</li>
+  	<li>Omitted: We use the attribute ｟<X_2/>｠ CertificateV1 in the signatures SHA1withRSA and SHA1withCertificate V2 in the rest.</li>
   </ul>
   <li style="margin-top: 10pt"><code>allowShadowAttack</code>:</li>
-  <ul>
-  	<li><code>true</code>: No se realizar&aacute; la comprobación de PDF Shadow Attack durante la validaci&oacute;n de las firmas previas.</li>
-  	<li><code>false</code>: Se realizar&aacute; la comprobación de PDF Shadow Attack durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se dar&aacute; la firma por inválida.</li>
-  	<li>Se omite: Se realizar&aacute; la comprobaci&oacute;n de PDF Shadow Attack durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se consultar&aacute; al usuario si se debe continuar con la operaci&oacute;n.</li>
+  <ul>>
+  	<li><code>true</code>: Not performed; PDF Shadow Attack check during validation of previous signatures.</li>
+  	<li><code>false</code>: It will be performed; the PDF Shadow Attack check during the validation of the previous signatures and, if detected, it will be given; the signature is invalid.</li>
+  	<li>Omitted: The PDF Shadow Attack check will be carried out during the validation of the previous signatures and, if detected, the user will be consulted if the operation is to be continued.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>allowModifiedForm</code>:</li>
-  <ul>
-  	<li><code>true</code>: No se realizar&aacute; la comprobaci&oacute;n de cambios en los formularios del documento ni PDF Shadow Attack durante la validaci&oacute;n de las firmas previas.</li>
-  	<li><code>false</code>: Se realizar&aacute; la comprobaci&oacute;n de cambios en los formularios del documento durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se dar&aacute; la firma por inv&aacute;lida.</li>
-  	<li>Se omite: Se realizar&aacute; la comprobaci&oacute;n de cambios en los formularios del documento durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se consultar&aacute; al usuario si se debe continuar con la operaci&oacute;n.</li>
+  <li style="margin-top: 10pt"><code>allowModified Form</code>:</li>
+  <ul>>
+  	<li><code>true</code>: Not performed; check for changes in the document forms nor PDF Shadow Attack during validation of previous signatures.</li>
+  	<li><code>false</code>: It will be performed; the check of changes in the forms of the document during the validation of the previous signatures and, if detected, it will be given; the signature by inv&aacute;lido.</li>
+  	<li>Omitted: The verification of changes in the forms of the document will be carried out during the validation of the previous signatures and, if detected, the user will be consulted if the operation is to be continued.</li>
   </ul>
   </ul>

@@ -1,24 +1,37 @@
-# INGLÉS - Cuestiones genericas relacionadas con tarjetas inteligentes
+# Generic issues related to smart cards
 
-## Detección de la inserción y extracción de tarjetas
+## General
 
-A veces puede ocurrir que el navegador no detecta la extracción o introducción una tarjeta inteligente en el lector, por lo que, si no hemos introducido la tarjeta previamente a que se arranque el cliente de firma, no se encontrará el certificado.
+### Card insertion and extraction detection
 
-También puede ocurrir que, una vez cargado el cliente, se extraiga la tarjeta y, al realizar una operación de firma, el navegador muestre los certificados de la tarjeta aunque ya no esté presente. En este caso, la firma fallará al intentar utilizar ese certificado.
+Sometimes it can happen that the browser does not detect the extraction or introduction of a smart card in the reader, so, if we have not introduced the card before AutoSignature is booted, the certificate will not be found.
 
-Si no ve sus certificados en diálogo de selección o si los ve aún después de extraer la tarjeta inteligente del lector, puede forzar a la recarga del almacén mediante el botón de actualizar del diálogo de selección de certificados. Si el cliente sigue sin cargar correctamente sus certificados, pruebe a insertar la tarjeta antes de iniciar la operación de firma.
+It may also happen that, once AutoSignature is loaded, the card is extracted and, when performing a signature operation, the browser shows the certificates of the card even if it is no longer present. In this case, the signature will fail when attempting to use that certificate.
 
-## No aparecen los certificados en tarjeta
+If you do not see your certificates in the selection dialog or if you still see them after removing the smart card from the reader, you can force the reload of the store by using the update button in the certificate selection dialog. If AutoSign still does not properly load your certificates, try inserting the card before starting the signing operation.
 
-En caso de que no aparezcan los certificados de su tarjeta inteligente en el diálogo de selección de certificados, compruebe que tiene instalado en su equipo el controlador de su tarjeta. Asegúrese de que instala una versión del controlador con la misma arquitectura que su versión de Autofirma ya que es posible que, en caso de tener distinta arquitectura (uno de 32 bits y el otro de 64 bits), Java no pueda cargar el controlador.
+### Certificates do not appear on the card
 
+In case your smart card’s certificates don’t appear in the certificate selection dialog, check that you have your card driver installed on your computer. Make sure that you install a version of the driver with the same architecture as your AutoSign version since it is possible that, in case of having different architecture (one 32-bit and the other 64-bit), Java will not be able to load the driver.
 
-## Error “El conjunto de claves no existe” al firmar con el almacén de claves de Windows
+Please also note that AutoFirm or the web application requesting the signature may be filtering the certificates that are displayed to the user so that only those that are compatible are displayed. It is common to omit expired certificates and certificates not eligible for signature. You could also filter the certificates according to your provider.
 
-En ciertas ocasiones, cuando se usan tarjetas inteligentes, al firmar en Windows, la operación finaliza con error y se muestra en consola el mensaje “El conjunto de claves no existe” (o “Keyset does not exist” si se el sistema operativo está en inglés).
+## Windows
 
-Este problema, que si bien puede darse en cualquier versión de Windows es más común en Windows XP, no tiene solución, y se debe a una incompatibilidad de Java con los controladores CAPI (CSP, MiniDriver, etc.) de su tarjeta inteligente.
+### Error “The key set does not exist” when signing with the Windows key store
 
-Pruebe a actualizar tanto el entorno de ejecución de Java como el controlador de su tarjeta a la última versión disponible.
+Sometimes, when using smart cards, when signing in Windows, the operation ends in error and the message “`Keyset does not exist`” is displayed on the console.
 
-En caso de que el problema persista, abra una incidencia contra el proveedor de este hardware/software de almacén de claves.
+This problem, which although it can occur in any version of Windows is more common in Windows XP, has no solution, and is due to an incompatibility of Java with CAPI drivers (CSP, MiniDriver, etc.) of your smart card.
+
+Try upgrading both the Java execution environment and your card driver to the latest version available.
+
+In case the problem persists, open an issue against the provider of this key store hardware/software.
+
+# macOS
+
+### No smart cards detected on macOS
+
+Many smart cards do not have the drivers needed for use through the Apple keychain (store used by AutoFirm when used through Safari, Chrome or as a desktop application). In the specific case of DNIe and CERES cards, Automarca is able to use it through JMulticard, the Java controller that it incorporates, but with the rest of the cards it is not possible.
+
+To use cryptographic cards on macOS, install your PKCS#11 drivers as security devices in Mozilla Firefox and use AutoSign through this browser.

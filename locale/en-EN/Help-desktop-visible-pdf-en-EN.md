@@ -1,61 +1,63 @@
-INGLÉS - Este interfaz permite configurar las siguientes propiedades para la firma visible:
+# Signature configuration dialog visible PDF
 
-* Texto a incluir en la firma.
-* Rotación del texto.
-* Formato del texto, en el que se pueden configurar los siguientes atributos del texto:
- * Fuente.
- * Tamaño.
- * Color.
- * Estilo.
-* Incluir imagen.
+This interface allows you to configure the following properties for the visible signature:
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/en-EN/help/desktop-panelpdf-1.png)
+- Text to be included in the signature.
+- Rotation of the text.
+- Text format, in which the following text attributes can be configured:
+- Source.
+- Size.
+- Color.
+- Style.
+- Include image.
 
-El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedarán las propiedades elegidas en el área seleccionada anteriormente del documento.
+! [](https://raw.githubusercontent.com/ctt*gob*es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop*panelpdf*1.png)
 
-Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa
-o a través del diálogo de selección accesible mediante el botón "Examinar".
-Para quitar una imagen incluida, se debe hacer click derecho sobre la vista previa (en caso de hacer click derecho sin que se haya incluido ninguna imagen permitirá incluir en lugar de quitar).
+The interface is composed of three sections. The first section consists of an approximate preview of how the chosen properties will look in the previously selected area of the document.
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/en-EN/help/desktop-panelpdf-2.png)
+To include an image in the signature you must click on this preview, which will open a file selection menu to choose the image. You can also include an image by dragging the file over the preview pane
+or through the selection dialog accessible by the "Browse" button.
+To remove an included image, you must right*click on the preview (if you right*click without any image being included you will allow to include rather than remove).
 
-La segunda sección contiene el área para introducir el texto que se desee incluir en la firma y las propiedades configurables del texto.
+! [](https://raw.githubusercontent.com/ctt*gob*es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop*panelpdf*2.png)
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/en-EN/help/desktop-panelpdf-3.png)
+The second section contains the area for entering the text that you want to include in the signature and the configurable properties of the text.
 
-Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
+! [](https://raw.githubusercontent.com/ctt*gob*es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop*panelpdf*3.png)
 
-El texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
+This area has a default text when you start the dialog that, if not modified, will be printed in the PDF.
 
-* `$$SUBJECTCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del titular del certificado de firma.
-* `$$ISSUERCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del emisor del certificado de firma.
+The text can include a series of keywords that will be replaced by the appropriate texts of the holder or issuer of the signature certificate:
 
-* `$$CERTSERIAL$$`: Número de serie del certificado de firma.
+- `$$SUBJECTCN$$`: Common Name (CN) within the X.500 Principal of the signature certificate holder.
+- `$$ISSUERCN$$`: Common Name (CN) within the X.500 Principal issuer of the certificate of signature.
 
-* `$$SIGNDATE=PATRÓN$$`: Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
+- `$$CERTSERIAL$$`: Serial number of the signature certificate.
 
-* `$$GIVENNAME$$`: Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$SIGNDATE=PATTERN$$`: Signature date, where PATTERN should indicate the format in which the date should be displayed, following the schema defined by Oracle for the SimpleDateFormat class.
 
-* `$$SURNAME$$`: Apellidos del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
+- `$$GIVENNAME$$`: Name of the holder declared in the certificate. This value may not appear on the certificate, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.6.4.
 
-* `$$ORGANIZATION$$`: Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$SURNAME$$`: Surname of the holder declared in the certificate. This value may not appear on the certificate, in which case the pattern will be replaced by an empty string.
 
-* `$$REASON$$`: Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$ORGANIZATION$$`: Organization of the holder declared in the certificate. This value may not appear on the certificate, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.6.4.
 
-* `$$LOCATION$$`: Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$REASON$$`: Reason why the PDF is signed. This value may not appear set, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.6.4.
 
-* `$$CONTACT$$`: Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$LOCATION$$`: City in which the PDF is signed. This value may not appear set, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.6.4.
 
-* `$$PSEUDONYM$$`: Seudónimo del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$CONTACT$$`: Contact information of the PDF signer. This value may not appear set, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.6.4.
 
-* `$$OU$$`: Unidad Organizativa (OU, Organization Unit) del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$PSEUDONYM$$`: Certificate pseudonym. This value may not appear on the certificate, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.9.
 
-* `$$OUS$$`: Unidades Organizativas del certificado, en el caso de que el certificado tenga información sobre una o más unidades organizativas. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$OU$$`: Organizational Unit (OU) of the certificate. This value may not appear on the certificate, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.9.
 
-* `$$TITLE$$`: Información sobre el puesto o rol del titular del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$OUS$$`: Organizational units of the certificate, in the event that the certificate has information about one or more organizational units. This value may not appear on the certificate, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.9.
 
-Así, por ejemplo, el texto `Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.` resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es "Juan Ejemplo Español" y que la firma se realiza el "04/01/2016".
+- `$$TITLE$$`: Information about the position or role of the certificate holder. This value may not appear on the certificate, in which case the pattern will be replaced by an empty string. Incorporated in Self\*Signature 1.9.
 
-Las opciones de configuración del texto aplicarán a todo el texto y no a porciones concretas del mismo.
+Thus, for example, the text `Signed by $$SUBJECTCN$$ on the day $$SIGNDATE=dd/MM/yyyy$$.` will finally result in the PDF as "Signed by Juan Example*Spanish on 04/01/2016." assuming that the CN of the holder of the certificate of signature is "Juan Example*Spanish" and that the signature is made on "04/01/2016".
 
-Si la casilla "Recordar configuración" está marcada, las opciones configuradas ya aparecerán establecidas en futuras operaciones de firma visible. 
+The text settings will apply to the entire text and not to specific portions of it.
+
+If the "Remember Settings" checkbox is checked, the configured options will already appear set in future visible signing operations.
