@@ -1,641 +1,644 @@
-<h3>EUSKERA - Opciones de configuraci&oacute;n de firmas CAdES</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas CAdES. Algunas de estas opciones pueden no tener efecto en casos de firma en las que no apliquen, como en el caso de las contrafirmas.</p>  
+# Sinadura-formatuen konfigurazio-propietateak
+
+## Sinadurak CAdES
+
+  <p>CAdES enpresek onartzen dituzten konfigurazio-propietateak zerrendatzen dira hemen. Baliteke aukera horietako batzuek eraginik ez izatea aplikatzen ez diren sinaduretan, hala nola kontralegeetan.</p>  
   <ul>
   <li style="margin-top: 15pt"><code>mode</code>:</li>
   	<ul>
-  	<li><code>explicit</code>:	La firma resultante no incluir&aacute; los datos firmados. Si no se indica el par&aacute;metro mode se configura autom&aacute;ticamente este comportamiento.</li>
-  	<li><code>implicit</code>:	La firma resultante no incluir&aacute; los datos firmados. La firma resultante incluir&aacute; internamente una copia de los datos firmados. El uso de este valor podr&iacute;a generar firmas de gran tama&ntilde;o. En las cofirmas, este par&aacute;metro se ignorar&aacute; si los datos ya estaban contenidos en la firma original o si no se proporcionan los datos.</li>
+  	<li><code>explicit</code>:Sortzen den sinadurak ez ditu sartu sinatutako datuak. Parea adierazten ez bada, automatikoki konfiguratzen da portaera hori.</li>
+  	<li><code>inplicit</code>: geratzen den sinaduran ez dira sartu sinatutako datuak. Sortzen den sinadurak barnean sartu behar du sinatutako datuen kopia bat. Balio hori erabiltzeak tamaina handiko sinadurak sortu ahalko ditu. Sinadura-bilketetan, ez da kontuan hartuko parea eta datuak jatorrizko sinaduran jasota zeuden edo ez dira emango.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>contentTypeOid</code>:</li>
   <ul>
-  	<li>Identificador del tipo de dato firmado.</li>
+  	<li>Sinatutako datu-motaren identifikatzailea.</li>
   </ul>
   <li style="margin-top: 10pt"><code>contentDescription</code>:</li>
   <ul>
-  	<li>Descripci&oacute;n textual del tipo de datos firmado.</li>
+  	<li>Sinatutako datu-motaren testu-deskribapena.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
   <ul>
-  	<li>Identificador de la pol&iacute;tica de firma, necesario para generar firmas CAdES-EPES.</li>
+  	<li>Sinadura-politikaren identifikatzailea, CAdES-EPES sinadurak sortzeko beharrezkoa.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
   <ul>
-  	<li>Cadena Base 64 con la huella digital de la pol&iacute;tica de firma. Es obligatorio indicar este par&aacute;metro si de indic&oacute; tambi&eacute;n policyIdentifier, al igual que es obligatorio tambi&eacute;n dar valor al par&aacute;metro policyIdentifierHashAlgorithm.</li>
+  	<li>Cadena Base 64, sinadura-politikaren hatz-marka digitalarekin. Nahitaez adierazi behar da parametro hori adierazle poliziakideena bada, eta, halaber, nahitaezkoa da poliziakideHashAlgorithm pareari balioa ematea.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  	<li><code>SHA1</code>:policyIdentifierHash metro-momentuan adierazitako aztarna digitala SHA1 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-256</code>:poliziametroan adierazitako aztarna digitala SHA-256 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-384</code>:poliziametroan adierazitako aztarna digitala SHA-384 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-512</code>:poliziametroan adierazitako aztarna digitala SHA-512 algoritmoaren bidez kalkulatu dela adierazten du.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
   <ul>
-  	<li>URL accesible hacia el documento (normalmente PDF) que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma. Este par&aacute;metro es opcional incluso si se desea generar firmas CAdES-EPES.</li>
+  	<li>Dokumentuaren URLa (normalean PDF), sinadura-politikaren testu-deskribapena duena. Metro-pare hori hautazkoa da, baita CAdES-EPES sinadurak sortu nahi badira ere.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>includeOnlySignningCertificate</code>:</li>
+  <li style="margin-top: 10pt"><code>sartuta OnlySignningCertificate</code>:</li>
   	<ul>
-  	<li><code>true</code>:	Indica que debe incluirse en la firma &uacute;nicamente el certificado del firmante.</li>
-  	<li><code>false</code>:	Indica que debe incluirse en la firma toda la cadena de certificaci&oacute;n del certificado firmante. Valor por defecto.</li>
+  	<li><code>true</code>: sinaduran sinatzailearen ziurtagiria bakarrik sartu behar dela adierazten du.</li>
+  	<li><code>false</code>: Ziurtagiri sinatzailearen ziurtatze-kate osoa sinaduran jarri behar dela adierazten du. Balio lehenetsia.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
   <ul>
-  	<li>URL accesible hacia el documento (normalmente PDF) que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma. Este par&aacute;metro es opcional incluso si se desea generar firmas CAdES-EPES.</li>
+  	<li>Dokumentuaren URLa (normalean PDF), sinadura-politikaren testu-deskribapena duena. Metro-pare hori hautazkoa da, baita CAdES-EPES sinadurak sortu nahi badira ere.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con la ciudad en la que se realiza la firma. La codificaci&oacute;n debe ser UTF-8.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den hiriarekin. Kodeak UTF-8 izan behar du.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signatureProductionPostalCode</code>:</li>
+  <li style="margin-top: 10pt"><code>signatureProductionPostCode</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con el c&oacute;digo postal en donde se realiza la firma. La codificaci&oacute;n debe ser UTF-8.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den posta-kodearekin. Kodeak UTF-8 izan behar du.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureProductionCountry</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con el pa&iacute;s en la que se realiza la firma. La codificaci&oacute;n debe ser UTF-8.</li>
+  	<li>Sinadurari eremu bat gehitzen dio sinadura egiten den herrialdearekin. Kodeak UTF-8 izan behar du.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
+  <li style="margin-top: 10pt"><code>signerClaimedRolak</code>:</li>
   <ul>
-  	<li>Agrega a la firma campos con los cargos atribuidos al firmante. Deben separarse los cargos con el car&aacute;cter "|" (y este no puede estar en el propio texto de ning&uacute;n cargo).</li>
+  	<li>Sinatzaileari esleitutako karguak dituzten eremuak gehitzen dizkio sinadurari. Karguak "|" karguarekin bereizi behar dira (eta hau ezin da egon karguaren testuan bertan).</li>
   </ul>		
   <li style="margin-top: 10pt"><code>commitmentTypeIndications</code>:</li>
   <ul>
-  	<li>N&uacute;mero de CommitmentTypeIndications que se van a declarar. Estos son los motivos que se declaran para la firma. Los valores concretos se especifican con commitmentTypeIndicationnIdentifier y commitmentTypeIndicationnDescription, donde ‘n’ va desde 0 hasta el valor indicado en esta propiedad menos 1.</li>
+  	Aitortuko diren CommitmentTypeIndications kontuaren zenbakia. Hauek dira sinadurarako aitortzen diren arrazoiak. Balio zehatzak commitmentTypeIndicationnIdentifier eta commitmentTypeIndicationnDescription-en bidez zehazten dira, non ‘n’ 0tik propietate honetan adierazitako baliora bitartekoa baita, ken 1.</li>
   </ul>
   <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Identifier</code>:</li>
   	<ul>
-  	<li><code>1</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de origen".</li>
-  	<li><code>2</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de recepci&oacute;n".</li>
-  	<li><code>3</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de entrega".</li>
-  	<li><code>4</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de env&iacute;o".</li>
-  	<li><code>5</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de aprobaci&oacute;n".</li>
-  	<li><code>6</code>:	Establece que el CommitmentTypeIndications n&uacute;mero n (contando desde cero) es "Prueba de creaci&oacute;n".</li>
+  	<li><code>1</code>:CommitmentTypeIndications n&uacute;mero n (zerotik hasita) "Jatorri-proba" dela ezartzen du.</li>
+  	<li><code>2</code>:CommitmentTypeIndications n&uacute;mero n (zerotik hasita) "Jasotze-proba" dela ezartzen du.</li>
+  	<li><code>3</code>:CommitmentTypeIndications n&uacute;mero n (zerotik hasita) "Entrega-proba" dela ezartzen du.</li>
+  	<li><code>4</code>:CommitmentTypeIndications n&uacute;mero n (zerotik hasita) "Egiaztatze-proba" dela ezartzen du.</li>
+  	<li><code>5</code>:CommitmentTypeIndications n&uacute;mero n (zerotik hasita) "Onartze-proba" dela ezartzen du.</li>
+  	<li><code>6</code>:CommitmentTypeIndications n&uacute;mero n (zerotik hasita) "Sorkuntza-proba" dela ezartzen du.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>CommitmentTypeQualifiers</code>:</li>
   <ul>
-  	<li>Lista de indicadores textuales separados por el car&aacute;cter '|' que se aportan como calificadores adicionales del CommitmentTypeIndication n&uacute;mero n (atributo opcional). Normalmente son OID. Los elementos de la lista no pueden contener el car&aacute;cter '|' (ya que este se usa como separador).</li>
+  	<li>CommitmentTypeIndication n&uacute;mero n (aukerako atributua) delakoaren kalifikatzaile osagarri gisa aurkezten diren testu-adierazleen zerrenda, '|' karaktereak bereizita. Normalean OID dira. Zerrendako elementuek ezin dute izan '|' karakterea (hori banatzaile gisa erabiltzen baita).</li>
   </ul>
   <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Identifier</code>:</li>
   	<ul>
-  	<li><code>true</code>:	Se incluir&aacute; el atributo SigningCertificateV2 en la firma.</li>
-  	<li><code>false</code> (U otro valor):	Se incluir&aacute; el atributo SigningCertificate en la firma.</li>
-  	<li>Sin especificar:	Se incluir&aacute; SigningCertificate si la firma utiliza un algoritmo de firma SHA1 y SigningCertificateV2 para el resto de algoritmos.</li>
+  	<li><code>true</code>:SigningCertificateV2 atributua gehitu behar da sinaduran.</li>
+  	<li><code>false</code> (edo beste balio bat):	SigningCertificate atributua gehitu behar da sinaduran.</li>
+  	<li>Zehaztu gabe:	SigningCertificate sartu behar da sinadurak SHA1 sinadura-algoritmo bat erabiltzen badu, eta SigningCertificateV2 gainerako algoritmoetarako.</li>
 	</ul>
   </ul>
   
   
-  <h3>Opciones de configuraci&oacute;n de firmas XAdES</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas XAdES. Algunas de estas opciones pueden no tener efecto en casos de firma en las que no apliquen, como en el caso de las contrafirmas.</p>  
+## Sinadurak XAdES
+  <p>XAdES enpresek onartzen dituzten konfigurazio-propietateak zerrendatzen dira hemen. Baliteke aukera horietako batzuek eraginik ez izatea aplikatzen ez diren sinaduretan, hala nola kontralegeetan.</p>  
   <ul>
   <li style="margin-top: 10pt"><code>insertEnvelopedSignatureOnNodeByXPath</code>:</li>
   <ul>
-  	<li>Expresi&oacute;n XPath (v1) que indica el nodo bajo el cual debe insertarse el nodo de firma en el caso de una firma Enveloped. Si la expresi&oacute;n devuelve m&aacute;s de un nodo, se usa solo el primero. Si la expresi&oacute;n no devuelve nodos o est&aacute; mal construida se lanzar&aacute; una excepci&oacute;n. Este par&aacute;metro solo tiene efecto en firmas Enveloped.</li>
+  	<li>Enveloped sinadura baten kasuan sinadura-nodoa zein nodoren azpian txertatu behar den adierazten du XPath (v1) adierazpenak. Adierazpen horrek nodo baten m&aacute;ak itzultzen baditu, lehenengoa bakarrik erabiltzen da. Adierazpenak ez baditu nodoak itzultzen edo gaizki eraikita badago, salbuespena egingo da. Pare honek Enveloped sinaduretan bakarrik du eragina.</li>
   </ul>
   <li style="margin-top: 10pt"><code>useManifest</code>:</li>
   	<ul>
-  	<li><code>true</code>: Usa un Manifest de XMLDSig con las referencias de firma en vez de firmar directamente estas referencias. Se ignora en la operaci&oacute;n de cofirma. Esto permite que sea opcional la comprobaci&oacute;n del destino y huellas digitales de las referencias.</li>
-  	<li><code>false</code>: Genera las firmas normalmente, sin Manifest (comportamiento por defecto).</li>
+  	<li><code>true</code>: Erabili XMLDSig-eko Manifest bat, sinadura-erreferentziekin, erreferentzia horiek zuzenean sinatu beharrean. Ez da kontuan hartzen sinadura-eragiketan. Horri esker, aukerakoa da norakoa eta erreferentzien hatz-markak egiaztatzea.</li>
+  	<li><code>false</code>: sinadurak normal sortzen ditu, Manifestik gabe (portaera lehenetsia).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>uri<i><b>n</b></i></code>:</li>
   <ul>
-  	<li>URI que referencia a los datos que se desean firma dentro de una firma manifest. ‘n’ indica el n&uacute;mero de referencia de entre las que se quieren firmar, empezando en ‘1’.</li>
+  	<li>Manifest sinadura baten barruan sinatu nahi diren datuei erreferentzia egiten dien URIa. ‘n’ teklak sinatu nahi diren erreferentzia-zenbakia adierazten du, ‘1’-etik hasita.</li>
   </ul>
   <li style="margin-top: 10pt"><code>precalculatedHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>SHA1</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA-284.</li>
-  	<li><code>SHA-512</code>: Indica que las huellas digitales de los datos referenciados en el manifest se calcularon mediante el algoritmo SHA-512.</li>
+  	<li><code>SHA1</code>: manifestean erreferentziatutako datuen aztarna digitalak SHA1 algoritmoaren bidez kalkulatu zirela adierazten du.</li>
+  	<li><code>SHA-256</code>: manifestean erreferentziatutako datuen aztarna digitalak SHA-256 algoritmoaren bidez kalkulatu zirela adierazten du.</li>
+  	<li><code>SHA-384</code>: manifestean erreferentziatutako datuen aztarna digitalak SHA-284 algoritmoaren bidez kalkulatu zirela adierazten du.</li>
+  	<li><code>SHA-512</code>: manifestean erreferentziatutako datuen aztarna digitalak SHA-512 algoritmoaren bidez kalkulatu zirela adierazten du.</li>
 	</ul>
 <li style="margin-top: 10pt"><code>md<i><b>n</b></i></code>:</li>
   <ul>
-  	<li>Base 64 con la huella digital de los datos asociados a la referencia ‘n’. El algoritmo de huella ser&aacute; el indicado en <code>precalculatedHashAlgorithm</code></li>
+  	<li>64. oinarria, ‘n’ erreferentziari lotutako datuen aztarna digitalarekin. Hatz-marken algoritmoa <code>precalculatedHashAlgorithm</code></li> adierazpenean adierazitakoa da.
   </ul>
 
   <li style="margin-top: 10pt"><code>mimetype<i><b>n</b></i></code>:</li>
   <ul>
-  	<li>MIME-Type de los datos asociados a la referencia ‘n’ en una firma manifest. Si no se indica este par&aacute;metro, se utilizar&aacute; el tipo ‘application/octet-stream’.</li>
+  	<li>MIME-Type: manifest enpresa bateko “n” erreferentziarekin lotutako datuena. Pare hori adierazi ezean, ‘application/octet-stream’ erabiliko da.</li>
   </ul>
   <li style="margin-top: 10pt"><code>contentTypeOid<i><b>n</b></i></code>:</li>
   <ul>
-  	<li>OID o URN del tipo de dato firmado para la referencia n&uacute;mero ‘n’ en una firma manifest. Este par&aacute;metro es complementario (que no excluyente) al par&aacute;metro <code>mimetype<i><b>n</b></i></code>.</li>
+  	&t=ph> 1 2 3; 1 2 3;Sinatutako datu-motaren OID edo URN, manifest sinadura bateko "n" erreferentziarako. Metro-pare hori <code>mimetype<i><b>n</b></i></code> parearen osagarria da (ez du baztertzen).</li>
   </ul>
   <li style="margin-top: 10pt"><code>encoding<i><b>n</b></i></code>:</li>
   <ul>
-  	<li>Codificaci&oacute;n de los datos asociados a la referencia n&uacute;mero ‘n’ en una firma manifest. Un uso incorrecto de este par&aacute;metro puede provocar la generaci&oacute;n de una firma inv&aacute;lida.</li>
+  	<li>Manifest enpresa bateko "n" erreferentzia informatikoari lotutako datuak kodetzea. Pare hori behar bezala erabiltzen ez bada, baliteke ikerlari baten sinadura sortzea.</li>
   </ul>
   <li style="margin-top: 10pt"><code>addKeyInfoKeyValue</code>:</li>
   	<ul>
-  	<li><code>true</code>: Incluye el nodo KeyValue dentro de KeyInfo de XAdES (comportamiento por defecto).</li>
-  	<li><code>false</code>: No incluye el nodo KeyValue dentro de KeyInfo de XAdES.</li>
+  	<li><code>true</code>: KeyValue nodoa XAdESeko KeyInfo barruan sartzen du (lehenetsitako portaera).</li>
+  	<li><code>false</code>: KeyValue nodoa ez da XAdESeko KeyInfo barruan sartzen.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>addKeyInfoKeyName</code>:</li>
   	<ul>
-  	<li><code>true</code>: Incluye el nodo KeyName dentro de KeyInfo de XAdES.</li>
-  	<li><code>false</code>: No incluye el nodo KeyName dentro de KeyInfo de XAdES (comportamiento por defecto).</li>
+  	<li><code>true</code>: KeyName nodoa XAdESeko KeyInfo barruan sartzen du.</li>
+  	<li><code>false</code>: KeyName nodoa ez da sartzen XAdES-eko KeyInfo barruan (lehenetsitako portaera).</li>
 	</ul>
-  <li style="margin-top: 10pt"><code>avoidXpathExtraTransformsOnEnveloped</code>:</li>
+  <li style="margin-top: 10pt"><code>avoidXpathExtra TransformsOnEnveloped</code>:</li>
   	<ul>
-  	<li><code>true</code>: Evita la inclusi&oacute;n de la transformaci&oacute;n XPATH2 que normalmente se a&ntilde;ade para posibilitar las cofirmas y que elimina todas las firmas del documento para dejar &uacute;nicamente el contenido. ADVERTENCIA: La cofirma de un documento en el que al menos una de las firmas no incluye la transformaci&oacute;n XPATH, dar&aacute; lugar a un documento de firma que potencialmente ser&aacute; validado incorrectamente por los validadores de firma. Por este motivo, s&oacute;lo se permite el uso de este par&aacute;metro en la operaci&oacute;n de firma (no en la de cofirma).</li>
-  	<li><code>false</code>: Incluye la transformaci&oacute;n XPATH2 posibilita las cofirmas eliminando todas las firmas del documento para dejar &uacute;nicamente el contenido (comportamiento por defecto).</li>
+  	<li><code>true</code>: ekidin egiten du XPATH2 transformazioa sartzea. Transformazio hori, normalean, kosinadurak ahalbidetzeko erabiltzen da, eta dokumentuko sinadura guztiak ezabatzen ditu edukia bakarrik uzteko. OHARRA: Sinaduretako batek, gutxienez, XPATH aldaketa jasotzen ez duen dokumentu bat sinatzen denean, sinaduraren baliozkotzaileek gaizki baliozkotu dezaketen sinadura-dokumentu bat sortzen da. Hori dela eta, sinaduraren operazioan (ez sinadurarenean) parea erabiltzea baimenduta dago.</li>
+  	<li><code>false</code>: XPATH2 transformazioak aukera ematen du sinadurak batzeko; horretarako, dokumentuko sinadura guztiak ezabatzen dira, edukia bakarrik uzteko (portaera lehenetsia).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>format</code>:</li>
   	<ul>
-  	<li><code>XAdES Enveloping</code>: Genera firmas en formato Enveloping. Este es el formato que se utiliza por defecto cuando no se indica ninguno.</li>
-  	<li><code>XAdES Enveloped</code>: Genera firmas en formato Enveloped.</li>
-  	<li><code>XAdES Detached</code>: Genera firmas en formato Internally Detached.</li>
-  	<li><code>XAdES Externally Detached</code>:Genera firmas en formato Externally Detached.</li>
+  	<li><code>XAdES Enveloping</code>: Enveloping formatuko sinadurak sortzen ditu. Formatu hori erabiltzen da, besterik adierazi ezean.</li>
+  	<li><code>XAdES Enveloped</code>: Enveloped formatuko sinadurak sortzen ditu.</li>
+  	<li><code>XAdES Detached</code>: Sinadurak sortzen ditu Internally Detached formatuan.</li>
+  	<li><code>XAdES Externally Detached</code>: sinadurak sortzen ditu Externally Detached formatuan.</li>
 	</ul>
-  <li style="margin-top: 10pt"><code>includeOnlySignningCertificate</code>:</li>
+  <li style="margin-top: 10pt"><code>sartuta OnlySignningCertificate</code>:</li>
   	<ul>
-  	<li><code>true</code>: Indica que debe incluirse en la firma &uacute;nicamente el certificado del firmante.</li>
-  	<li><code>false</code>: Indica que debe incluirse en la firma toda la cadena de certificaci&oacute;n del certificado firmante. Valor por defecto.</li>
+  	<li><code>true</code>: sinaduran sinatzailearen ziurtagiria bakarrik sartu behar dela adierazten du.</li>
+  	<li><code>false</code>: Ziurtagiri sinatzailearen ziurtatze-kate osoa sinaduran jarri behar dela adierazten du. Balio lehenetsia.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
   <ul>
-  	<li>Identificador de la pol&iacute;tica de firma (normalmente una URL hacia la pol&iacute;tica en formato XML procesable), necesario para generar firmas XAdES-EPES.</li>
+  	<li>Sinadura-politikaren identifikatzailea (normalean, politikaranzko URL bat, XML formatu prozesagarrian), XAdES-EPES sinadurak sortzeko beharrezkoa.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
   <ul>
-  	<li>Cadena Base 64 con la huella digital de la pol&iacute;tica de firma. Es obligatorio indicar este par&aacute;metro si de indic&oacute; tambi&eacute;n policyIdentifier, al igual que es obligatorio tambi&eacute;n dar valor al par&aacute;metro policyIdentifierHashAlgorithm.</li>
+  	<li>Cadena Base 64, sinadura-politikaren hatz-marka digitalarekin. Nahitaez adierazi behar da parametro hori adierazle poliziakideena bada, eta, halaber, nahitaezkoa da poliziakideHashAlgorithm pareari balioa ematea.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  	<li><code>SHA1</code>:policyIdentifierHash metro-momentuan adierazitako aztarna digitala SHA1 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-256</code>:poliziametroan adierazitako aztarna digitala SHA-256 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-384</code>:poliziametroan adierazitako aztarna digitala SHA-384 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-512</code>:poliziametroan adierazitako aztarna digitala SHA-512 algoritmoaren bidez kalkulatu dela adierazten du.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
   <ul>
-  	<li>URL accesible hacia el documento (normalmente PDF) que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma. Este par&aacute;metro es opcional incluso si se desea generar firmas XAdES-EPES.</li>
+  	<li>Dokumentuaren URLa (normalean PDF), sinadura-politikaren testu-deskribapena duena. Metro-pare hori hautazkoa da, baita XAdES-EPES sinadurak sortu nahi badira ere.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyDescription</code>:</li>
   <ul>
-  	<li>Descripci&oacute;n textual de la pol&iacute;tica de firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado. Este par&aacute;metro es opcional incluso si se desea generar firmas XAdES-EPES.</li>
+  	<li>Sinadura-politikaren testu-deskribapena. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea. Metro-pare hori hautazkoa da, baita XAdES-EPES sinadurak sortu nahi badira ere.</li>
   </ul>		
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
+  <li style="margin-top: 10pt"><code>signerClaimedRolak</code>:</li>
   <ul>
-  	<li>Agrega a la firma campos con los cargos atribuidos al firmante. Deben separarse los cargos con el car&aacute;cter "|" (y este no puede estar en el propio texto de ning&uacute;n cargo). En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinatzaileari esleitutako karguak dituzten eremuak gehitzen dizkio sinadurari. Karguak "|" karguarekin bereizi behar dira (eta hau ezin da egon karguaren testuan bertan). XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con la ciudad en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den hiriarekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureProductionProvince</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con la provincia en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den probintziarekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signatureProductionPostalCode</code>:</li>
+  <li style="margin-top: 10pt"><code>signatureProductionPostCode</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con el c&oacute;digo postal en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den posta-kodearekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>signatureProductionCountry</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con el pa&iacute;s en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio sinadura egiten den herrialdearekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>referencesDigestMethod</code>:</li>
   	<ul>
-  	<li><code>http://www.w3.org/2000/09/xmldsig#sha1</code>:	Usa el algoritmo SHA1 para el c&aacute;lculo de las huellas digitales de las referencias XML firmadas.</li>
-  	<li><code>http://www.w3.org/2001/04/xmlenc#sha256</code>:	Usa el algoritmo SHA-256 para el c&aacute;lculo de las huellas digitales de las referencias XML firmadas.</li>
-  	<li><code>http://www.w3.org/2001/04/xmlenc#sha512</code>:	Usa el algoritmo SHA-512 para el c&aacute;lculo de las huellas digitales de las referencias XML firmadas. Este es el comportamiento por defecto.</li>
+  	<li><code>http://www.w3.org/2000/09/xmldsig#sha1</code>:SHA1 algoritmoa erabiltzen du sinatutako XML erreferentzien hatz-markak kalkulatzeko.</li>
+  	<li><code>http://www.w3.org/2001/04/xmlenc#sha256</code>:SHA-256 algoritmoa erabiltzen du sinatutako XML erreferentzien aztarna digitalak kalkulatzeko.</li>
+  	<li><code>http://www.w3.org/2001/04/xmlenc#sha512</code>:SHA-512 algoritmoa erabiltzen du sinatutako XML erreferentzien hatz-markak kalkulatzeko. Hauxe da portaera lehenetsia.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>mimeType</code>:</li>
   <ul>
-  	<li>MIME-Type de los datos a firmar. Si no se indica este par&aacute;metro el sistema intenta auto-detectar el tipo, estableciendo el m&aacute;s aproximado (que puede no ser el estrictamente correcto).</li>
+  	<li>MIME-Type: sinatu beharreko datuak. Pare hori adierazten ez bada, sistema saiatuko da mota detektatzen, gutxi gorabeherako balioa ezarriz (baliteke zuzen-zuzena ez izatea).</li>
   </ul>	
   <li style="margin-top: 10pt"><code>encoding</code>:</li>
   <ul>
-  	<li>URI con la codificaci&oacute;n de los datos a firmar (ver la  documentaci&oacute;n del elemento Object de XMLDSig para m&aacute;s informaci&oacute;n). Un uso incorrecto de este par&aacute;metro puede provocar la generaci&oacute;n de una firma inv&aacute;lida. Si se proporcionan datos a firmar previamente codificados en Base64 pero se desea sean considerados como su forma descodificada, debe establecerse este valor a http://www.w3.org/2000/09/xmldsig#base64 y especificarse el tipo real en el par&aacute;metro mimeType. Por ejemplo, para firmar una imagen PNG haciendo que la firma se refiera a su forma binaria directa, puede proporcionarse la imagen directamente codificada en Base64 indicando el encoding como http://www.w3.org/2000/09/xmldsig#base64 y el mimeType como image/png. El valor debe ser siempre una URI.</li>
+  	<li>URI, sinatu beharreko datuak kodifikatuta (ikus XMLDSig-eko Object elementuaren dokumentazioa, informazio gehiagorako). Pare hori behar bezala erabiltzen ez bada, baliteke ikerlari baten sinadura sortzea. Sinatu beharreko datuak Base64-n kodetuta ematen badira, baina haien forma deskodetutzat hartu nahi badira, a http://www.w3.org/2000/09/xmldsig#base64 balioa ezarri behar da, eta mimeType parean zehaztu behar da benetako mota. Adibidez, PNG irudi bat sinatzeko, sinadura bere zuzeneko forma bitarrari erreferentzia eginez, Base64-n zuzenean kodetutako irudia eman daiteke, encoding-a http://www.w3.org/2000/09/xmldsig#base64 bezala eta mimeType image/png bezala adieraziz. Balioak URI bat izan behar du beti.</li>
   </ul>
   <li style="margin-top: 10pt"><code>outputXmlEncoding</code>:</li>
   <ul>
-  	<li>Codificaci&oacute;n del XML de salida. Si no se indica este valor se intenta auto-detectar a partir del XML de entrada (si los datos a firmar son un XML).</li>
+  	<li>Irteerako XMLa kodetzea. Balio hori adierazten ez bada, sarrerako XMLtik abiatuta detektatzen saiatzen da (sinatu beharreko datuak XML bat badira).</li>
   </ul>
   <li style="margin-top: 10pt"><code>contentTypeOid</code>:</li>
   <ul>
-  	<li>OID o URN de tipo OID con el identificador del tipo de dato firmado. Este par&aacute;metro es complementario (que no excluyente) al par&aacute;metro mimeType.</li>
+  	<li>OID motako OID edo URN, sinatutako datu-motaren identifikatzailearekin. Parea mimeType parearen osagarria da (ez du baztertzen).</li>
   </ul>
   <li style="margin-top: 10pt"><code>canonicalizationAlgorithm</code>:</li>
   	<ul>
-  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315</code>:	Se firma el XML con canonizado XML 1.0 inclusivo (valor por defecto). </li>
-  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments</code>:	Se firma el XML con canonizado XML 1.0  inclusivo con comentarios.</li>
-  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#</code>: Se firma el XML con canonizado XML 1.0 exclusivo.</li>
-  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#WithComments</code>: Se firma el XML con canonizado XML 1.0 exclusivo con comentarios.</li>
+  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315</code>:XML kanonizatua duen XML 1.0 inklusiboa sinatzen da (balio lehenetsia). </li>
+  	<li><code>http://www.w3.org/TR/2001/REC-xml-c14n-20010315#CocComments</code>:XML kanonizatua duen XML 1.0 sinatu da, inklusiboa eta iruzkinak dituena.</li>
+  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#</code>: XMLa 1.0 kanonizatu esklusiboarekin sinatzen da.</li>
+  	<li><code>http://www.w3.org/2001/10/xml-exc-c14n#CocComments</code>: XML kanonizatua 1.0 esklusiboarekin sinatzen da, iruzkinekin.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>xadesNamespace</code>:</li>
   	<ul>
-  	<li><code>http://uri.etsi.org/01903/v1.3.2#</code>:	URL de definici&oacute;n del espacio de nombres de XAdES correspondiente a la versi&oacute;n 1.3.2 de XAdES. Este es el valor por defecto.</li>
-  	<li><code>http://uri.etsi.org/01903/v1.4.1#</code>:	URL de definici&oacute;n del espacio de nombres de XAdES correspondiente a la versi&oacute;n 1.4.1 de XAdES. Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro signedPropertiesTypeUrl para evitar incoherencias en la versi&oacute;n de XAdES.</li>
+  	<li><code>http://uri.etsi.org/01903/v1.3.2#</code>:XAdES izenen espazioaren definizioaren URLa, XAdES 1.3.2 bertsioari dagokiona. Hori da balio lehenetsia.</li>
+  	<li><code>http://uri.etsi.org/01903/v1.4.1#</code>:XAdES-eko izen-eremuaren definizioaren URLa, XAdES-eko 1.4.1 bertsioari dagokiona. Pare hori ezartzen bada, baliteke signedPropertiesTypeUrl parea ere ezarri behar izatea, XAdESen bertsioan inkoherentziak saihesteko.</li>
 	</ul>
  <li style="margin-top: 10pt"><code>signedPropertiesTypeUrl</code>:</li>
   	<ul>
-  	<li><code>http://uri.etsi.org/01903#SignedProperties</code>:	URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES. Este es el valor por defecto.</li>
-  	<li><code>http://uri.etsi.org/01903/1.3.2#SignedProperties</code>:	URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES v1.3.2.</li>
-  	<li><code>http://uri.etsi.org/01903/1.4.1#SignedProperties</code>:	URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES v1.4.1. Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro xadesNamespace para evitar incoherencias en la versi&oacute;n de XAdES.</li>
+  	<li><code>http://uri.etsi.org/01903#SignedProperties</code>:XAdESen propietate sinatuen (Signed Properties) motaren definizioaren URLa. Hori da balio lehenetsia.</li>
+  	<li><code>http://uri.etsi.org/01903/1.3.2#SignedProperties</code>:XAdES 1.3.2 bertsioko propietate sinatuen (Signed Properties) motaren definizioaren URLa</li>
+  	<li><code>http://uri.etsi.org/01903/1.4.1#SignedProperties</code>:XAdES 1.4.1 bertsioko propietate sinatuen (Signed Properties) motaren definizioaren URLa. Pare hori ezartzen bada, baliteke xadesNamespace metro-parea ere ezarri behar izatea, XAdESen bertsioan inkoherentziak saihesteko.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>ignoreStyleSheets</code>:</li>
   	<ul>
-  	<li><code>true</code>: Si se firma un XML con hojas de estilo, ignora &eacute;stas dej&aacute;ndolas sin firmar.</li>
-  	<li><code>false</code>: Si se firma un XML con hojas de estilo, firma tambi&eacute;n las hojas de estilo (valor por defecto, consultar notas adicionales sobre firma de hojas de estilo).</li>
+  	<li><code>true</code>: XML bat estilo-orriekin sinatzen bada, ez dira kontuan hartzen sinatu gabeko hatz lodiak.</li>
+  	<li><code>false</code>: XML bat estilo-orriekin sinatzen bada, estilo-orriak ere sinatzen ditu (balio lehenetsia, kontsultatu estilo-orrien sinadurari buruzko ohar gehigarriak).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>avoidBase64Transforms</code>:</li>
   	<ul>
-  	<li><code>true</code>: No declara transformaciones Base64 incluso si son necesarias.</li>
-  	<li><code>false</code>: Declara las transformaciones Base64 cuando se han codificado internamente los datos a firmar en Base64 (valor por defecto).</li>
+  	<li><code>true</code>: ez du Base64-ren eraldaketarik adierazten, ezta beharrezkoak badira ere.</li>
+  	<li><code>false</code>: Base64-n sinatu beharreko datuak barnean kodetu direnean, Base64-ko aldaketak aitortzen ditu (lehenetsitako balioa).</li>
 	</ul>
   <li style="margin-top: 10pt"><code>headless</code>:</li>
   	<ul>
-  	<li><code>true</code>: Evita que se muestren di&aacute;logos gr&aacute;ficos adicionales al usuario (como por ejemplo, para la dereferenciaci&oacute;n de hojas de estilo enlazadas con rutas relativas).</li>
-  	<li><code>false</code>: Permite que se muestren di&aacute;logos gr&aacute;ficos adicionales al usuario.</li>
+  	<li><code>true</code>: galarazi egiten du erabiltzaileari logo grafiko gehigarriak erakustea (adibidez, bide erlatiboekin lotutako estilo-orrien transferentziarako)</li>.
+  	<li><code>false</code>: erabiltzaileari logo grafiko osagarriak erakusteko aukera ematen du.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>xmlTransforms</code>:</li>
   <ul>
-  	<li>N&uacute;mero de transformaciones a aplicar al contenido firmado. Debe indicarse posteriormente igual n&uacute;mero de par&aacute;metros xmlTransformnType, sustituyendo n por un ordinal consecutivo, comenzando en 0 (ver notas adicionales sobre indicaci&oacute;n de transformaciones adicionales).</li>
+  	<li>Sinatutako edukiari aplikatu beharreko eraldaketa-kopurua. Ondoren, bikoiti-zenbaki bera adierazi behar da (xmlTransformnType metroak), eta, horren ordez, ondoz ondoko ordinal bat jarri behar da, 0tik hasita (ikus transformazio osagarrien adierazpenari buruzko ohar gehigarriak).</li>
   </ul>
  <li style="margin-top: 10pt"><code>xmlTransformnType</code>:</li>
   	<ul>
-  	<li><code>http://www.w3.org/2000/09/xmldsig#base64</code>:	Indica que los datos que se proporcionan para firmar ya est&aacute;n codificados en Base64 y se debe declarar esta transformaci&oacute;n adicional para que se decodifiquen antes de firmarlos. Esta transformaci&oacute;n Base64 es adicional a la transformaci&oacute;n necesaria para pasar los datos a trav&eacute;s de los m&eacute;todos de firma de Autofirma.</li>
-  	<li><code>http://www.w3.org/TR/1999/REC-xpath-19991116</code>:	El contenido se debe procesar mediante esta transformaci&oacute;n XPATH antes de ser firmado. &uacute;nicamente es aplicable cuando se firma contenido XML.</li>
-  	<li><code>http://www.w3.org/2002/06/xmldsig-filter2</code>:	El contenido se debe procesar mediante esta transformaci&oacute;n XPATH2 antes de ser firmado. &uacute;nicamente es aplicable cuando se firma contenido XML.</li>
+  	<li><code>http://www.w3.org/2000/09/xmldsig#base64</code>:Sinatzeko ematen diren datuak dagoeneko Base64-n kodetuta daudela adierazten du, eta eraldaketa gehigarri hori aitortu behar da, sinatu aurretik deskodetzeko. Base64ko eraldaketa hori gehitu egiten zaio datuak Autofirmaren sinaduraren bidez pasatzeko behar den transformazioari.</li>
+  	<li><code>http://www.w3.org/TR/1999/REC-xpath-19991116</code>:Edukia XPATH transformazio honen bidez prozesatu behar da sinatu aurretik. XML edukia sinatzen denean bakarrik aplika daiteke.</li>
+  	<li><code>http://www.w3.org/2002/06/xmldsig-filter2</code>:Edukia XPATH2 transformazio honen bidez prozesatu behar da sinatu aurretik. XML edukia sinatzen denean bakarrik aplika daiteke.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>xmlTransformnSubtype</code>:</li>
   <ul>
-  	<li>Subtipo de la transformaci&oacute;n n. Los valores aceptados y sus funcionalidades dependen del valor indicado en xmlTransformnType.</li>
+  	<li>Transformazioaren azpimota Onartutako balioak eta horien funtzionalitateak xmlTransformnType fitxan adierazitako balioaren araberakoak dira.</li>
   </ul>
   <li style="margin-top: 10pt"><code>xmlTransformnBody</code>:</li>
   <ul>
-  	<li>Cuerpo de la transformaci&oacute;n n. Los valores aceptados y sus funcionalidades dependen del valores indicados en xmlTransformnType y en xmlTransformnSubtype.</li>
+  	<li>Transformazioaren gorputza. Onartutako balioak eta horien funtzionalitateak xmlTransformnType eta xmlTransformnSubtype euskarrietan adierazitako balioen araberakoak dira.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>nodeToSign</code>:</li>
   <ul>
-  	<li>Identificador del nodo (establecido mediante el atributo "Id") que se desea firmar dentro de un XML.</li>
+  	<li>XML batean sinatu nahi den nodoaren identifikatzailea ("Id" atributuaren bidez ezarria).</li>
   </ul>	
 <li style="margin-top: 10pt"><code>commitmentTypeIndications</code>:</li>
   <ul>
-  	<li>N&uacute;mero de CommitmentTypeIndications que se van a declarar. Estos son los motivos que se declaran para la firma. Los valores concretos se especifican con commitmentTypeIndicationnIdentifier y commitmentTypeIndicationnDescription, donde ‘n’ va desde 0 hasta el valor menos 1 indicado en esta propiedad.</li>
+  	Aitortuko diren CommitmentTypeIndications kontuaren zenbakia. Hauek dira sinadurarako aitortzen diren arrazoiak. Balio zehatzak commitmentTypeIndicationnIdentifier eta commitmentTypeIndicationnDescription-en bidez zehazten dira, non ‘n’ 0-tik hasi eta propietate honetan adierazitako 1 minus balioraino doan.</li>
   </ul>
   <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Identifier</code>:</li>
   	<ul>
-  	<li><code>1</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de origen".</li>
-  	<li><code>2</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de recepci&oacute;n".</li>
-  	<li><code>3</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de entrega".</li>
-  	<li><code>4</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de env&iacute;o".</li>
-  	<li><code>5</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de aprobaci&oacute;n".</li>
-  	<li><code>6</code>:	Establece que el CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (contando desde cero) es "Prueba de creaci&oacute;n".</li>
+  	<li><code>1</code>:CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (zerotik hasita) "Jatorri-proba" dela ezartzen du.</li>
+  	<li><code>2</code>:CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (zerotik hasita) "Harrera-proba" dela ezartzen du.</li>
+  	<li><code>3</code>:CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (zerotik hasita) "Entrega-proba" dela ezartzen du.</li>
+  	<li><code>4</code>:CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (zerotik hasita) "Bidaltze-proba" dela ezartzen du.</li>
+  	<li><code>5</code>:CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (zerotik hasita) "Onartze-proba" dela ezartzen du.</li>
+  	<li><code>6</code>:CommitmentTypeIndications n&uacute;mero <i><b>n</b></i> (zerotik hasita) "Sorkuntza-proba" dela ezartzen du.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>Description</code>:</li>
   <ul>
-  	<li>Establece la descripci&oacute;n del CommitmentTypeIndications n&uacute;mero <i><b>n</b></i>. Este atributo es opcional.</li>
+  	<li>Ezarri CommitmentTypeIndications n <i><b>n</b></i> zenbakiaren deskribapena. Atributu hori aukerakoa da.</li>
   </ul>
   <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>DocumentationReferences</code>:</li>
   <ul>
-  	<li>Lista de URL separadas por el car&aacute;cter '|' que se aportan como referencias documentales del CommitmentTypeIndication n&uacute;mero <i><b>n</b></i> (atributo opcional). Las URL de la lista no pueden contener el car&aacute;cter '|' (ya que este se usa como separador).</li>
+  	<li>CommitmentTypeIndication n&uacute;meroaren <i><b>n</b></i> erreferentzia dokumental gisa aurkezten diren URLen zerrenda, '|' eremuak bereizita (aukerako atributua). Zerrendako URLek ezin dute '|' karakterea izan (hori bereizle gisa erabiltzen baita).</li>
   </ul>
   <li style="margin-top: 10pt"><code>commitmentTypeIndication<i><b>n</b></i>CommitmentTypeQualifiers</code>:</li>
   <ul>
-  	<li>Lista de indicadores textuales separados por el car&aacute;cter '|' que se aportan como calificadores adicionales del CommitmentTypeIndication n&uacute;mero <i><b>n</b></i> (atributo opcional). Normalmente son OID. Los elementos de la lista no pueden contener el car&aacute;cter '|' (ya que este se usa como separador).</li>
+  	<li>CommitmentTypeIndication n&uacute;meroaren <i><b>n</b></i> kalifikatzaile gehigarri gisa aurkezten diren testu-adierazleen zerrenda, '|' karaktereak bereizita (aukerako atributua). Normalean OID dira. Zerrendako elementuek ezin dute izan '|' karakterea (hori banatzaile gisa erabiltzen baita).</li>
   </ul>
   </ul>
 
+## Sinadurak Faktura elektronikoa
 
-  <h3>Opciones de configuraci&oacute;n de firmas de Factura Electr&oacute;nica</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas de factura electr&oacute;nica (FacturaE).</p>  
+  <p>Faktura elektronikoko (DiarioE) enpresek onartutako konfigurazio-propietateak zerrendatzen dira orain.</p>  
   <ul>
   <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con la ciudad en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den hiriarekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureProductionProvince</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con la provincia en la que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den probintziarekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signatureProductionPostalCode</code>:</li>
+  <li style="margin-top: 10pt"><code>signatureProductionPostCode</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con el c&oacute;digo postal en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio, sinadura egiten den posta-kodearekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>signatureProductionCountry</code>:</li>
   <ul>
-  	<li>Agrega a la firma un campo con el pa&iacute;s en el que se realiza la firma. En el caso de que se firme un XML, la codificaci&oacute;n del texto usado debe adecuarse al XML firmado.</li>
+  	<li>Sinadurari eremu bat gehitzen dio sinadura egiten den herrialdearekin. XML bat sinatzen bada, sinatutako XMLra egokitu behar da erabilitako testuaren kodea.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>xadesNamespace</code>:</li>
   <ul>
-  	<li>URL de definici&oacute;n del espacio de nombres de XAdES (el uso de este par&aacute;metro puede condicionar la declaraci&oacute;n de versi&oacute;n de XAdES). Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro signedPropertiesTypeUrl para evitar incoherencias en la versi&oacute;n de XAdES.</li>
+  	XAdESeko izen-eremuaren definizioaren URLa (pare hori erabiltzeak XAdESen egia adieraztea baldintzatu dezake). Pare hori ezartzen bada, baliteke signedPropertiesTypeUrl parea ere ezarri behar izatea, XAdESen bertsioan inkoherentziak saihesteko.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>signedPropertiesTypeUrl</code>:</li>
   <ul>
-  	<li>URL de definici&oacute;n del tipo de las propiedades firmadas (Signed Properties) de XAdES. Si se establece este par&aacute;metro es posible que se necesite establecer tambi&eacute;n el par&aacute;metro xadesNamespace para evitar incoherencias en la versi&oacute;n de XAdES. Si no se establece se usa el valor por defecto: http://uri.etsi.org/01903#SignedProperties.</li>
+  	XAdESeko propietate sinatuen (Signed Properties) motaren definizioaren URLa. Pare hori ezartzen bada, baliteke xadesNamespace parea ere ezarri behar izatea, XAdESen bertsioan inkoherentziak saihesteko. Ezartzen ez bada, balio lehenetsia erabiltzen da: http://uri.etsi.org/01903#SignedProperties.</li>
   </ul>	
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
+  <li style="margin-top: 10pt"><code>signerClaimedRolak</code>:</li>
   	<ul>
-  	<li><code>emisor</code>:	Declara que el firmante es el emisor de la factura. Este es el valor por defecto.</li>
-  	<li><code>receptor</code>:	Declara que el firmante es el receptor de la factura.</li>
-  	<li><code>tercero</code>:	Declara que el firmante es un tercero con respecto a la factura.</li>
-  	<li><code>supplier</code>:	Declara que el firmante es el emisor de la factura.</li>
-  	<li><code>customer</code>:	Declara que el firmante es el receptor de la factura.</li>
-  	<li><code>third party</code>:	Declara que el firmante es un tercero con respecto a la factura.</li>
+  	<li><code>Igorlea</code>: Adierazten du sinatzailea dela fakturaren igorlea. Hori da balio lehenetsia.</li>
+  	<li><code>Hartzailea</code>: Adierazten du sinatzailea dela fakturaren hartzailea.</li>
+  	<li><code>hirugarrena</code>: adierazten du sinatzailea hirugarrena dela fakturari dagokionez.</li>
+  	<li><code>supplier</code>: Adierazten du sinatzailea dela fakturaren igorlea.</li>
+  	<li><code>customer</code>: aitortzen du sinatzailea dela fakturaren hartzailea.</li>
+  	<li><code>third party</code>: Adierazten du sinatzailea hirugarrena dela fakturari dagokionez.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
   <ul>
-  	<li><code>http://www.facturae.es/politica_de_firma_formato_facturae/politica_de_firma_formato_facturae_v3_1.pdf</code>:	Identificador de la pol&iacute;tica de firma 3.1. Este es el valor por defecto.</li>
+  	<li><code>http://www.facturae.es/politica_de_firma_formato_facturae/politica_de_firma_formato_facturae_v3_1.pdf</code>:Sinadura-politikaren identifikatzailea 3.1. Hori da balio lehenetsia.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
   <ul>
-  	<li><code>Ohixl6upD6av8N7pEvDABhEL6hM=</code>:	Huella digital para configurar la pol&iacute;tica de firma 3.1. Este es el valor por defecto.</li>
+  	<li><code>Ohixl6upD6av8N7pEvDABhEL6hM=</code>:Marka digitala 3.1 sinaduraren politika konfiguratzeko. Hori da balio lehenetsia.</li>
   </ul>	
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  	<li><code>SHA1</code>:policyIdentifierHash metro-momentuan adierazitako aztarna digitala SHA1 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-256</code>:poliziametroan adierazitako aztarna digitala SHA-256 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-384</code>:poliziametroan adierazitako aztarna digitala SHA-384 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-512</code>:poliziametroan adierazitako aztarna digitala SHA-512 algoritmoaren bidez kalkulatu dela adierazten du.</li>
 	</ul>
   </ul>
 
+## Sinadurak PAdES
 
-  <h3>Opciones de configuraci&oacute;n de firmas PAdES</h3>
-  <p>A continuaci&oacute;n se listan las propiedades de configuraci&oacute;n admitidas por las firmas PAdES.</p>
+  <p>PAdES enpresek onartzen dituzten konfigurazio-propietateak zerrendatzen dira hemen.</p>
   <ul>  
-  <li style="margin-top: 10pt"><code>includeOnlySignningCertificate</code>:</li>
+  <li style="margin-top: 10pt"><code>sartuta OnlySignningCertificate</code>:</li>
   	<ul>
-  	<li><code>true</code>: Indica que debe incluirse en la firma &uacute;nicamente el certificado del firmante.</li>
-  	<li><code>false</code>: Indica que debe incluirse en la firma toda la cadena de certificaci&oacute;n del certificado firmante. Valor por defecto.</li>
+  	<li><code>true</code>: sinaduran sinatzailearen ziurtagiria bakarrik sartu behar dela adierazten du.</li>
+  	<li><code>false</code>: Ziurtagiri sinatzailearen ziurtatze-kate osoa sinaduran jarri behar dela adierazten du. Balio lehenetsia.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>alwaysCreateRevision</code>:</li>
   	<ul>
-  	<li><code>true</code>: Siempre crear&aacute; una revisi&oacute;n al firmar. Requiere que el documento cumpla la especificaci&oacute;n PDF 1.7 (ISO 32000-1:2008)</li>
-  	<li><code>false</code>: No crear&aacute; revisi&oacute;n en la primera firma y s&iacute; en las siguientes.</li>
+  	<li><code>true</code>: Beti sortu berrikuspen bat sinatzean. Dokumentuak PDF 1.7 espezifikazioa (ISO 32000-1:2008) bete behar du</li>
+  	<li><code>false</code>: ez sortu berrikuspena lehen sinaduran eta hurrengoetan.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>signatureField</code>:</li>
   <ul>
-  	<li>Nombre del campo de firma preexistente en el que insertar la firma.</li>
+  	<li>Sinadura txertatzeko lehendik dagoen sinadura-eremuaren izena.</li>
   </ul>
    <li style="margin-top: 10pt"><code>signaturePages</code>:</li>
   <ul>
-  	<li>Indica las p&aacute;ginas en las que debe aparecer visible la firma.</li>
-  	<li>Admite los siguientes valores:</li>
+  	<li>Adierazi zer orrialdetan bistaratu behar den sinadura.</li>
+  	<li>Balio hauek onartzen ditu:</li>
   	<ul>
-	  <li><code>all</code>: Para indicar que la firma visible aparezca en todas las p&aacute;ginas del documento, se le deber&aacute; de dar este valor. </li>
-	  <li><code>append</code>: Si la firma visible debe de aparecer en una nueva p&aacute;gina en blanco a&ntilde;adida al final del documento, se le deber&aacute; de dar este valor.</li>
-	  <li>P&aacute;gina o listado de p&aacute;ginas: En esta opci&oacute;n se permite seleccionar la p&aacute;gina o rango de p&aacute;ginas donde aparecer&aacute; la firma
-	  	visible. Si se desea indicar una p&aacute;gina o varias p&aacute;ginas donde estampar la firma visible, es posible indicando p&aacute;gina a p&aacute;gina con una 
-	  	separaci&oacute;n de comas (<code>1,4,7</code>: Se estampa en las p&aacute;ginas 1, 4 y 7) o indicando un rango de p&aacute;ginas a trav&eacute;s de un gui&oacute;n 
-	  	(<code>1-8</code>: Se estampa en las p&aacute;ginas desde la 1 hasta la 8). Tal y como se explica en el p&aacute;rrafo anterior, se permite indicar las p&aacute;ginas 
-	  	con un valor negativo, donde se comenzar&aacute; desde el final (<code>1,-1</code>: Se estampar&aacute; en la primera y &uacute;ltima p&aacute;gina).</li>
+	  <li><code>all</code>: dokumentuaren orrialde guztietan ageriko sinadura agertzea adierazteko, balio hori eman beharko zaio. </li>
+	  <li><code>append</code>: ageriko sinadura beste orrialde zuri batean agertu behar bada, dokumentuaren amaieran erantsita, balio hori eman beharko zaio.</li>
+	  <li>Orrialdea edo orri-zerrenda: Aukera honetan, agertzen den orrialdearen edo orri-tartearen izena aukera daiteke.
+	  	ikusgai. Sinadura ikusgarria duen orri bat edo batzuk adierazi nahi izanez gero, orrialde bat eta orri bat baino gehiago jar daitezke. 
+	  	komen bereizketa (<code>1,4,7</code>: 1., 4. eta 7. orrialdeetan estanpatzen da), edo orri-tarte bat adierazten da gida baten bidez. 
+	  	(<code>1-8</code>: Orrialdeetan estanpatzen da, 1etik 8ra). Aurreko paragrafoan azaltzen den bezala, orrialdeak adierazteko aukera ematen da. 
+	  	balio negatiboarekin, non amaieratik hasten baita (<code>1,-1</code>: lehenengoan estanpatzen da, eta azken orrian).</li>
   	</ul>
   </ul>
   <li style="margin-top: 10pt"><code>signaturePositionOnPageLowerLeftX</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda  del campo de firma visible.</li>
+  	<li>Zenbaki osoa koordenatu horizontalarekin, orriaren beheko eta ezkerreko ertzetik ikusten den sinadura-eremuaren beheko eta ezkerreko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signaturePositionOnPageLowerLeftY</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda  del campo de firma visible.</li>
+  	<li>Zenbaki osoa koordenatu bertikalarekin, orriaren beheko eta ezkerreko ertzetik ikusten den sinadura-eremuaren beheko eta ezkerreko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signaturePositionOnPageUpperRightX</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha  del campo de firma visible.</li>
+  	<li>Zenbaki osoa koordenatu horizontalarekin, orriaren beheko ezkerreko ertzetik ikusten den sinadura-eremuaren goiko eskuineko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signaturePositionOnPageUpperRightY</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha  del campo de firma visible.</li>
+  	<li>Zenbaki osoa koordenatu bertikalarekin, orriaren beheko ezkerreko ertzetik ikusten den sinadura-eremuaren goiko eskuineko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureRubricImage</code>:</li>
   <ul>
-  	<li>Ruta del fichero con la imagen JPEG de la imagen a mostrar aplicar en la firma visible PDF. Tambi&eacute;n puede indicarse directamente el Base 64 de la imagen.</li>
+  	<li>PDF ageriko sinaduran aplikatu beharreko irudiaren JPEG irudia duen fitxategiaren bidea. Halaber, zuzenean adieraz daiteke irudiko 64. oinarria.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>layer2Text</code>:</li>
+  <li style="margin-top: 10pt"><code>atzo 2Text</code>:</li>
   <ul>
-  	<li>Texto que mostrar en el campo de firma visible.</li>
+  	<li>Ageriko sinaduraren eremuan bistaratzeko testua.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>layer2FontFamily</code>:</li>
+  <li style="margin-top: 10pt"><code>layer 2FontFamily</code>:</li>
   <ul>
-  	<li><code>0</code>: El texto de la firma visible se mostrar&aacute; con fuente Courier. Este es el valor por defecto.</li>
-  	<li><code>1</code>: El texto de la firma visible se mostrar&aacute; con fuente Helv&eacute;tica.</li>
-  	<li><code>2</code>: El texto de la firma visible se mostrar&aacute; con fuente Times Roman.</li>
-  	<li><code>3</code>: El texto de la firma visible se mostrar&aacute; con fuente Symbol.</li>
-  	<li><code>4</code>: El texto de la firma visible se mostrar&aacute; con fuente ZapfDingBats.</li>
+  	<li><code>0</code>: ikusten den sinaduraren testua Courier iturriarekin bistaratzen da. Hori da balio lehenetsia.</li>
+  	<li><code>1</code>: ikusten den sinaduraren testua Helv&eacute;tica iturriarekin erakusten da.</li>
+  	<li><code>2</code>: ikusten den sinaduraren testua Times Roman letrarekin bistaratzen da.</li>
+  	<li><code>3</code>: ikusten den sinaduraren testua Symbol iturriarekin erakusten da.</li>
+  	<li><code>4</code>: ikusten den sinaduraren testua ZapfDingBats iturriarekin bistaratzen da.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>layer2FontSize</code>:</li>
+  <li style="margin-top: 10pt"><code>layer 2FontSize</code>:</li>
   <ul>
-  	<li>Tama&ntilde;o de fuente del texto de la firma visible.</li>
+  	<li>Ikusten den sinaduraren testuaren letra-tamaina.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>layer2FontStyle</code>:</li>
+  <li style="margin-top: 10pt"><code>layer 2FontStyle</code>:</li>
   <ul>
-  	<li><code>0</code>: Texto de la firma visible sin estilo. Valor por defecto.</li>
-  	<li><code>1</code>: Texto de la firma visible en negrita.</li>
-  	<li><code>2</code>: Texto de la firma visible en cursiva.</li>
-  	<li><code>4</code>: Texto de la firma visible subrayado.</li>
-  	<li><code>8</code>: Texto de la firma visible tachado.</li>
+  	<li><code>0</code>: Ikus daitekeen sinaduraren testua, estilorik gabe. Balio lehenetsia.</li>
+  	<li><code>1</code>: beltzez ikus daitekeen sinaduraren testua.</li>
+  	<li><code>2</code>: Sinaduraren testua, letra etzanez.</li>
+  	<li><code>4</code>: sinadura ikusgaiaren testua azpimarratuta.</li>
+  	<li><code>8</code>: Ageriko sinaduraren testua marratuta.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>layer2FontColor</code>:</li>
+  <li style="margin-top: 10pt"><code>layer 2FontColor</code>:</li>
   <ul>
-  	<li><code>black</code>: Texto de la firma visible sin estilo. Valor por defecto.</li>
-  	<li><code>white</code>: El texto de la firma visible ser&aacute; de color blanco.</li>
-  	<li><code>gray</code>: El texto de la firma visible ser&aacute; de color gris.</li>
-  	<li><code>lightGray</code>: El texto de la firma visible ser&aacute; de color gris claro.</li>
-  	<li><code>darkGray</code>: El texto de la firma visible ser&aacute; de color gris oscuro.</li>
-  	<li><code>red</code>: El texto de la firma visible ser&aacute; de color rojo.</li>
-  	<li><code>pink</code>: El texto de la firma visible ser&aacute; de color rosa.</li>
+  	<li><code>black</code>: Ikus daitekeen sinaduraren testua, estilorik gabe. Balio lehenetsia.</li>
+  	<li><code>white</code>: ikusten den sinaduraren testua zuria da.</li>
+  	<li><code>gray</code>: ikusten den sinaduraren testua grisa da.</li>
+  	<li><code>lightGray</code>: ageriko sinaduraren testua gris argia da.</li>
+  	<li><code>darkGray</code>: ageriko sinaduraren testua gris iluna da.</li>
+  	<li><code>red</code>: ageriko sinaduraren testua gorria da.</li>
+  	<li><code>pink</code>: ikusten den sinaduraren testua arrosa kolorekoa da.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>obfuscateCertText</code>:</li>
+  <li style="margin-top: 10pt"><code>obfusbatCertText</code>:</li>
   <ul>
-  	<li><code>true</code>: Se ofuscan los identificadores de usuario extraidos del CN o DN del certificado y mostrados en la firma visible PDF. No se ofuscan los datos de los certificados de seud&oacute;nimo. Este es el valor por defecto.</li>
-  	<li><code>false</code>: No se ofusca la informaci&oacute;n de los certificados.</li>
+  	<li><code>true</code>: Ziurtagiriaren CN edo DNtik ateratako eta PDF ageriko sinaduran bistaratutako erabiltzaile-identifikatzaileak okertzen dira. Ez dira kalterik egiten gutxieneko segurtasun-ziurtagirietako datuak. Hori da balio lehenetsia.</li>
+  	<li><code>false</code>: Ziurtagiriei buruzko informazioa ez da kaltetzen.</li>
   </ul>
   <li style="margin-top: 10pt"><code>obfuscationMask</code>:</li>
   <ul>
-  	<li>Criterios de ofuscaci&oacute;n de los identificadores de usuario en las firmas visibles PDF. Debe mostrar el siguiente patr&oacute;n:</li>
-		<ul><li><code>caracter;longitudDigitos;posiciones;desplazamiento</code></li></ul>
-	<li>En este patr&oacute;n:</li>
+  	<li>Ikusteko moduan dauden PDFetako erabiltzaile-identifikatzaileak erabiltzeko irizpideak. Ondoko ondare hau erakutsi behar duzu:</li>
+		<ul><li><code>karakterea;luzetarako digituak;posizioak;desplazamendua</code></li></ul>
+	<li>Ondare honetan:</li>
 	<ul>
-	  <li><code>caracter</code>: Es el car&aacute;cter que usar para ofuscar caracteres.</li>
-	  <li><code>longitudDigitos</code>: N&uacute;mero m&iacute;nimo de d&iacute;gitos que debe tener una cadena de texto para que se considere que debe ofuscarse.</li>
-	  <li><code>posiciones</code>: Listado de posiciones que indica qu&eacute; caracteres deben mostrarse. El listado se expresa con una sucesi&oacute;n de <code>true/false</code> separados por comas (','), en donde <code>true</code> indica que el car&aacute;cter debe mostrarse y <code>false</code> que no.</li>
-	  <li><code>desplazamiento</code>: Indica si se admite el desplazamiento de posiciones de la m&aacute;scara para mostrar todos los caracteres indicados (<code>true</code>) o si esta debe respetarse (<code>false</code>).</li>
+	  <li><code>caracter</code>: karaktereak itsasteko erabiltzen den karakterea da.</li>
+	  <li><code>longitudDigitos</code>: Testu-kate batek izan behar duen gutxieneko d&iacute;gitos kopurua, ofuscartzat jotzeko.</li>
+	  <li><code>posizioak</code>: Karaktereak bistaratu behar direla adierazten duen posizio-zerrenda. Komaz bereizitako <code>true/false</code> segida batekin adierazten da zerrenda (','); <code>true</code> ikurrak adierazten du karaktere hori erakutsi egin behar dela, eta <code>false</code> ikurrak, berriz, ez.</li>
+	  <li><code>desplazamendua</code>: Pantailaren posizioak desplazatzea onartzen den (<code>true</code>) edo desplazamendua errespetatu behar den (<code>false</code>) adierazten du.</li>
 	</ul>
   </ul>
-  <li style="margin-top: 10pt"><code>visibleSignature</code>:</li>
+  <li style="margin-top: 10pt"><code>Signature</code>:</li>
   <ul>
-  	<li><code>default</code>: Se realizar&aacute; firma visible PDF si se han proporcionado los par&aacute;metros con el &aacute;rea y la p&aacute;gina de firma. Este es el valor por defecto.</li>
-  	<li><code>want</code>: El usuario debe seleccionar el &aacute;rea de firma visible. En caso de cancelar el proceso:</li>
+  	<li><code>default</code>: Sinadura PDFan ikusi ahal izango da, sinaduraren orrialdearekin eta orrialdearekin pareak eman badira. Hori da balio lehenetsia.</li>
+  	<li><code>want</code>: erabiltzaileak sinadura ikusgaiaren gunea hautatu behar du. Prozesua bertan behera utziz gero:</li>
 	<ul>
-	  <li>Si la petici&oacute;n tambi&eacute;n incluye los par&aacute;metros de &aacute;rea de firma visible (posici&oacute;n y p&aacute;gina), se usar&aacute;n dichos par&aacute;metros y se continuar&aacute; con el proceso de firma.</li>
-	  <li>Si la petici&oacute;n no incluye los par&aacute;metros de &aacute;rea de firma visible, se cancelar&aacute; el proceso de firma.</li>
+	  <li>Eskaerak ageriko sinaduraren alorreko paramentuak (kokapena eta orrialdea) ere barne hartzen baditu, paramentu horiek erabili eta sinadura-prozesuarekin aurrera jarraituko da.</li>
+	  <li>Eskaerak ez baditu sinadura ikusgaiaren metro pareak barne hartzen, bertan behera utziko da sinadura-prozesua.</li>
     </ul>
-	<li><code>optional</code>: El usuario podr&aacute; elegir si desea incluir o no el &aacute;rea de firma visible. En caso de cancelar el proceso:</li>
+	<li><code>optional</code>: erabiltzaileak aukeratu ahal izango du ageriko sinaduraren eremua sartu nahi duen ala ez. Prozesua bertan behera utziz gero:</li>
 	<ul>
-	  <li>Si la petici&oacute;n tambi&eacute;n incluye los par&aacute;metros de &aacute;rea de firma visible (posici&oacute;n y p&aacute;gina), se usar&aacute;n dichos par&aacute;metros y se continuar&aacute; con el proceso de firma.</li>
-	  <li>Si la petici&oacute;n no incluye los par&aacute;metros de &aacute;rea de firma visible, se realizar&aacute; una firma no visible.</li>
+	  <li>Eskaerak ageriko sinaduraren alorreko paramentuak (kokapena eta orrialdea) ere barne hartzen baditu, paramentu horiek erabili eta sinadura-prozesuarekin aurrera jarraituko da.</li>
+	  <li>Eskaerak ez baditu ageriko sinaduraren eremuaren pareak barne hartzen, ikusten ez den sinadura egingo da.</li>
     </ul>
   </ul>
-  <li style="margin-top: 10pt"><code>visibleAppearance</code>:</li>
+  <li style="margin-top: 10pt"><code>Vista Appearance</code>:</li>
   <ul>
-  	<li><code>default</code>: Se aplicar&aacute; el aspecto por defecto para la firma visible PDF o, si se proporcionaron los par&aacute;metros de aspecto, el aspecto configurado. Este es el valor por defecto.</li>
-  	<li><code>custom</code>: El usuario puede elegir el aspecto de la firma visible. En caso de cancelar el proceso, se usar&aacute; el aspecto por defecto.</li>
+  	<li><code>default</code>: PDF ageriko sinadurarako itxura lehenetsia edo, itxurazko parea eman bazitzaizkion, konfiguratutako itxura aplikatuko da. Hori da balio lehenetsia.</li>
+  	<li><code>custom</code>: Erabiltzaileak ikus daitekeen sinaduraren itxura aukera dezake. Prozesua bertan behera utziz gero, itxura lehenetsia erabiliko da.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureRotation</code>:</li>
   <ul>
-  	<li><code>0</code>: No rota el texto del campo de firma. Este es el valor por defecto.</li>
-  	<li><code>90</code>: Rota 90 grados en sentido horario el texto del campo de firma. Se ignorará cualquier configuración de imagen de firma.</li>
-  	<li><code>180</code>: Rota 180 grados en sentido horario el texto del campo de firma. Se ignorará cualquier configuración de imagen de firma.</li>
-  	<li><code>270</code>: Rota 270 grados en sentido horario el texto del campo de firma. Se ignorará cualquier configuración de imagen de firma.</li>
+  	<li><code>0</code>: Ez du izenpetze-eremuko testua aldatzen. Hori da balio lehenetsia.</li>
+  	<li><code>90</code>: Sinadura-eremuko testua 90 gradu biratzen du erlojuaren noranzkoan. Sinaduraren irudiaren edozein konfigurazio ez da kontuan hartuko.</li>
+  	<li><code>180</code>: 180 gradu apurtu ditu sinadura-eremuaren testua ordu-noranzkoan. Sinaduraren irudiaren edozein konfigurazio ez da kontuan hartuko.</li>
+  	<li><code>270</code>: 270 gradu txandakatzen ditu sinadura-eremuaren testua ordu-noranzkoan. Sinaduraren irudiaren edozein konfigurazio ez da kontuan hartuko.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>includeQuestionMark</code>:</li>
+  <li style="margin-top: 10pt"><code>barne QuestionMark</code>:</li>
   <ul>
-  	<li><code>true</code>: Permitirse al lector de PDF mostrar junto a la firma visible una marca que índique el resultado obtenido al validarla. La apariencia de esta marca depende completamente del lector de PDF utilizado y es este el que decide si se muestra. Por ejemplo, la marca podría no mostrarse cuando se definiese una imagen de fondo en la firma.</li>
-  	<li><code>false</code>: No permite mostrar la marca con el resultado de la validación. Este es el valor por defecto.</li>
+  	<li><code>true</code>: PDF irakurleari baimena ematen zaio ageriko sinaduraren ondoan marka bat erakusteko, balidatzean lortutako emaitza barneratzen duena. Marka honen itxura erabilitako PDF irakurgailuaren araberakoa da erabat eta honek erabakitzen du erakutsiko den ala ez. Adibidez, baliteke marka ez bistaratzea sinaduraren atzeko irudia definitutakoan.</li>
+  	<li><code>false</code>: Ez du uzten marka baliozkotzearen emaitzarekin erakusten. Hori da balio lehenetsia.</li>
   </ul>
   <li style="margin-top: 10pt"><code>image</code>:</li>
   <ul>
-  	<li>Ruta del fichero de imagen JPEG que insertar en el documento antes de firmarlo. Tambi&eacute;n puede indicarse directamente el Base 64 de la imagen. Este par&aacute;metro s&oacute;lo se puede utilizar en la primera firma del documento.</li>
+  	<li>JPEG irudi-fitxategiaren bide-izena; dokumentuan txertatu behar da, sinatu aurretik. Halaber, zuzenean adieraz daiteke irudiko 64. oinarria. Pareta hori dokumentuaren lehen sinaduran erabil daiteke.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePage</code>:</li>
   <ul>
-  	<li>N&uacute;mero de la p&aacute;gina del documento PDF en la que insertar la imagen.</li>
-  	<li><code>0</code>: Insertar en todas las p&aacute;ginas</li>
-  	<li><code>-1</code>: Insertar imagen en la &uacute;ltima p&aacute;gina.</li>
+  	<li>Irudia txertatu den PDF dokumentuaren orriaren zenbakia.</li>
+  	<li><code>0</code>: txertatu orrialde guztietan</li>
+  	<li><code>-1</code>: txertatu irudia azken orrialdean.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageLowerLeftX</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda de la imagen.</li>
+  	<li>Zenbaki osoa koordenatu horizontalarekin, orrialdearen beheko eta ezkerreko ertzetik irudiaren beheko eta ezkerreko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageLowerLeftY</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina inferior izquierda de la imagen.</li>
+  	<li>Zenbaki osoa koordenatu bertikalarekin, orrialdearen ezkerreko beheko ertzetik irudiaren ezkerreko beheko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageUpperRightX</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada horizontal desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha de la imagen.</li>
+  	<li>Koordenatu horizontala duen zenbaki osoa, orrialdearen beheko ezkerreko ertzetik irudiaren goiko eskuineko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>imagePositionOnPageUpperRightY</code>:</li>
   <ul>
-  	<li>N&uacute;mero entero con la coordenada vertical desde la esquina inferior izquierda de la p&aacute;gina a la esquina superior derecha de la imagen.</li>
+  	<li>Zenbaki osoa koordenatu bertikalarekin, orrialdearen beheko ezkerreko ertzetik irudiaren goiko eskuineko ertzera.</li>
   </ul>
   <li style="margin-top: 10pt"><code>attach</code>:</li>
   <ul>
-  	<li>Ruta del fichero con el contenido a a&ntilde;adir como adjunto al PDF. Tambi&eacute;n puede indicarse directamente el Base 64 de los datos. Requiere establecer attachFileName.</li>
+  	<li>Fitxategiaren bide-izena, PDFri erantsi beharreko edukia duena. Halaber, datuen 64. oinarria zuzenean adieraz daiteke. attachFileName ezarri behar da.</li>
   </ul>
   <li style="margin-top: 10pt"><code>attachFileName</code>:</li>
   <ul>
-  	<li>Nombre del que asignar al fichero adjunto.</li>
+  	<li>Fitxategi erantsiari esleitu beharreko izena.</li>
   </ul>
   <li style="margin-top: 10pt"><code>attachDescription</code>:</li>
   <ul>
-  	<li>Descripci&oacute;n del documento adjunto.</li>
+  	<li>Erantsitako dokumentuaren deskribapena.</li>
   </ul>
   <li style="margin-top: 10pt"><code>certificationLevel</code>:</li>
   <ul>
-  	<li><code>0</code>: Firma sin certificar. Esta ser&iacute;a una firma de aprobaci&oacute;n. Es el valor por defecto.</li>
-  	<li><code>1</code>: Firma certificada de autor. Tras este tipo de firma certificada, no se permite ning&uacute;n cambio posterior en el documento (no se pueden agregar firmas, ni rellenar formularios).</li>
-  	<li><code>2</code>: Firma certificada de autor para formularios. Tras este tipo de firma certificada, s&oacute;lo se permite el relleno de los campos de formulario (no se pueden agregar firmas).</li>
-  	<li><code>3</code>: Firma certificada com&uacute;n. Tras este tipo de firma certificada, s&oacute;lo se permite el relleno de los campos de formulario y la creaci&oacute;n de firmas de aprobaci&oacute;n.</li>
+  	<li><code>0</code>: Sinadura ziurtatu gabe. Izaki hau onarpen-sinadura bati dagokio. Balio lehenetsia da.</li>
+  	<li><code>1</code>: Egilearen sinadura ziurtatua. Horrelako sinadura ziurtatuaren ondoren, ezin da dokumenturik aldatu (ezin da sinadurarik gehitu, ez eta formulariorik bete ere).</li>
+  	<li><code>2</code>: Egilearen sinadura ziurtatua formularioetarako. Horrelako sinadura ziurtatuaren ondoren, formulario-eremuak betetzea baimentzen da (ezin da sinadurarik gehitu).</li>
+  	<li><code>3</code>: Sinadura ziurtatua. Horrelako sinadura ziurtatuaren ondoren, formulario-eremuak betetzea eta onarpensinadurak sortzea baimentzen da.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>compressPdf</code>:</li>
+  <li style="margin-top: 10pt"><code>konpressPdf</code>:</li>
   <ul>
-  	<li><code>true</code>: Comprime el PDF firmado para que ocupe menos tama&ntilde;o. S&oacute;lo se aplica si se trata de un PDF v4 o superior. Este es el valor por defecto.</li>
-  	<li><code>false</code>: Nunca se comprime el PDF firmado.</li>
+  	<li><code>true</code>: konprimitu sinatutako PDFa, tamaina txikiagoa har dezan. 4. bertsioa edo berriagoa den PDF batean aplikatzen da. Hori da balio lehenetsia.</li>
+  	<li><code>false</code>: Sinatutako PDFa ez da inoiz konprimitzen.</li>
   </ul>
   <li style="margin-top: 10pt"><code>pdfVersion</code>:</li>
   <ul>
-  	<li><code>2</code>: Se declara que la versi&oacute;n del PDF de salida es 1.2.</li>
-  	<li><code>3</code>: Se declara que la versi&oacute;n del PDF de salida es 1.3.</li>
-  	<li><code>4</code>: Se declara que la versi&oacute;n del PDF de salida es 1.4.</li>
-  	<li><code>5</code>: Se declara que la versi&oacute;n del PDF de salida es 1.5.</li>
-  	<li><code>6</code>: Se declara que la versi&oacute;n del PDF de salida es 1.6.</li>
-  	<li><code>7</code>: Se declara que la versi&oacute;n del PDF de salida es 1.7.</li>
+  	<li><code>2</code>: irteerako PDFaren ikuspegia 1.2 dela adierazten da.</li>
+  	<li><code>3</code>: irteerako PDFaren ikuspegia 1.3 dela adierazten da.</li>
+  	<li><code>4</code>: irteerako PDFaren ikuspegia 1.4 dela adierazten da.</li>
+  	<li><code>5</code>: irteerako PDFaren ikuspegia 1.5 dela adierazten da.</li>
+  	<li><code>6</code>: irteerako PDFaren ikuspegia 1.6 dela adierazten da.</li>
+  	<li><code>7</code>: irteerako PDFaren ikuspegia 1.7 dela adierazten da.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureSubFilter</code>:</li>
   <ul>
-  	<li>Subfiltro declarado. Por defecto se utiliza el de las firmas b&aacute;sicas (adbe.pkcs7.detached). Puede usarse la cadena "ETSI.CAdES.detached" para crear firmas BES.</li>
+  	<li>Adierazitako azpiiragazkia. Lehenespenez, oinarrizko sinadurena (adbe.pkcs7.detached erabiltzen da. "ETSI.CAdES.detached" katea erabil daiteke BES sinadurak sortzeko.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signReason</code>:</li>
   <ul>
-  	<li>Raz&oacute;n por la que se realiza la firma.</li>
+  	<li>Sinadura egiteko modua.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signatureProductionCity</code>:</li>
   <ul>
-  	<li>Ciudad en la que se realiza la firma.</li>
+  	<li>Sinatu den hiria.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signerContact</code>:</li>
   <ul>
-  	<li>Informaci&oacute;n de contacto del firmante.</li>
+  	<li>Sinatzailearen harremanetarako informazioa.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>signerClaimedRoles</code>:</li>
+  <li style="margin-top: 10pt"><code>signerClaimedRolak</code>:</li>
   <ul>
-  	<li>Listado de roles declarados por el firmante (separados por "|").</li>
+  	<li>Sinatzaileak aitortutako rolen zerrenda ("|"k bereizita).</li>
   </ul>  
   <li style="margin-top: 10pt"><code>policyIdentifier</code>:</li>
   <ul>
-  	<li>Identificador de la pol&iacute;tica de firma (normalmente una URL hacia la pol&iacute;tica en formato XML procesable), necesario para generar firmas XAdES-EPES.</li>
+  	<li>Sinadura-politikaren identifikatzailea (normalean, politikaranzko URL bat, XML formatu prozesagarrian), XAdES-EPES sinadurak sortzeko beharrezkoa.</li>
   </ul>  
   <li style="margin-top: 10pt"><code>policyIdentifierHash</code>:</li>
   <ul>
-  	<li>Texto Base 64 con la huella digital de la pol&iacute;tica de firma. Es obligatorio indicar este par&aacute;metro si el valor indicado en policyIdentifier no es universalmente accesible. Si se da valor a este par&aacute;metro es obligatorio tambi&eacute;n dar valor al par&aacute;metro policyIdentifierHashAlgorithm.</li>
+  	<li>64 oinarri-testua, sinadura-politikaren hatz-marka digitalarekin. Nahitaez adierazi behar da pare hori policyIdentifier-en adierazitako balioa mundu osoan erabil ez badaiteke. Momentu horri balioa ematen bazaio, nahitaezkoa da, halaber, momentu polizialari balioa emateaIdentifierHashAlgorithm.</li>
   </ul>
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>SHA1</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA1.</li>
-  	<li><code>SHA-256</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-256.</li>
-  	<li><code>SHA-384</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-384.</li>
-  	<li><code>SHA-512</code>:	Indica que la huella digital indicada en el par&aacute;metro policyIdentifierHash se calcul&oacute; mediante el algoritmo SHA-512.</li>
+  	<li><code>SHA1</code>:policyIdentifierHash metro-momentuan adierazitako aztarna digitala SHA1 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-256</code>:poliziametroan adierazitako aztarna digitala SHA-256 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-384</code>:poliziametroan adierazitako aztarna digitala SHA-384 algoritmoaren bidez kalkulatu dela adierazten du.</li>
+  	<li><code>SHA-512</code>:poliziametroan adierazitako aztarna digitala SHA-512 algoritmoaren bidez kalkulatu dela adierazten du.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
   <ul>
-  	<li>URL hacia el documento que contiene una descripci&oacute;n textual de la pol&iacute;tica de firma.</li>
+  	<li>Sinadura-politikaren testu-deskribapena duen dokumenturanzko URLa.</li>
   </ul>
   <li style="margin-top: 10pt"><code>ownerPassword</code>:</li>
   <ul>
-  	<li>Contrase&ntilde;a de apertura del PDF. No se soporta la firma de documentos PDF cifrados con certificados o algoritmo AES-256.</li>
+  	<li>PDFa irekitzeko pasahitza. Ez da onartzen AES-256 ziurtagiriekin edo algoritmoarekin zifratutako PDF dokumentuen sinadura.</li>
   </ul>
   <li style="margin-top: 10pt"><code>headless</code>:</li>
   <ul>
-  	<li><code>true</code>: No interrumpe el proceso de firma solicitando interacci&oacute;n del usuario.</li>
-  	<li><code>false</code>: Muestra di&aacute;logos al usuario si requiere de su autorizaci&oacute;n o alg&uacute;n dato adicional para firmar. Este es el valor por defecto.</li>
+  	<li><code>true</code>: ez du eteten sinadura-prozesua, erabiltzailearen elkarreragina eskatuz.</li>
+  	<li><code>false</code>: Erabiltzaileari logoak erakusten dizkio, sinatzeko baimena edo datu osagarria behar badu. Hori da balio lehenetsia.</li>
   </ul>
   <li style="margin-top: 10pt"><code>allowSigningCertifiedPdfs</code>:</li>
   <ul>
-  	<li><code>true</code>: Permite la firma de documentos PDF certificados. El resultado podr&iacute;a invalidar firmas anteriores del PDF.</li>
-  	<li><code>false</code>: Produce un error al firmar documentos PDF certificados.</li>
-  	<li>Se omite: En caso de detectar que el documento PDF de entrada est&aacute; certificado, se advertir&aacute; al usuario de que la firma podr&iacute;a invalidar firmas anteriores y se le permitir&aacute; elegir si firmar o cancelar la operaci&oacute;n.</li>
+  	<li><code>true</code>: PDF dokumentu ziurtatuak sinatzeko aukera ematen du. Emaitzak PDFko aurreko sinadurak baliogabetu ditzake.</li>
+  	<li><code>false</code>: Errore bat gertatu da PDF dokumentu ziurtatuak sinatzean.</li>
+  	<li>Ez da egin: Sarrerako PDF dokumentua ziurtatuta badago, erabiltzaileari jakinaraziko zaio sinadurak aurreko sinadurak baliogabetu ditzakeela eta eragiketa sinatu edo bertan behera utzi erabaki dezakeela.</li>
   </ul>
   <li style="margin-top: 10pt"><code>allowSigningCertifiedPdfs</code>:</li>
   <ul>
-  	<li><code>true</code>: Permite la firma de documentos PDF certificados. El resultado podr&iacute;a invalidar firmas anteriores del PDF.</li>
-  	<li><code>false</code>: Produce un error al firmar documentos PDF certificados.</li>
-  	<li>Se omite: En caso de detectar que el documento PDF de entrada est&aacute; certificado, se advertir&aacute; al usuario de que la firma podr&iacute;a invalidar firmas anteriores y se le permitir&aacute; elegir si firmar o cancelar la operaci&oacute;n.</li>
+  	<li><code>true</code>: PDF dokumentu ziurtatuak sinatzeko aukera ematen du. Emaitzak PDFko aurreko sinadurak baliogabetu ditzake.</li>
+  	<li><code>false</code>: Errore bat gertatu da PDF dokumentu ziurtatuak sinatzean.</li>
+  	<li>Ez da egin: Sarrerako PDF dokumentua ziurtatuta badago, erabiltzaileari jakinaraziko zaio sinadurak aurreko sinadurak baliogabetu ditzakeela eta eragiketa sinatu edo bertan behera utzi erabaki dezakeela.</li>
   </ul>
-  <li style="margin-top: 10pt"><code>allowCosigningUnregisteredSignatures</code>:</li>
+  <li style="margin-top: 10pt"><code>allowingCosigningUnregisteredSignatures</code>:</li>
   <ul>
-  	<li><code>true</code>: Permite firmar documentos PDF con firmas previas no registradas.</li>
-  	<li><code>false</code>: No permite firmar documentos PDF con firmas previas no registradas.</li>
-  </ul>
-  <li style="margin-top: 10pt"><code>signingCertificateV2</code>:</li>
-  <ul>
-  	<li><code>true</code>: Se utiliza el atributo signingCertificateV2 en las firmas.</li>
-  	<li><code>false</code>: Se utiliza el atributo signingCertificateV1 en las firmas.</li>
-  	<li>Se omite: Se utiliza el atributo signingCertificateV1 en las firmas SHA1withRSA y signingCertificateV2 en el resto.</li>
-  </ul>
-  <li style="margin-top: 10pt"><code>signReservedSize</code>:</li>
-  <ul>
-  	<li>Tama&ntilde;o m&aacute;ximo en bytes de la firma que se incorporará al PDF. Por defecto, 27000.</li>
+  	<li><code>true</code>: PDF dokumentuak sinatzeko aukera ematen du, aurretik erregistratu gabeko sinadurekin.</li>
+  	<li><code>false</code>: Ez du uzten aurretik erregistratu gabeko sinadurak dituzten PDF dokumentuak sinatzen.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signingCertificateV2</code>:</li>
   <ul>
-  	<li><code>true</code>: Se utiliza el atributo signingCertificateV2 en las firmas.</li>
-  	<li><code>false</code>: Se utiliza el atributo signingCertificateV1 en las firmas.</li>
-  	<li>Se omite: Se utiliza el atributo signingCertificateV1 en las firmas SHA1withRSA y signingCertificateV2 en el resto.</li>
+  	<li><code>true</code>: signingCertificateV2 atributua erabiltzen da sinaduretan.</li>
+  	<li><code>false</code>: signingCertificateV1 atributua erabiltzen da sinaduretan.</li>
+  	<li>Ez da egin: signingCertificateV1 atributua erabiltzen da SHA1mccRSA sinaduretan, eta signingCertificateV2 gainerakoetan.</li>
+  </ul>
+  <li style="margin-top: 10pt"><code>signReseredSize</code>:</li>
+  <ul>
+  	<li>PDFan sartuko den sinaduraren tamaina maximoa bytetan. Lehenespenez, 27000.</li>
+  </ul>
+  <li style="margin-top: 10pt"><code>signingCertificateV2</code>:</li>
+  <ul>
+  	<li><code>true</code>: signingCertificateV2 atributua erabiltzen da sinaduretan.</li>
+  	<li><code>false</code>: signingCertificateV1 atributua erabiltzen da sinaduretan.</li>
+  	<li>Ez da egin: signingCertificateV1 atributua erabiltzen da SHA1mccRSA sinaduretan, eta signingCertificateV2 gainerakoetan.</li>
   </ul>
   <li style="margin-top: 10pt"><code>allowShadowAttack</code>:</li>
   <ul>
-  	<li><code>true</code>: No se realizar&aacute; la comprobación de PDF Shadow Attack durante la validaci&oacute;n de las firmas previas.</li>
-  	<li><code>false</code>: Se realizar&aacute; la comprobación de PDF Shadow Attack durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se dar&aacute; la firma por inválida.</li>
-  	<li>Se omite: Se realizar&aacute; la comprobaci&oacute;n de PDF Shadow Attack durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se consultar&aacute; al usuario si se debe continuar con la operaci&oacute;n.</li>
+  	<li><code>true</code>: Ez da PDF Shadow Attack-ik egiaztatu behar aurreko sinadurak baliozkotzen ari diren bitartean.</li>
+  	<li><code>false</code>: Shadow Attack PDFa egiaztatu behar da aurreko sinadurak baliozkotzen diren bitartean, eta, atzemanez gero, sinadura baliogabetu egingo da.</li>
+  	<li>Ez da egin: Shadow Attack PDFa egiaztatu behar da aurretiazko sinadurak baliozkotzen diren bitartean, eta, detektatuz gero, erabiltzaileari galdetu behar zaio eragiketarekin jarraitu behar duen ala ez.</li>
   </ul>
   <li style="margin-top: 10pt"><code>allowModifiedForm</code>:</li>
   <ul>
-  	<li><code>true</code>: No se realizar&aacute; la comprobaci&oacute;n de cambios en los formularios del documento ni PDF Shadow Attack durante la validaci&oacute;n de las firmas previas.</li>
-  	<li><code>false</code>: Se realizar&aacute; la comprobaci&oacute;n de cambios en los formularios del documento durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se dar&aacute; la firma por inv&aacute;lida.</li>
-  	<li>Se omite: Se realizar&aacute; la comprobaci&oacute;n de cambios en los formularios del documento durante la validaci&oacute;n de las firmas previas y, en caso de detectarse, se consultar&aacute; al usuario si se debe continuar con la operaci&oacute;n.</li>
+  	<li><code>true</code>: ez dira egiaztatuko dokumentuaren formularioetako aldaketak, ezta Shadow Attack PDFa ere, aurretiazko sinadurak baliozkotzen ari diren bitartean.</li>
+  	<li><code>false</code>: Aurretiazko sinadurak baliozkotzean, dokumentuaren formularioetako aldaketak egiaztatzen dira, eta, detektatuz gero, sinatu egiten dira.</li>
+  	<li>Ez da egin: Aurretiazko sinadurak baliozkotzen diren bitartean, dokumentuaren formularioak aldatu diren egiaztatuko da, eta, detektatu bada, erabiltzaileari galdetuko zaio eragiketarekin jarraitu behar duen ala ez.</li>
   </ul>
   </ul>

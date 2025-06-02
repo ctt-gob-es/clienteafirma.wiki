@@ -1,37 +1,37 @@
-# GALLEGO - Tarjetas FNMT CERES / Empleado Público
+# Cartóns FNMT CES / Empregado Público
 
-El Cliente @firma utiliza la biblioteca JMulticard para hacer uso de las tarjetas CERES de la FNMT, incluyendo las tarjetas de empleado público. Autofirma sólo hará uso de los controladores de la tarjeta instalados en el sistema en caso de que se produzca un error durante la carga de la biblioteca, no pueda identificar la tarjeta CERES insertada o se cancele alguno de sus diálogos. En esos casos, se utilizará el controlador CSP o PKCS#11 de la tarjeta según acceda Autofirma al almacén de Windows o al de Mozilla, respectivamente.
+Autofirma utiliza por defecto a biblioteca JMulticard para facer uso dos cartóns CES da FNMT, incluíndo os cartóns de empregado público. Só se fará uso dos controladores do cartón instalados no sistema se o usuario desactiva o uso de JMulticard desde a interface de escritorio ou no caso de que se produza un erro durante a carga da biblioteca, como cando non se pode identificar o cartón CES inserida ou se cancela algún dos seus diálogos. Neses casos, utilizarase o controlador CSP ou PKCS#11 do cartón segundo acceda Autofirma ao almacén de Windows ou ao de Mozilla, respectivamente.
 
-Se han detectado diversos problemas relacionados con el uso del controlador oficial de FNMT.
+Detectáronse diversos problemas relacionados con algunhas versións do controlador oficial de FNMT. Actualice o seu controlador do cartón CES para evitar posibles problemas.
 
-## No aparecen los certificados de las tarjetas al acceder al almacén de Firefox
+## Non aparecen os certificados dos cartóns ao acceder ao almacén de Firefox
 
-Debido a un problema de compatibilidad con el controlador PKCS#11 de la tarjeta, el Cliente @firma no puede acceder a sus claves después de recargar el almacén de claves o extraer y volver a insertar la tarjeta.	
+Debido a un problema de compatibilidade entre Java e o controlador PKCS#11 de CES, Autofirma non pode acceder ás súas claves despois de recargar o almacén de claves ou extraer e volver inserir o cartón.
 
-Si no aparecen los certificados de su tarjeta en el diálogo de selección cuando carga Autofirma desde Mozilla Firefox, compruebe que:
+Se non aparecen os certificados do seu cartón no diálogo de selección cando carga Autofirma desde Mozilla Firefox, comprobe que:
 
-- La tarjeta se encuentra dada de alta como Dispositivo de seguridad en Firefox.
+- O cartón atópase dada de alta como Dispositivo de seguridade en Firefox.
 
-- El propio navegador web es capaz de ver los certificados de su tarjeta.
+- O propio navegador web é capaz de ver os certificados do seu cartón.
 
-- Los certificados de la tarjeta no están caducados.
+- Os certificados do cartón non están caducados.
 
-- Las versiones instaladas de Firefox, el controlador de la tarjeta CERES y Autofirma tienen la misma arquitectura (32 o 64 bits).
+- As versións instaladas de Firefox, o controlador do cartón CES e Autofirma teñen a mesma arquitectura (32 ou 64 bits).
 
-- Durante el trámite no se ha extraído en ningún momento la tarjeta o se ha forzado a la recarga del almacén mediante el botón actualizar del diálogo de selección de certificados.
+- Durante o trámite non se extraeu en ningún momento o cartón ou se forzou á recarga do almacén mediante o botón actualizar do diálogo de selección de certificados.
 
-## Error en la firma con tarjetas CERES desde Firefox
+## Erro na firma con cartóns CES desde Firefox
 
-Debido a un problema de compatibilidad con el controlador PKCS#11 de las tarjetas CERES (incluyendo las de empleado público), se sabe que en determinados casos la firma con los certificados de tarjetas produce un error. Este caso es común en las firmas posteriores a la primera con Autofirma (comunicación con sockets). También ocurre que si se realizan firmas consecutivas de forma inmediata, todas suelen terminar correctamente, mientras que si existe al menos una pequeña espera entre ellas, el controlador no es capaz de acceder a las claves y falla la operación de firma.
+Debido a un problema de compatibilidade co controlador PKCS#11 dos cartóns CES (incluíndo as de empregado público), sábese que en determinados casos a firma cos certificados de cartóns produce un erro. Este caso é común nas firmas posteriores á primeira con Autofirma (comunicación con sockets). Tamén ocorre que se se realizan firmas consecutivas de forma inmediata, todas adoitan terminar correctamente, mentres que se existe polo menos unha pequena espera entre elas, o controlador non é capaz de acceder ás claves e falla a operación de firma.
 
-Este problema carece de solución actualmente. Se recomienda al usuario que al hacer uso de las tarjetas de la FNMT utilice los navegadores Chrome, Internet Explorer o Edge. En caso de necesitar o preferir el uso de Firefox, se recomienda instalar la versión de Autofirma de 32 bits para minimizar el el problema.
+Este problema carece de solución actualmente. Recoméndase ao usuario que ao facer uso dos cartóns da FNMT utilice os navegadores Chrome ou Edge. En caso de necesitar ou preferir o uso de Firefox, recoméndase instalar a versión de Autofirma de 32 bits para minimizar o o problema.
 
-## Multiples solicitudes de PIN en diversas operaciones de firma
+## Multiples solicitudes de PIN en diversas operacións de firma
 
-Se han encontrado diferencias entre el comportamiento del controlador PKCS#11 y el controlador CSP para el almacén a la tarjeta a través del almacén de Windows, e incluso entre las implementaciones 32 y 64 bits de los propios controladores. Según el controlador utilizado puede ocurrir que se pida el PIN de la tarjeta por cada operación de firma o que sólo se pida una única vez para todas las operaciones. 
+Para algunhas versións do controlador de CES, atopáronse diferenzas entre o comportamento do controlador PKCS#11 e o controlador CSP para o almacén ao cartón a través do almacén de Windows, e mesmo entre as implementacións 32 e 64 bits dos propios controladores. Segundo o controlador utilizado pode ocorrer que se pida o PIN do cartón por cada operación de firma ou que só se pida unha única vez para todas as operacións.
 
-Esta operativa es ajena a Autofirma.
+Esta operativa é allea a Autofirma.
 
-## Se solicita confirmar la operación de firma cuando se seleccionan algunos certificados de una tarjeta de la FNMT
+## Solicítase confirmar a operación de firma cando se seleccionan algúns certificados dun cartón da FNMT
 
-El controlador de las tarjetas de la FNMT determina que, al firmar con algunos certificados, el usuario debe dar su consentimiento expreso, para lo cual le muestra un mensaje solicitando su autorización. Este comportamiento sólo ocurre con algunos certificados de la tarjeta y es ajeno a Autofirma.
+O controlador dos cartóns da FNMT determina que, ao asinar con algúns certificados, o usuario debe dar o seu consentimento expreso, para o que lle mostra unha mensaxe solicitando a súa autorización. Este comportamento só ocorre con algúns certificados do cartón e é alleo a Autofirma.

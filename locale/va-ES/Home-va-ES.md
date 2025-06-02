@@ -1,12 +1,12 @@
-# VALENCIANO - Bienvenido a la Wiki del Cliente @firma
+# Benvingut a la Wiki del Client @firma
 
-El Cliente @firma es una colección de aplicaciones Software Libre (EUPLv1.1 + GPLv2) de firma electrónica, que permite la realización de firmas electrónicas en distintos formatos y sobre diferentes entornos operativos.
+El Client @firma és una col·lecció d'aplicacions Programari Lliure (EUPLv1.1 + GPLv2) de signatura electrònica, que permet la realització de signatures electròniques en diferents formats i sobre diferents entorns operatius.
 
-Los principales componentes el Cliente @firma son:
+Els principals components el Client @firma són:
 
-* <b><u>Autofirma:</u></b> Aplicación de escritorio para firma electrónica con certificado de usuario. También permite la firma de trámites web que integren AutoScript.
-* <b><u>Autofirma App:</u></b> Aplicaciones móvil Android e iOS para firma electrónica. También permite la firma de trámites web que integren AutoScript. Algunos formatos de firma requieren el uso del servicio de firma trifásica.
-* <b><u>AutoScript:</u></b> JavaScript para la integración de la firma electrónica en trámites web.
-* <b><u>Servicio de firma trifásica:</u></b> Servicio que permite la composición firma en servidor. Compatible con Autofirma y Autofirma App.
+- <b><o>Autofirma:</o></b> Aplicació d'escriptori per a signatura electrònica amb certificat d'usuari. També permet la signatura de tràmits web que integren AutoScript.
+- <b><o>Autofirma App:</o></b> Aplicacions mòbil Android i iOS per a signatura electrònica. També permet la signatura de tràmits web que integren AutoScript. Alguns formats de signatura requereixen l'ús del servei de signatura trifàsica.
+- <b><o>AutoScript:</o></b> Javascript per a la integració de la signatura electrònica en tràmits web.
+- <b><o>Servei de signatura trifàsica:</o></b> Servei que permet la composició signa en servidor. Compatible amb Autofirma i Autofirma App.
 
-Puede acceder a la wiki en <b>otros idiomas</b> a través de los enlaces del pie de página.
+Pot accedir a la wiki en <b>altres idiomes</b> a través dels enllaços del peu de pàgina.

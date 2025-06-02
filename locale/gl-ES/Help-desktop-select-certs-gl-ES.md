@@ -1,28 +1,31 @@
-GALLEGO - Autofirma dispone de un diálogo de selección de certificados con una funcionalidad ampliada respecto al de Microsoft Windows 7, al que emula.
-Este diálogo tiene el siguiente aspecto, con sus distintas partes numeradas:
+# Diálogo de selección de certificados
 
-![Diálogo de selección](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/gl-ES/help/desktop-certdialog-1.png "Diálogo de selección")
+Autofirma dispón dun diálogo de selección de certificados cunha funcionalidade ampliada respecto do de Microsoft Windows 7, ao que emula.
+Este diálogo ten o seguinte aspecto, coas súas distintas partes numeradas:
 
-Estas partes del diálogo son:
-1. **Botón de refresco**: Recarga los certificados del almacén actual. Muy útil cuando se inserta una tarjeta inteligente tras la carga del aplicativo y queremos que el diálogo refleje este cambio. También puede usarse la tecla F5 refrescar el diálogo.
-2. **Botón de cambio de almacén de certificados**: Si no queremos usar el almacén de certificados por defecto, podemos seleccionar aquí otro almacén de entre las opciones disponibles para el sistema operativo actual (PKCS#12/PFX, almacén de Firefox, DNI, etc). En el caso de Linux, no será posible cambiar entre el almacén del sistema y el del navegador (se cargará el correspondiente al navegador), aunque sí se podrá cambiar a DNIe o almacenes en fichero. Si no aparece este botón o aparece desactivado, la operación se habrá ejecutado desde una aplicación web y ésta habrá restringido el uso al almacén cargado actualmente.
-3. **Botón de vista de certificados**: Permite cambiar entre varias vistas de certificados. Esta opción está enfocada a usuarios que utilizan tipos de certificados de los que no pueden ver los datos relevantes mediante la vista por defecto.
-4. **Botón de ayuda**: Abre el navegador Web con esta misma página de ayuda.
-5. **Línea de certificado**: Por cada certificado disponible para firmar, se muestra una línea con sus detalles.
+![Diálogo de selección](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-1.png "Diálogo de selección")
 
-A su vez, la línea de certificados tiene los siguientes elementos:
+Estas partes do diálogo son:
 
-![Certificado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/gl-ES/help/desktop-certdialog-2.png "Certificado")
+1. **Botón de refresco**: Recarga os certificados do almacén actual. Moi útil cando se insere un cartón intelixente tras a carga da aplicación e queremos que o diálogo reflicta este cambio. Tamén pode usarse a tecla F5 refrescar o diálogo.
+2. **Botón de cambio de almacén de certificados**: Se non queremos usar o almacén de certificados por defecto, podemos seleccionar aquí outro almacén de entre as opcións dispoñibles para o sistema operativo actual (PKCS#12/PFX, almacén de Firefox, DNI, etc.). No caso de Linux, non será posible cambiar entre o almacén do sistema e o do navegador (cargarase o correspondente ao navegador), aínda que si se poderá cambiar a DNIe ou almacéns en ficheiro. Se non aparece este botón ou aparece desactivado, a operación executouse desde unha aplicación web e esta restrinxiría o uso ao almacén cargado actualmente.
+3. **Botón de vista de certificados**: Permite cambiar entre varias vistas de certificados. Esta opción está enfocada a usuarios que utilizan tipos de certificados dos que non poden ver os datos relevantes mediante a vista por defecto.
+4. **Botón de axuda**: Abre o navegador Web con esta mesma páxina de axuda.
+5. **Liña de certificado**: Por cada certificado dispoñible para asinar, móstrase unha liña cos seus detalles.
 
-1. **Icono del certificado**: Algunos tipos de certificados (DNIe, FNMT, CNP, etc.) tendrá un icono personalizado para distinguirlo más fácilmente, el resto aparecerán un icono genérico.
-2. **Datos del certificado**: Información extraída del certificado para permitir su identificación. Por defecto, se destacará el nombre común del propietario del certificado y se mostrará también el emisor y el uso declarado. Sin embargo, estos datos pueden cambiar según la vista de certificado seleccionada.
-3. **Periodo de validez del certificado**: Intervalo de tiempo dentro del que el certificado es válido. Si el certificado se encuentra fuera del periodo de validez o está próximo a caducar, se mostrará un icono de advertencia junto al icono del certificado.
-4. **Enlace para ver detalles del certificado**: Llama al visor de certificados del sistema operativo.
+Á súa vez, a liña de certificados ten os seguintes elementos:
 
-El primer elemento, el icono del certificado, se mostrará con distinta apariencia según el estado del periodo de validez del certificado:
+![Certificado](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-2.png "Certificado")
 
-![Icono del certificado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Icono del certificado") **Certificado en periodo de validez.**
+1. **Icona do certificado**: Algúns tipos de certificados (DNIe, FNMT, CNP, etc.) terá unha icona personalizada para distinguilo máis facilmente, o resto aparecerán unha icona xenérica.
+2. **Datos do certificado**: Información extraída do certificado para permitir a súa identificación. Por defecto, destacarase o nome común do propietario do certificado e mostrarase tamén o emisor e o uso declarado. Con todo, estes datos poden cambiar segundo a vista de certificado seleccionada.
+3. **Período de validez do certificado**: Intervalo de tempo dentro do que o certificado é válido. Se o certificado atópase fóra do período de validez ou está próximo a caducar, mostrarase unha icona de advertencia xunto á icona do certificado.
+4. **Ligazón para ver detalles do certificado**: Chama ao visor de certificados do sistema operativo.
 
-![Icono de certificado con advertencia](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Icono de certificado con advertencia") **Certificado próximo a caducar.**
+O primeiro elemento, a icona do certificado, mostrarase con distinta aparencia segundo o estado do período de validez do certificado:
 
-![Icono de certificado caducado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Icono de certificado caducado") **Certificado caducado o aún no válido. Es posible que la aplicación configure que no se muestren este tipo de certificados.**
+![Icona do certificado](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-certdialog-icon-1.png "Icona do certificado") **Certificado en período de validez.**
+
+![Icona de certificado con advertencia](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-certdialog-icon-2.png "Icona de certificado con advertencia") **Certificado próximo a caducar.**
+
+![Icona de certificado caducado](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-certdialog-icon-3.png "Icona de certificado caducado") **Certificado caducado ou aínda non válido. É posible que a aplicación configure que non se mostren este tipo de certificados.**

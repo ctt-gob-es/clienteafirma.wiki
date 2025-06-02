@@ -1,68 +1,46 @@
-# CATALÁN - Problemas conocidos
-## Error de escritura al instalar Autofirma
-Es posible que durante la instalación se le muestre un error como el que sigue:
+# Problemes en la instal·lació
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_instalacion1.png)
+## General
 
-Si ya tenía instalador Autofirma, compruebe que este no se está ejecutando, en cuyo caso el instalador no podrá sobreescribir los ficheros de instalación. Cierre Autofirma y pulse el botón reintentar. Si Autofirma no se está ejecutando, es posible que el archivo en cuestión se encuentre bloqueado por una ejecución o intento de instalación previo. Reinicie su equipo y pruebe a instalar nuevamente la aplicación.
+### En instal·lar Autofirma falla la instal·lació dels certificats de confiança SSL
 
-## ¿Por qué no funciona Autofirma con Firefox recién instalado o con mi nuevo perfil?
-Durante el momento de la instalación de Autofirma, este genera un certificado para la comunicación entre la página web y la aplicación y lo instala en los almacenes de confianza del sistema y de Firefox. Si se crea un perfil de usuario de Firefox o se instala el propio Firefox después de la instalación de Autofirma, este no contará con el certificado entre los que considera de confianza. Para resolver este problema deberá desinstalar Autofirma y volverlo a instalar. Tenga en cuenta, sin embargo, que esto implicará que se pierda la configuración personalizada establecida en Autofirma.
+Autofirma requereix permisos d'administrador per a ser instal·lat i per a inserir el certificat de confiança SSL per al funcionament de la signatura en els tràmits online. Si falla el procés d'instal·lació dels certificats, accedeixi a l'apartat de reparació de la instal·lació d'Autofirma (Menú “Eines” -> “Restaurar la instal·lació”) i executi el procés de reinstal·lació.
+En el cas que la instal·lació dels certificats falli únicament en Firefox, valori la possibilitat d'activar la confiança de Firefox en el magatzem del sistema. Pot fer això durant la instal·lació o durant el procés de restauració de la instal·lació en sistemes Windows i macOS.
+Si no pot instal·lar Autofirma o el certificat de confiança i no és vostè l'administrador del sistema, sol·liciti a l'administrador del seu sistema que realitzi la instal·lació de l'aplicació.
 
-## Cuando se instala Mozilla Firefox o se crea un nuevo perfil de usuario después de la instalación de Autofirma, este no funciona en Firefox
-Durante el momento de la instalación de Autofirma, se genera un certificado para la comunicación entre la página web y la aplicación, y lo instala en los almacenes de confianza del sistema y de Firefox. Si se crea un perfil de usuario de Firefox o se instala el propio Firefox después de la instalación de Autofirma, este no contará con el certificado entre los que considera de confianza. Para resolver este problema deberá desinstalar Autofirma y volverlo a instalar. Tenga en cuenta, sin embargo, que esto implicará que se pierda la configuración personalizada establecida en Autofirma.
+### Autofirma no funciona amb Firefox acabat d'instal·lar o amb el meu nou perfil
 
-## Al abrir Google Chrome después del proceso de instalación de Autofirma se muestra un mensaje notificando que la configuración de la aplicación está corrupta
+Durant la instal·lació d'Autofirma es genera un certificat per a la comunicació entre els navegadors web i l'aplicació i s'instal·la en els magatzems de confiança del sistema i de Firefox. Si es crea un perfil d'usuari de Firefox o s'instal·la el mateix Firefox després de la instal·lació d'Autofirma, aquest no comptarà amb el certificat entre els quals considera de confiança. Per a resoldre aquest problema pot usar la va funcionar de restauració de la instal·lació d'Autofirma.
 
-El navegador Google Chrome incluye en su configuración un listado de protocolos que considera seguros para la llamada a aplicaciones externas. Durante el proceso de instalación de Autofirma, se registra el protocolo “afirma” en este listado seguro de Chrome para que las invocaciones desde el navegador se realicen correctamente. Para hacer este registro el propio proceso de instalación cierra la aplicación y agrega el protocolo al listado correspondiente.
+## Windows
 
-En algunas situaciones en las que el instalador podría no poder completar el proceso de registro, el fichero de configuración de Chrome podría quedar en un estado inconsistente. En estos casos, al iniciarse de nuevo el navegador, detectará el problema y anunciará al usuario esta corrupción de datos mediante una ventana de advertencia que nos permitirá restaurar las propiedades por defecto.
+### L'instal·lador indica que la versió d'Autofirma ja està instal·lada o que hi ha una superior
 
-Seguidamente, el navegador restaurará las propiedades configuración y volverá a funcionar normalmente. En este caso, el usuario recibirá mensajes de advertencia al usar Autofirma desde Chrome para realizar firmas, aunque esto no impedirá que funcione normalmente.
+En desinstal·lar-se Autofirma pot ocórrer algun error que deixi entrades de registre residents en el sistema que facin creure que Autofirma segueix instal·lat en el sistema. En aquests casos, és possible que Autofirma ja no aparegui en el llistat de programes instal·lats, però que en intentar tornar a instal·lar Autofirma s'informi que una versió superior o la mateixa versió de l'aplicació ja està instal·lada.
+Primerament, s'hauria de reiniciar l'equip per a assegurar que cap recurs de l'anterior instal·lació es troba en ús. Si després del reinici, ni apareix la versió que es va instal·lar d'Autofirma ni es pot instal·lar la nova versió a partir de l'instal·lador EXE, provi d'utilitzar l'instal·lador MSI d'Autofirma. Aquest forçarà la instal·lació de la nova versió.
 
-Durante el proceso de desinstalación de Autofirma se realiza el proceso inverso al de instalación y se elimina el protocolo “afirma” del listado de protocolos seguros registrados en Chrome. Este proceso podría derivar en algunas circunstancias a la misma corrupción de la configuración del navegador.
+### Error d'escriptura durant la instal·lació
 
-## En Autofirma 1.4.2 y anteriores en un trámite web en Windows con un usuario distinto al que lo instaló, no se abre el diálogo de selección de certificados
-La versión 1.4.2 de Autofirma Windows instala los certificados de confianza SSL únicamente para el usuario que instaló la aplicación. Por ese motivo el resto de usuarios no pueden utilizar Autofirma para ejecutar las operaciones de firma dentro de trámites online.
-Se puede habilitar manualmente el uso de Autofirma para el resto de usuarios en los navegadores Internet Explorer y Google Chrome. Para ello, será necesario instalar como autoridad raíz de confianza el certificado generado durante la instalación.
-El fichero del certificado se llama “autofirma.cer” y puede encontrarse en el subdirectorio “Autofirma” dentro del directorio en el que se haya instalado de Autofirma. Por defecto:
-* C:\Program Files (x86)\Autofirma 	(En equipos de 64 bits)
-* C:\Program Files\Autofirma 		(En equipos de 32 bits)
+És possible que durant la instal·lació se li mostri un error com el que segueix:
 
-Para instalarlo, haremos doble clic sobre este certificado:
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-error-1.png "Pantalla d'instal·lació d'Autofirma")
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows1.png)
+Si ja tenia instal·lat Autofirma, comprovi que aquest no s'està executant, i en aquest cas l'instal·lador no podrà sobreescriure els fitxers d'instal·lació. Tancament Autofirma i premi el botó reintentar. Si Autofirma no s'està executant, és possible que l'arxiu en qüestió es trobi bloquejat per una execució o intent d'instal·lació previ. Reiniciï el seu equip i provi d'instal·lar novament l'aplicació.
 
-A continuación, pulsaremos el botón “Instalar certificado…”.
+### La instal·lació es queda bloquejada
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows2.png)
+És possible que la instal·lació d'Autofirma en Windows es quedi bloquejada mostrant una pantalla com aquesta:
 
-Pulsaremos el botón “Siguiente >”.
+Això ocorre quan l'instal·lador ha detectat una versió d'Autofirma anterior i s'està intentant desinstal·lar abans d'instal·lar la nova versió. En cas que Autofirma s'estigui executant en aquest moment, el procés de desinstal·lació quedarà bloquejat en aquest punt.
+Asseguri's de tancar Autofirma si té oberta la seva interfície d'escriptori o refresqui aquelles pàgines web des de les quals s'hagi executat una operació de signatura per a forçar el tancament de l'aplicació. Si després de fer-ho el procés d'instal·lació no continua, reiniciï l'equip i torni a intentar-lo.
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows3.png)
+## Linux
 
-Seleccionaremos la opción “Colocar todos los certificados en el siguiente almacén” y pulsaremos el botón “Examinar…”.
+### La instal·lació del paquet RPM amb el gestor de paquets del sistema mostra el missatge “`Error intern`”
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows4.png)
+És possible que no s'hagi importat la clau PGP de signatura en el magatzem de confiança. Segueixi les instruccions de l'apartat 4.2.2.1 Importació de la clau pública PGP de l'instal·lador per a la importació de la clau PGP.
 
-Seleccionaremos el almacén “Entidades de certificación raíz de confianza” y pulsaremos “Aceptar”.
+### La instal·lació del paquet RPM des de consola mostra l'error “NOKEY”
 
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows5.png)
-
-Pulsaremos el botón “Siguiente >” una vez hemos seleccionado el almacén al que importar el certifciado.
-
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows6.png)
-
-Pulsaremos el botón “Finalizar” de la nueva ventana.
-
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows7.png)
-
-En el diálogo de seguridad que se nos muestra, confirmaremos que deseamos confiar en este certificado pulsando el botón “Sí”.
-Finalmente, se nos habrá mostrado el resultado de importar el certificado.
-
-![](https://raw.githubusercontent.com/wiki/ctt-gob-es/clienteafirma/autofirma_faq_error_142_windows8.png)
-
-## No se abre la interfaz gráfica de Autofirma en Linux
-Muchas distribuciones de Linux incluyen por defecto una versión headless de la JRE. Estas versiones no soportan interfaces gráficas, por lo que la interfaz gráfica de Autofirma no se podrá abrir (aunque sí podrá realizar operaciones por consola). Si al intenta abrir Autofirma desde el lanzador de aplicaciones de su sistema o si al ejecutarlo por consola sin parámetros se muestra la advertencia “`No se puede crear el entorno grafico. Se tratar la peticion como una llamada por consola`”, es muy probable que se vea afectado por este problema.
-
-Para solventar este problema instale una JRE completa y configúrela para ejecutarla como versión de Java por defecto (al usar el comando “`java`” desde la consola).
+El missatge “`NOKEY`” es mostra quan es detecta que l'instal·lador està signat però la clau no s'ha importat en el sistema. Segons el sistema, és possible que l'instal·lador continuï amb el procés d'instal·lació o no després de mostrar el missatge.
+Si l'instal·lador no completa la instal·lació, prova d'importar la clau de signatura en el seu sistema i repetir el procés d'instal·lació. Pot consultar com importar la clau PGP en l'apartat 4.2.2.1 Importació de la clau pública PGP de l'instal·lador.

@@ -1,37 +1,37 @@
-# EUSKERA - Tarjetas FNMT CERES / Empleado Público
+# FNMT CERES txartelak / Langile publikoa
 
-El Cliente @firma utiliza la biblioteca JMulticard para hacer uso de las tarjetas CERES de la FNMT, incluyendo las tarjetas de empleado público. Autofirma sólo hará uso de los controladores de la tarjeta instalados en el sistema en caso de que se produzca un error durante la carga de la biblioteca, no pueda identificar la tarjeta CERES insertada o se cancele alguno de sus diálogos. En esos casos, se utilizará el controlador CSP o PKCS#11 de la tarjeta según acceda Autofirma al almacén de Windows o al de Mozilla, respectivamente.
+Autofirmak, lehenespenez, JMulticard liburutegia erabiltzen du FNMTren CERES txartelak erabiltzeko, langile publikoaren txartelak barne. Sisteman instalatutako txartel-kontrolatzaileak erabiliko dira soilik erabiltzaileak JMulticard-en erabilera mahaigaineko interfazetik desaktibatzen badu edo liburutegia kargatzean errore bat gertatzen bada (adibidez, sartutako CERES txartela ezin denean identifikatu edo elkarrizketaren bat bertan behera uzten denean). Kasu horietan, txartelaren CSP edo PKCS#11 kontrolagailua erabiliko da Autofirma Windowseko biltegira edo Mozillakora sartzen den arabera, hurrenez hurren.
 
-Se han detectado diversos problemas relacionados con el uso del controlador oficial de FNMT.
+FNMTren kontrolatzaile ofizialaren bertsio batzuekin lotutako hainbat arazo antzeman dira. Eguneratu CERES txartelaren kontrolatzailea arazoak saihesteko.
 
-## No aparecen los certificados de las tarjetas al acceder al almacén de Firefox
+## Firefoxen biltegira sartzean, ez dira azaltzen txartelen ziurtagiriak
 
-Debido a un problema de compatibilidad con el controlador PKCS#11 de la tarjeta, el Cliente @firma no puede acceder a sus claves después de recargar el almacén de claves o extraer y volver a insertar la tarjeta.	
+Java eta CERESeko PKCS#11 kontrolatzailearen arteko bateragarritasun-arazo bat dela eta, Autofirma ezin da bere gakoetara sartu gakoen biltegia kargatu ondoren edo txartela atera eta berriro sartu ondoren.
 
-Si no aparecen los certificados de su tarjeta en el diálogo de selección cuando carga Autofirma desde Mozilla Firefox, compruebe que:
+Mozilla Firefox-etik autofirma kargatzen duzunean hautatze-elkarrizketan zure txartelaren ziurtagiriak agertzen ez badira, egiaztatu:
 
-- La tarjeta se encuentra dada de alta como Dispositivo de seguridad en Firefox.
+- Txartela alta emanda dago Firefoxeko segurtasun-gailu gisa.
 
-- El propio navegador web es capaz de ver los certificados de su tarjeta.
+- Web nabigatzailea bera gai da zure txartelaren ziurtagiriak ikusteko.
 
-- Los certificados de la tarjeta no están caducados.
+- Txartelaren ziurtagiriak ez daude iraungita.
 
-- Las versiones instaladas de Firefox, el controlador de la tarjeta CERES y Autofirma tienen la misma arquitectura (32 o 64 bits).
+- Firefox, CERES txartelaren kontrolatzailea eta Autofirmaren bertsio instalatuek arkitektura berdina dute (32 edo 64 bit).
 
-- Durante el trámite no se ha extraído en ningún momento la tarjeta o se ha forzado a la recarga del almacén mediante el botón actualizar del diálogo de selección de certificados.
+- Izapideak iraun duen bitartean, ez da txartela atera edo biltegia kargatzera behartu da, ziurtagiriak hautatzeko elkarrizketa-koadroa eguneratu botoiaren bidez.
 
-## Error en la firma con tarjetas CERES desde Firefox
+## Firefoxetik errore bat gertatu da CERES txartelekin sinatzean
 
-Debido a un problema de compatibilidad con el controlador PKCS#11 de las tarjetas CERES (incluyendo las de empleado público), se sabe que en determinados casos la firma con los certificados de tarjetas produce un error. Este caso es común en las firmas posteriores a la primera con Autofirma (comunicación con sockets). También ocurre que si se realizan firmas consecutivas de forma inmediata, todas suelen terminar correctamente, mientras que si existe al menos una pequeña espera entre ellas, el controlador no es capaz de acceder a las claves y falla la operación de firma.
+CERES txartelen (langile publikoenak barne) PKCS#11 kontrolatzailearekin bateragarritasun arazo bat dela eta, jakina da kasu jakin batzuetan txartelen ziurtagiriekin sinatzeak errore bat eragiten duela. Kasu hori arrunta da Autofirma (socket-ekin komunikatzea) duten lehenengoaren ondorengo sinaduretan. Gertatzen da, baita ere, sinadurak berehala elkarren segidan eginez gero, denak behar bezala amaitu ohi direla; aldiz, haien artean itxarote txiki bat gutxienez baldin badago, kontrolatzailea ez da gai gakoetara sartzeko eta sinadura eragiketak huts egiten du.
 
-Este problema carece de solución actualmente. Se recomienda al usuario que al hacer uso de las tarjetas de la FNMT utilice los navegadores Chrome, Internet Explorer o Edge. En caso de necesitar o preferir el uso de Firefox, se recomienda instalar la versión de Autofirma de 32 bits para minimizar el el problema.
+Arazo horrek ez du konponbiderik gaur egun. FNMTren txartelak erabiltzean Chrome edo Edge nabigatzaileak erabiltzea gomendatzen zaio erabiltzaileari. Firefox erabili nahi izanez gero, Autofirmaren 32 biteko bertsioa instalatzea gomendatzen da, arazoa minimizatzeko.
 
-## Multiples solicitudes de PIN en diversas operaciones de firma
+## PIN eskaera ugari hainbat sinadura-eragiketatan
 
-Se han encontrado diferencias entre el comportamiento del controlador PKCS#11 y el controlador CSP para el almacén a la tarjeta a través del almacén de Windows, e incluso entre las implementaciones 32 y 64 bits de los propios controladores. Según el controlador utilizado puede ocurrir que se pida el PIN de la tarjeta por cada operación de firma o que sólo se pida una única vez para todas las operaciones. 
+CERES kontrolatzailearen bertsio batzuetan, desberdintasunak aurkitu dira PKCS#11 kontrolatzailearen portaeraren eta Windowseko biltegiaren bidez txarteleko biltegirako CSP kontrolatzailearen artean, baita kontrolatzaileen 32 eta 64 biteko inplementazioen artean ere. Erabiltzen den kontrolatzailearen arabera, gerta daiteke txartelaren PINa eskatzea sinadura-eragiketa bakoitzeko, edo behin bakarrik eskatzea eragiketa guztietarako.
 
-Esta operativa es ajena a Autofirma.
+Eragiketa horrek ez du zerikusirik Autofirmarekin.
 
-## Se solicita confirmar la operación de firma cuando se seleccionan algunos certificados de una tarjeta de la FNMT
+## FNMTren txartel baten ziurtagiri batzuk hautatzean, sinadura-eragiketa berresteko eskatzen da
 
-El controlador de las tarjetas de la FNMT determina que, al firmar con algunos certificados, el usuario debe dar su consentimiento expreso, para lo cual le muestra un mensaje solicitando su autorización. Este comportamiento sólo ocurre con algunos certificados de la tarjeta y es ajeno a Autofirma.
+FNMTren txartelen kontrolatzaileak zehazten du, ziurtagiri batzuekin sinatzean, erabiltzaileak baimen espresua eman behar duela, eta horretarako mezu bat erakusten dio baimena eskatuz. Portaera hori txartelaren ziurtagiri batzuekin baino ez da gertatzen, eta Autofirmak ez du zerikusirik.

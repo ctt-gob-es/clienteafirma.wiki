@@ -1,37 +1,37 @@
-# CATALÁN - Tarjetas FNMT CERES / Empleado Público
+# Targetes FNMT CERES / Empleado Público
 
-El Cliente @firma utiliza la biblioteca JMulticard para hacer uso de las tarjetas CERES de la FNMT, incluyendo las tarjetas de empleado público. Autofirma sólo hará uso de los controladores de la tarjeta instalados en el sistema en caso de que se produzca un error durante la carga de la biblioteca, no pueda identificar la tarjeta CERES insertada o se cancele alguno de sus diálogos. En esos casos, se utilizará el controlador CSP o PKCS#11 de la tarjeta según acceda Autofirma al almacén de Windows o al de Mozilla, respectivamente.
+Autofirma utilitza per defecte la biblioteca JMulticard per a fer ús de les targetes CERES de la FNMT, incloent les targetes d'empleat públic. Només es farà ús dels controladors de la targeta instal·lats en el sistema si l'usuari desactiva l'ús de JMulticard des de la interfície d'escriptori o en cas que es produeixi un error durant la càrrega de la biblioteca, com quan no es pot identificar la targeta CERES inserida o es cancel·la algun dels seus diàlegs. En aquests casos, s'utilitzarà el controlador CSP o PKCS#11 de la targeta segons accedeixi Autofirma al magatzem de Windows o al de Mozilla, respectivament.
 
-Se han detectado diversos problemas relacionados con el uso del controlador oficial de FNMT.
+S'han detectat diversos problemes relacionats amb algunes versions del controlador oficial de FNMT. Actualitzi el seu controlador de la targeta CERES per a evitar possibles problemes.
 
-## No aparecen los certificados de las tarjetas al acceder al almacén de Firefox
+## No apareixen els certificats de les targetes en accedir al magatzem de Firefox
 
-Debido a un problema de compatibilidad con el controlador PKCS#11 de la tarjeta, el Cliente @firma no puede acceder a sus claves después de recargar el almacén de claves o extraer y volver a insertar la tarjeta.	
+A causa d'un problema de compatibilitat entre Java i el controlador PKCS#11 de CERES, Autofirma no pot accedir a les seves claus després de recarregar el magatzem de claus o extreure i tornar a inserir la targeta.
 
-Si no aparecen los certificados de su tarjeta en el diálogo de selección cuando carga Autofirma desde Mozilla Firefox, compruebe que:
+Si no apareixen els certificats de la seva targeta en el diàleg de selecció quan càrrega Autofirma des de Mozilla Firefox, comprovi que:
 
-- La tarjeta se encuentra dada de alta como Dispositivo de seguridad en Firefox.
+- La targeta es troba donada d'alta com a Dispositiu de seguretat en Firefox.
 
-- El propio navegador web es capaz de ver los certificados de su tarjeta.
+- El propi navegador web és capaç de veure els certificats de la seva targeta.
 
-- Los certificados de la tarjeta no están caducados.
+- Els certificats de la targeta no estan caducats.
 
-- Las versiones instaladas de Firefox, el controlador de la tarjeta CERES y Autofirma tienen la misma arquitectura (32 o 64 bits).
+- Les versions instal·lades de Firefox, el controlador de la targeta CERES i Autofirma tenen la mateixa arquitectura (32 o 64 bits).
 
-- Durante el trámite no se ha extraído en ningún momento la tarjeta o se ha forzado a la recarga del almacén mediante el botón actualizar del diálogo de selección de certificados.
+- Durant el tràmit no s'ha extret en cap moment la targeta o s'ha forçat a la recàrrega del magatzem mitjançant el botó actualitzar del diàleg de selecció de certificats.
 
-## Error en la firma con tarjetas CERES desde Firefox
+## Error en la signatura amb targetes CERES des de Firefox
 
-Debido a un problema de compatibilidad con el controlador PKCS#11 de las tarjetas CERES (incluyendo las de empleado público), se sabe que en determinados casos la firma con los certificados de tarjetas produce un error. Este caso es común en las firmas posteriores a la primera con Autofirma (comunicación con sockets). También ocurre que si se realizan firmas consecutivas de forma inmediata, todas suelen terminar correctamente, mientras que si existe al menos una pequeña espera entre ellas, el controlador no es capaz de acceder a las claves y falla la operación de firma.
+A causa d'un problema de compatibilitat amb el controlador PKCS#11 de les targetes CERES (incloent les d'empleat públic), se sap que en determinats casos la signatura amb els certificats de targetes produeix un error. Aquest cas és comú en les signatures posteriors a la primera amb Autofirma (comunicació amb sockets). També ocorre que si es realitzen signatures consecutives de manera immediata, totes solen acabar correctament, mentre que si existeix almenys una petita espera entre elles, el controlador no és capaç d'accedir a les claus i falla l'operació de signatura.
 
-Este problema carece de solución actualmente. Se recomienda al usuario que al hacer uso de las tarjetas de la FNMT utilice los navegadores Chrome, Internet Explorer o Edge. En caso de necesitar o preferir el uso de Firefox, se recomienda instalar la versión de Autofirma de 32 bits para minimizar el el problema.
+Aquest problema manca de solució actualment. Es recomana a l'usuari que en fer ús de les targetes de la FNMT utilitzi els navegadors Chrome o Edge. En cas de necessitar o preferir l'ús de Firefox, es recomana instal·lar la versió d'Autofirma de 32 bits per a minimitzar l'el problema.
 
-## Multiples solicitudes de PIN en diversas operaciones de firma
+## Multiples sol·licituds de PIN en diverses operacions de signatura
 
-Se han encontrado diferencias entre el comportamiento del controlador PKCS#11 y el controlador CSP para el almacén a la tarjeta a través del almacén de Windows, e incluso entre las implementaciones 32 y 64 bits de los propios controladores. Según el controlador utilizado puede ocurrir que se pida el PIN de la tarjeta por cada operación de firma o que sólo se pida una única vez para todas las operaciones. 
+Per a algunes versions del controlador de CERES, s'han trobat diferències entre el comportament del controlador PKCS#11 i el controlador CSP per al magatzem a la targeta a través del magatzem de Windows, i fins i tot entre les implementacions 32 i 64 bits dels propis controladors. Segons el controlador utilitzat pot ocórrer que es demani el PIN de la targeta per cada operació de signatura o que només es demani una única vegada per a totes les operacions.
 
-Esta operativa es ajena a Autofirma.
+Aquesta operativa és aliena a Autofirma.
 
-## Se solicita confirmar la operación de firma cuando se seleccionan algunos certificados de una tarjeta de la FNMT
+## Se sol·licita confirmar l'operació de signatura quan se seleccionen alguns certificats d'una targeta de la FNMT
 
-El controlador de las tarjetas de la FNMT determina que, al firmar con algunos certificados, el usuario debe dar su consentimiento expreso, para lo cual le muestra un mensaje solicitando su autorización. Este comportamiento sólo ocurre con algunos certificados de la tarjeta y es ajeno a Autofirma.
+El controlador de les targetes de la FNMT determina que, en signar amb alguns certificats, l'usuari ha de donar el seu consentiment exprés, per a això li mostra un missatge sol·licitant la seva autorització. Aquest comportament només ocorre amb alguns certificats de la targeta i és aliè a Autofirma.

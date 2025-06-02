@@ -1,24 +1,37 @@
-# EUSKERA - Cuestiones genericas relacionadas con tarjetas inteligentes
+# Txartel adimendunekin lotutako gai orokorrak
 
-## Detección de la inserción y extracción de tarjetas
+## Orokorra
 
-A veces puede ocurrir que el navegador no detecta la extracción o introducción una tarjeta inteligente en el lector, por lo que, si no hemos introducido la tarjeta previamente a que se arranque el cliente de firma, no se encontrará el certificado.
+### Txartelak sartzea eta ateratzea detektatzea
 
-También puede ocurrir que, una vez cargado el cliente, se extraiga la tarjeta y, al realizar una operación de firma, el navegador muestre los certificados de la tarjeta aunque ya no esté presente. En este caso, la firma fallará al intentar utilizar ese certificado.
+Batzuetan gerta daiteke nabigatzaileak ez detektatzea txartel adimendun bat ateratzea edo sartzea irakurgailuan; beraz, Autofirma abiarazi aurretik txartela sartu ez badugu, ez da ziurtagiria aurkituko.
 
-Si no ve sus certificados en diálogo de selección o si los ve aún después de extraer la tarjeta inteligente del lector, puede forzar a la recarga del almacén mediante el botón de actualizar del diálogo de selección de certificados. Si el cliente sigue sin cargar correctamente sus certificados, pruebe a insertar la tarjeta antes de iniciar la operación de firma.
+Gerta daiteke, halaber, Autofirma kargatu ondoren, txartela ateratzea eta, sinadura-eragiketa bat egitean, nabigatzaileak txartelaren ziurtagiriak erakustea, nahiz eta dagoeneko ez egon. Kasu horretan, sinadurak huts egingo du ziurtagiri hori erabiltzen saiatzean.
 
-## No aparecen los certificados en tarjeta
+Zure ziurtagiriak hautatze-elkarrizketan ikusten ez badituzu edo irakurgailutik txartel adimenduna atera ondoren ere ikusten badituzu, biltegia kargatzera behartu dezakezu ziurtagirien hautatze-elkarrizketako eguneratzeko botoiaren bidez. Autofirmak ziurtagiriak behar bezala kargatu gabe jarraitzen badu, saiatu txartela sartzen sinadura-eragiketa hasi aurretik.
 
-En caso de que no aparezcan los certificados de su tarjeta inteligente en el diálogo de selección de certificados, compruebe que tiene instalado en su equipo el controlador de su tarjeta. Asegúrese de que instala una versión del controlador con la misma arquitectura que su versión de Autofirma ya que es posible que, en caso de tener distinta arquitectura (uno de 32 bits y el otro de 64 bits), Java no pueda cargar el controlador.
+### Ez dira azaltzen txarteleko ziurtagiriak
 
+Ziurtagiriak hautatzeko elkarrizketan zure txartel adimendunaren ziurtagiriak agertzen ez badira, egiaztatu zure ekipoan txartelaren kontrolatzailea instalatuta duzula. Ziurta ezazu zure Autofirma bertsioaren arkitektura bera duen kontrolatzailearen bertsio bat instalatzen duzula; izan ere, arkitektura desberdina izanez gero (bata 32 bitekoa eta bestea 64 bitekoa), Javak ezin du kontrolatzailea kargatu.
 
-## Error “El conjunto de claves no existe” al firmar con el almacén de claves de Windows
+Kontuan izan Autofirma edo sinadura eskatzen duen web aplikazioa erabiltzaileari erakusten zaizkion ziurtagiriak iragazten egon daitezkeela, bateragarriak direnak bakarrik erakusteko. Ohikoa da iraungitako ziurtagiriak eta sinatzeko egokiak ez diren ziurtagiriak ez aipatzea. Ziurtagiriak emailearen arabera ere iragaz daitezke.
 
-En ciertas ocasiones, cuando se usan tarjetas inteligentes, al firmar en Windows, la operación finaliza con error y se muestra en consola el mensaje “El conjunto de claves no existe” (o “Keyset does not exist” si se el sistema operativo está en inglés).
+## Windows
 
-Este problema, que si bien puede darse en cualquier versión de Windows es más común en Windows XP, no tiene solución, y se debe a una incompatibilidad de Java con los controladores CAPI (CSP, MiniDriver, etc.) de su tarjeta inteligente.
+### Errorea: “Gakoen multzoa ez da existitzen” Windowseko gakoen biltegiarekin sinatzean
 
-Pruebe a actualizar tanto el entorno de ejecución de Java como el controlador de su tarjeta a la última versión disponible.
+Batzuetan, txartel adimendunak erabiltzen direnean, Windows-en sinatzean, eragiketa errorearekin amaitzen da, eta kontsolan mezu hau bistaratzen da: “`Gakoen multzoa ez da existitzen`edo “`Keyset does not exist” sistema eragilea ingelesez badago.
 
-En caso de que el problema persista, abra una incidencia contra el proveedor de este hardware/software de almacén de claves.
+Arazo hori Windowsen edozein bertsiotan gerta daiteke, baina Windows XPn ohikoagoa da, baina ez du konponbiderik. Izan ere, Java ezin da CAPI kontrolatzaileekin (CSP, MiniDriver, etab.) bateratu. zure txartel adimenduna.
+
+Saiatu Java exekutatzeko ingurunea eta txartelaren kontrolatzailea erabilgarri dagoen azken bertsiora eguneratzen.
+
+Arazoak bere horretan jarraitzen badu, ireki gorabehera bat gakoak biltegiratzeko hardware/software horren hornitzailearen aurka.
+
+# macOS
+
+### Ez da txartel adimendunik detektatu macOS-en
+
+Txartel adimendun askok ez dituzte Appleren giltzatakoan erabiltzeko behar diren kontrolagailuak (Autofirmak Safari, Chrome edo mahaigaineko aplikazio gisa erabiltzen duenean erabiltzen duen biltegia). NANe eta CERES txartelen kasuan zehazki, Autofirma gai da JMulticard bidez erabiltzeko, honek dakarren Java kontrolagailua, baina gainontzeko txartelekin ezinezkoa da.
+
+Txartel kriptografikoak macOS-en erabiltzeko, instalatu zure PKCS#11 kontrolagailuak segurtasun-gailu gisa Mozilla Firefox-en eta erabili Autofirma nabigatzaile honen bidez.

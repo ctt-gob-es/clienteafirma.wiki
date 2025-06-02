@@ -1,61 +1,63 @@
-GALLEGO - Este interfaz permite configurar las siguientes propiedades para la firma visible:
+# Diálogo de configuración da firma visible PDF
 
-* Texto a incluir en la firma.
-* Rotación del texto.
-* Formato del texto, en el que se pueden configurar los siguientes atributos del texto:
- * Fuente.
- * Tamaño.
- * Color.
- * Estilo.
-* Incluir imagen.
+Esta interface permite configurar as seguintes propiedades para a firma visible:
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/gl-ES/help/desktop-panelpdf-1.png)
+- Texto a incluír na firma.
+- Rotación do texto.
+- Formato do texto, no que se poden configurar os seguintes atributos do texto:
+- Fonte.
+- Tamaño.
+- Cor.
+- Estilo.
+- Incluír imaxe.
 
-El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedarán las propiedades elegidas en el área seleccionada anteriormente del documento.
+![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
 
-Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa
-o a través del diálogo de selección accesible mediante el botón "Examinar".
-Para quitar una imagen incluida, se debe hacer click derecho sobre la vista previa (en caso de hacer click derecho sin que se haya incluido ninguna imagen permitirá incluir en lugar de quitar).
+A interface está composto de tres seccións. A primeira sección consta dunha vista previa aproximada de como quedarán as propiedades elixidas na área seleccionada anteriormente do documento.
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/gl-ES/help/desktop-panelpdf-2.png)
+Para incluír unha imaxe na firma débese facer click sobre esta vista previa, o que abrirá un menú de selección de arquivos para elixir a imaxe. Tamén pode incluír unha imaxe arrastrando o arquivo sobre o panel de vista previa
+ou a través do diálogo de selección accesible mediante o botón "Examinar".
+Para quitar unha imaxe incluída, débese facer click dereito sobre a vista previa (en caso de facer click dereito sen que se incluíu ningunha imaxe permitirá incluír en lugar de quitar).
 
-La segunda sección contiene el área para introducir el texto que se desee incluir en la firma y las propiedades configurables del texto.
+![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png)
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/gl-ES/help/desktop-panelpdf-3.png)
+A segunda sección contén a área para introducir o texto que se desexe incluír na firma e as propiedades configurables do texto.
 
-Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
+![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
 
-El texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
+Esta área ten un texto por defecto ao iniciar o diálogo que, se non é modificado, imprimirase no PDF.
 
-* `$$SUBJECTCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del titular del certificado de firma.
-* `$$ISSUERCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del emisor del certificado de firma.
+O texto pode incluír unha serie de palabras crave que serán substituídas polos textos apropiados do titular ou emisor do certificado de firma:
 
-* `$$CERTSERIAL$$`: Número de serie del certificado de firma.
+- `$$SUBJECTCN$$`: Nome común (CN, Common Name) dentro do X.500 Principal do titular do certificado de firma.
+- `$$ISSUERCN$$`: Nome común (CN, Common Name) dentro do X.500 Principal do emisor do certificado de firma.
 
-* `$$SIGNDATE=PATRÓN$$`: Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
+- `$$CERTSERIAL$$`: Número de serie do certificado de firma.
 
-* `$$GIVENNAME$$`: Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$SIGNDATE=PATRÓN$$`: Data da firma, onde PATRÓN debe indicar o formato no que debe mostrarse a data, seguindo o esquema definido por Oracle para a clase SimpleDateFormat.
 
-* `$$SURNAME$$`: Apellidos del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
+- `$$GIVENNAME$$`: Nome do titular declarado no certificado. Este valor podería non aparecer no certificado, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.6.4.
 
-* `$$ORGANIZATION$$`: Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$SURNAME$$`: Apelidos do titular declarado no certificado. Este valor podería non aparecer no certificado, nese caso, o patrón substituirase por cadea baleira.
 
-* `$$REASON$$`: Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$ORGANIZATION$$`: Organización do titular declarada no certificado. Este valor podería non aparecer no certificado, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.6.4.
 
-* `$$LOCATION$$`: Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$REASON$$`: Razón pola que se asina o PDF. Este valor podería non aparecerse establecido, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.6.4.
 
-* `$$CONTACT$$`: Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- `$$LOCATION$$`: Cidade na que se asina o PDF. Este valor podería non aparecerse establecido, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.6.4.
 
-* `$$PSEUDONYM$$`: Seudónimo del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$CONTACT$$`: Información de contacto do asinante do PDF. Este valor podería non aparecerse establecido, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.6.4.
 
-* `$$OU$$`: Unidad Organizativa (OU, Organization Unit) del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$PSEUDONYM$$`: Pseudónimo do certificado. Este valor podería non aparecer no certificado, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.9.
 
-* `$$OUS$$`: Unidades Organizativas del certificado, en el caso de que el certificado tenga información sobre una o más unidades organizativas. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$OU$$`: Unidade Organizativa (OU, Organization Unit) do certificado. Este valor podería non aparecer no certificado, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.9.
 
-* `$$TITLE$$`: Información sobre el puesto o rol del titular del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- `$$OUS$$`: Unidades Organizativas do certificado, no caso de que o certificado teña información sobre unha ou máis unidades organizativas. Este valor podería non aparecer no certificado, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.9.
 
-Así, por ejemplo, el texto `Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.` resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es "Juan Ejemplo Español" y que la firma se realiza el "04/01/2016".
+- `$$TITLE$$`: Información sobre o posto ou rol do titular do certificado. Este valor podería non aparecer no certificado, nese caso, o patrón substituirase por cadea baleira. Incorporado en Autofirma 1.9.
 
-Las opciones de configuración del texto aplicarán a todo el texto y no a porciones concretas del mismo.
+Así, por exemplo, o texto `Asinado por $$SUBJECTCN$$ o día $$SIGNDATE=dd/MM/yyyy$$.` resultará finalmente no PDF como “Asinado por Juan Ejemplo Español o día 04/01/2016.” supondo que o CN do titular do certificado de firma é "Juan Ejemplo Español" e que a firma se realiza o "04/01/2016".
 
-Si la casilla "Recordar configuración" está marcada, las opciones configuradas ya aparecerán establecidas en futuras operaciones de firma visible. 
+As opcións de configuración do texto aplicarán a todo o texto e non a porcións concretas do mesmo.
+
+Se a casa "Lembrar configuración" está marcada, as opcións configuradas xa aparecerán establecidas en futuras operacións de firma visible.

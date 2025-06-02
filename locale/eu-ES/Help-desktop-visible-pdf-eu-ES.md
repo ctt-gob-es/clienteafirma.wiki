@@ -1,61 +1,63 @@
-EUSKERA - Este interfaz permite configurar las siguientes propiedades para la firma visible:
+# Ageriko sinadura konfiguratzeko elkarrizketa PDF
 
-* Texto a incluir en la firma.
-* Rotación del texto.
-* Formato del texto, en el que se pueden configurar los siguientes atributos del texto:
- * Fuente.
- * Tamaño.
- * Color.
- * Estilo.
-* Incluir imagen.
+Interfaze honen bidez, propietate hauek konfigura daitezke sinadura ikusgairako:
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/eu-ES/help/desktop-panelpdf-1.png)
+- Sinaduran jarri beharreko testua.
+- Testuaren errotazioa.
+- Testuaren formatua; testuaren ezaugarri hauek konfigura daitezke:
+- Iturria.
+- Tamaina.
+- Kolorea.
+- Estiloa.
+- Irudia erantsi.
 
-El interfaz está compuesto de tres secciones. La primera sección consta de una vista previa aproximada de como quedarán las propiedades elegidas en el área seleccionada anteriormente del documento.
+! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
 
-Para incluir una imagen en la firma se debe hacer click sobre esta vista previa, lo que abrirá un menú de selección de archivos para elegir la imagen. También puede incluir una imagen arrastrando el archivo sobre el panel de vista previa
-o a través del diálogo de selección accesible mediante el botón "Examinar".
-Para quitar una imagen incluida, se debe hacer click derecho sobre la vista previa (en caso de hacer click derecho sin que se haya incluido ninguna imagen permitirá incluir en lugar de quitar).
+Interfazeak hiru atal ditu. Lehen atalean, dokumentuaren lehen hautatutako eremuan hautatutako propietateak nola geratuko diren azaltzen duen aurrebista dago, gutxi gorabehera.
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/eu-ES/help/desktop-panelpdf-2.png)
+Sinaduran irudi bat sartzeko, aurrebista horren gainean klik egin behar da, eta horrek fitxategiak hautatzeko menu bat irekiko du irudia aukeratzeko. Halaber, irudi bat sar dezakezu fitxategia aurrebistako panelean arrastatuz.
+edo "Arakatu" botoiaren bidez eskuragarri dagoen aukeraketa-elkarrizketaren bidez.
+Sartutako irudi bat kentzeko, aurrebistaren gainean eskuineko klik egin behar da (eskuineko klik egin eta irudirik sartu ez bada, kendu ordez sartu ahal izango da).
 
-La segunda sección contiene el área para introducir el texto que se desee incluir en la firma y las propiedades configurables del texto.
+! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/eu-ES/help/desktop-panelpdf-3.png)
+Bigarren atalak sinaduran sartu nahi den testua sartzeko eremua eta testuaren propietate konfiguragarriak ditu.
 
-Este área tiene un texto por defecto al iniciar el diálogo que, si no es modificado, se imprimirá en el PDF.
+! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
 
-El texto puede incluir una serie de palabras clave que serán sustituidas por los textos apropiados del titular o emisor del certificado de firma:
+Eremu honek testu bat du lehenespenez elkarrizketari ekitean, eta, aldatzen ez bada, PDFan inprimatuko da.
 
-* `$$SUBJECTCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del titular del certificado de firma.
-* `$$ISSUERCN$$`: Nombre común (CN, Common Name) dentro del X.500 Principal del emisor del certificado de firma.
+Testuak gako-hitz batzuk izan ditzake, eta horiek sinadura-ziurtagiriaren titularraren edo jaulkitzailearen testu egokiekin ordezkatuko dira:
 
-* `$$CERTSERIAL$$`: Número de serie del certificado de firma.
+- just$$SUBJECTCN$`Izena arrunta (CN, Common Name) sinadura ziurtagiriaren titularraren X.500 Nagusiaren barruan.
+- just$$ISSUERCN$`Izena arrunta (CN, Common Name) sinadura ziurtagiriaren jaulkitzailearen X.500 Nagusiaren barruan.
 
-* `$$SIGNDATE=PATRÓN$$`: Fecha de la firma, donde PATRÓN debe indicar el formato en el que debe mostrarse la fecha, siguiendo el esquema definido por Oracle para la clase SimpleDateFormat.
+- sim$$CERTSERIAL$`: Sinadura-ziurtagiriaren serie-zenbakia.
 
-* `$$GIVENNAME$$`: Nombre del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- sim$$SIGNDATE=PATROIA$ ’: Sinaduraren data, non PATROIAK data zein formatutan erakutsi behar den adierazi behar duen, Oraclek Simple DateFormat klaserako definitutako eskemari jarraituz.
 
-* `$$SURNAME$$`: Apellidos del titular declarado en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía.
+- sim$$GIVENNAME$$`: Ziurtagirian aitortutako titularraren izena. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. 1.6.4 Autofirman sartua.
 
-* `$$ORGANIZATION$$`: Organización del titular declarada en el certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- sim$SURNAME$$`: Ziurtagirian aitortutako titularraren abizenak. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da.
 
-* `$$REASON$$`: Razón por la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+- just$$ORGANIZATION$`Ziurtagirian adierazitako titularraren erakundea. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. 1.6.4 Autofirman sartua.
 
-* `$$LOCATION$$`: Ciudad en la que se firma el PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+PDFa sinatzeko arrazoia: PDFa sinatzeko arrazoia. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
 
-* `$$CONTACT$$`: Información de contacto del firmante del PDF. Este valor podría no aparecerse establecido, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.6.4.
+PDFa sinatzen den hiria. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
 
-* `$$PSEUDONYM$$`: Seudónimo del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- sim$$CONTACT$`: PDFko sinatzailearen harremanetarako informazioa. Baliteke balio hori ezarrita ez agertzea; kasu horretan, patroiaren ordez kate hutsa agertuko da. 1.6.4 Autofirman sartua.
 
-* `$$OU$$`: Unidad Organizativa (OU, Organization Unit) del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- sim$$pseudonym$$`Ziurtagiriaren izengoitia. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
 
-* `$$OUS$$`: Unidades Organizativas del certificado, en el caso de que el certificado tenga información sobre una o más unidades organizativas. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+- ´$$OU$`: Ziurtagiriaren Antolakuntza Unitatea (OU, Organization Unit). Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
 
-* `$$TITLE$$`: Información sobre el puesto o rol del titular del certificado. Este valor podría no aparecer en el certificado, en cuyo caso, el patrón se sustituirá por cadena vacía. Incorporado en Autofirma 1.9.
+Ziurtagiriaren Antolaketa Unitateak, baldin eta ziurtagiriak antolakuntza-unitate bati edo gehiagori buruzko informazioa badu. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
 
-Así, por ejemplo, el texto `Firmado por $$SUBJECTCN$$ el día $$SIGNDATE=dd/MM/yyyy$$.` resultará finalmente en el PDF como “Firmado por Juan Ejemplo Español el día 04/01/2016.” suponiendo que el CN del titular del certificado de firma es "Juan Ejemplo Español" y que la firma se realiza el "04/01/2016".
+- sim$$TITLE$$`: Ziurtagiriaren titularraren lanpostuari edo rolari buruzko informazioa. Baliteke balio hori ziurtagirian ez agertzea; kasu horretan, patroiaren ordez kate hutsa jarriko da. Autofirma 1.9n sartua.
 
-Las opciones de configuración del texto aplicarán a todo el texto y no a porciones concretas del mismo.
+Adibidez, "Nork sinatua: $$SUBJECTCN$ egun honetan: $$SIGNDATE=dd/MM/yyyy$". Azkenean, PDFan, honela agertuko da: "Juan Etsenplu Españolek sinatua 2016/01/04an". Sinatze-ziurtagiriaren titularraren CN "Juan Etsenplu Español" dela eta sinadura "2016/01/04" dela suposatzen da.
 
-Si la casilla "Recordar configuración" está marcada, las opciones configuradas ya aparecerán establecidas en futuras operaciones de firma visible. 
+Testua konfiguratzeko aukerak testu osoari aplikatuko zaizkio, eta ez haren zati jakin batzuei.
+
+"Konfigurazioa gogoratu" laukia markatuta badago, konfiguratutako aukerak ezarrita agertuko dira etorkizuneko ageriko sinadura-eragiketetan.

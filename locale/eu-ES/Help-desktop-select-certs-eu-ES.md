@@ -1,28 +1,31 @@
-EUSKERA - Autofirma dispone de un diálogo de selección de certificados con una funcionalidad ampliada respecto al de Microsoft Windows 7, al que emula.
-Este diálogo tiene el siguiente aspecto, con sus distintas partes numeradas:
+# Ziurtagiriak hautatzeko elkarrizketa
 
-![Diálogo de selección](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/eu-ES/help/desktop-certdialog-1.png "Diálogo de selección")
+Autofirmak ziurtagiriak hautatzeko elkarrizketa bat du, eta Microsoft Windows 7-k baino funtzionalitate zabalagoa du, hura emulatzen baitu.
+Elkarrizketa horrek itxura hau du, zenbakitutako atal desberdinekin:
 
-Estas partes del diálogo son:
-1. **Botón de refresco**: Recarga los certificados del almacén actual. Muy útil cuando se inserta una tarjeta inteligente tras la carga del aplicativo y queremos que el diálogo refleje este cambio. También puede usarse la tecla F5 refrescar el diálogo.
-2. **Botón de cambio de almacén de certificados**: Si no queremos usar el almacén de certificados por defecto, podemos seleccionar aquí otro almacén de entre las opciones disponibles para el sistema operativo actual (PKCS#12/PFX, almacén de Firefox, DNI, etc). En el caso de Linux, no será posible cambiar entre el almacén del sistema y el del navegador (se cargará el correspondiente al navegador), aunque sí se podrá cambiar a DNIe o almacenes en fichero. Si no aparece este botón o aparece desactivado, la operación se habrá ejecutado desde una aplicación web y ésta habrá restringido el uso al almacén cargado actualmente.
-3. **Botón de vista de certificados**: Permite cambiar entre varias vistas de certificados. Esta opción está enfocada a usuarios que utilizan tipos de certificados de los que no pueden ver los datos relevantes mediante la vista por defecto.
-4. **Botón de ayuda**: Abre el navegador Web con esta misma página de ayuda.
-5. **Línea de certificado**: Por cada certificado disponible para firmar, se muestra una línea con sus detalles.
+! [Hautaketa-elkarrizketa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-1.png "Hautaketa-elkarrizketa")
 
-A su vez, la línea de certificados tiene los siguientes elementos:
+Hauek dira elkarrizketaren zati horiek:
 
-![Certificado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/eu-ES/help/desktop-certdialog-2.png "Certificado")
+1. Ingalaterra **Freskatze-botoia**: Uneko biltegiaren ziurtagiriak kargatzen ditu. Oso erabilgarria da aplikazioa kargatu ondoren txartel adimendun bat sartzen denean eta elkarrizketak aldaketa hori islatzea nahi dugunean. F5 tekla ere erabil daiteke elkarrizketa freskatzeko.
+2. Ingalaterra **Ziurtagirien biltegia aldatzeko botoia**: Ziurtagiri-biltegi lehenetsia erabili nahi ez badugu, beste biltegi bat aukera dezakegu hemen, egungo sistema eragilerako dauden aukeren artean (PKCS#12/PFX, Firefox biltegia, NAN, etab.). Linuxen kasuan, ezin izango da aldatu sistemaren biltegiaren eta nabigatzailearen biltegiaren artean (nabigatzaileari dagokiona kargatuko da), baina NANe edo fitxategiko biltegietara aldatu ahal izango da. Botoi hori agertzen ez bada edo desaktibatuta agertzen bada, eragiketa web-aplikazio batetik egingo da, eta aplikazio horrek egun kargatuta dagoen biltegiaren erabilera mugatuko du.
+3. Olaizola II **Ziurtagiriak ikusteko botoia**: Ziurtagirien hainbat ikuspegi aldatzeko aukera ematen du. Lehenespenezko ikuspegiaren bidez datu garrantzitsuak ikusi ezin dituzten ziurtagiri-motak erabiltzen dituzten erabiltzaileentzat da aukera hau.
+4. Ingalaterra **Laguntza-botoia**: Ireki web nabigatzailea laguntza-orri honekin.
+5. Tiran +29.53 **Ziurtagiri-lerroa**: Sinatzeko eskuragarri dagoen ziurtagiri bakoitzeko, lerro bat bistaratzen da haren xehetasunekin.
 
-1. **Icono del certificado**: Algunos tipos de certificados (DNIe, FNMT, CNP, etc.) tendrá un icono personalizado para distinguirlo más fácilmente, el resto aparecerán un icono genérico.
-2. **Datos del certificado**: Información extraída del certificado para permitir su identificación. Por defecto, se destacará el nombre común del propietario del certificado y se mostrará también el emisor y el uso declarado. Sin embargo, estos datos pueden cambiar según la vista de certificado seleccionada.
-3. **Periodo de validez del certificado**: Intervalo de tiempo dentro del que el certificado es válido. Si el certificado se encuentra fuera del periodo de validez o está próximo a caducar, se mostrará un icono de advertencia junto al icono del certificado.
-4. **Enlace para ver detalles del certificado**: Llama al visor de certificados del sistema operativo.
+Era berean, ziurtagiri-lerroak elementu hauek ditu:
 
-El primer elemento, el icono del certificado, se mostrará con distinta apariencia según el estado del periodo de validez del certificado:
+! [Ziurtagiria](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-certdialog-2.png "Ziurtagiria")
 
-![Icono del certificado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Icono del certificado") **Certificado en periodo de validez.**
+1. Ingalaterra **Ziurtagiriaren ikonoa**: Ziurtagiri-mota batzuk (NANe, FNMT, CNP, etab.) ikono pertsonalizatu bat izango du, errazago bereizteko; gainerako guztiek ikono generiko bat izango dute.
+2. Ingalaterra **Ziurtagiriaren datuak**: Ziurtagiritik ateratako informazioa, identifikatzeko. Lehenespenez, ziurtagiriaren jabearen izen arrunta nabarmenduko da, eta igorlea eta aitortutako erabilera ere agertuko dira. Hala ere, datu horiek aldatu egin daitezke hautatutako ziurtagiri-ikuspegiaren arabera.
+3. Olaizola II **Ziurtagiriaren balio-epea**: Ziurtagiria baliozkoa den denbora-tartea. Ziurtagiria balio-epetik kanpo badago edo iraungitzear badago, ohartarazpen-ikono bat agertuko da ziurtagiriaren ikonoaren ondoan.
+4. Ingalaterra **Ziurtagiriaren xehetasunak ikusteko esteka**: Deitu sistema eragilearen ziurtagiri-bisorera.
 
-![Icono de certificado con advertencia](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Icono de certificado con advertencia") **Certificado próximo a caducar.**
+Lehen elementua, ziurtagiriaren ikonoa, itxura desberdinarekin agertuko da ziurtagiriaren balio-epearen egoeraren arabera:
 
-![Icono de certificado caducado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Icono de certificado caducado") **Certificado caducado o aún no válido. Es posible que la aplicación configure que no se muestren este tipo de certificados.**
+! [Ziurtagiriaren ikonoa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Ziurtagiriaren ikonoa") **Ziurtagiria balio-epean. **
+
+! [Ohartarazpena duen ziurtagiriaren ikonoa](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Ohartarazpena duen ziurtagiriaren ikonoa") **Iraungitzear dagoen ziurtagiria. **
+
+! [Ziurtagiriaren ikonoa iraungita](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Ziurtagiriaren ikonoa iraungita") **Ziurtagiria iraungita dago edo oraindik ez du balio. Baliteke aplikazioak konfiguratzea ziurtagiri-mota horiek ez bistaratzea. **

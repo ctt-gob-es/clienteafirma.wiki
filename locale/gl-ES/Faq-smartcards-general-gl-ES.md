@@ -1,24 +1,37 @@
-# GALLEGO - Cuestiones genericas relacionadas con tarjetas inteligentes
+# Cuestións genericas relacionadas con cartóns intelixentes
 
-## Detección de la inserción y extracción de tarjetas
+## Xeneral
 
-A veces puede ocurrir que el navegador no detecta la extracción o introducción una tarjeta inteligente en el lector, por lo que, si no hemos introducido la tarjeta previamente a que se arranque el cliente de firma, no se encontrará el certificado.
+### Detección da inserción e extracción de cartóns
 
-También puede ocurrir que, una vez cargado el cliente, se extraiga la tarjeta y, al realizar una operación de firma, el navegador muestre los certificados de la tarjeta aunque ya no esté presente. En este caso, la firma fallará al intentar utilizar ese certificado.
+Ás veces pode ocorrer que o navegador non detecta a extracción ou introdución un cartón intelixente no lector, polo que, se non introducimos o cartón previamente a que se arrinque Autofirma, non se atopará o certificado.
 
-Si no ve sus certificados en diálogo de selección o si los ve aún después de extraer la tarjeta inteligente del lector, puede forzar a la recarga del almacén mediante el botón de actualizar del diálogo de selección de certificados. Si el cliente sigue sin cargar correctamente sus certificados, pruebe a insertar la tarjeta antes de iniciar la operación de firma.
+Tamén pode ocorrer que, unha vez cargado Autofirma, extráiase o cartón e, ao realizar unha operación de firma, o navegador mostre os certificados do cartón aínda que xa non estea presente. Neste caso, a firma fallará ao tentar utilizar ese certificado.
 
-## No aparecen los certificados en tarjeta
+Se non ve os seus certificados en diálogo de selección ou se os ve aínda despois de extraer o cartón intelixente do lector, pode forzar á recarga do almacén mediante o botón de actualizar do diálogo de selección de certificados. Se Autofirma segue sen cargar correctamente os seus certificados, probe a inserir o cartón antes de iniciar a operación de firma.
 
-En caso de que no aparezcan los certificados de su tarjeta inteligente en el diálogo de selección de certificados, compruebe que tiene instalado en su equipo el controlador de su tarjeta. Asegúrese de que instala una versión del controlador con la misma arquitectura que su versión de Autofirma ya que es posible que, en caso de tener distinta arquitectura (uno de 32 bits y el otro de 64 bits), Java no pueda cargar el controlador.
+### Non aparecen os certificados en cartón
 
+No caso de que non aparezan os certificados do seu cartón intelixente no diálogo de selección de certificados, comprobe que ten instalado no seu equipo o controlador do seu cartón. Asegúrese de que instala unha versión do controlador coa mesma arquitectura que a súa versión de Autofirma xa que é posible que, en caso de ter distinta arquitectura (un de 32 bits e o outro de 64 bits), Java non poida cargar o controlador.
 
-## Error “El conjunto de claves no existe” al firmar con el almacén de claves de Windows
+Teña en conta tamén que Autofirma ou a aplicación web que solicita a firma poden estar a filtrar os certificados que se mostren ao usuario para que só se mostren aqueles que sexan compatibles. É común omitir os certificados caducados e os certificados non aptos para firma. Tamén se poderían filtrar os certificados segundo o seu fornecedor.
 
-En ciertas ocasiones, cuando se usan tarjetas inteligentes, al firmar en Windows, la operación finaliza con error y se muestra en consola el mensaje “El conjunto de claves no existe” (o “Keyset does not exist” si se el sistema operativo está en inglés).
+## Windows
 
-Este problema, que si bien puede darse en cualquier versión de Windows es más común en Windows XP, no tiene solución, y se debe a una incompatibilidad de Java con los controladores CAPI (CSP, MiniDriver, etc.) de su tarjeta inteligente.
+### Erro “O conxunto de claves non existe” ao asinar co almacén de claves de Windows
 
-Pruebe a actualizar tanto el entorno de ejecución de Java como el controlador de su tarjeta a la última versión disponible.
+En certas ocasións, cando se usan cartóns intelixentes, ao asinar en Windows, a operación finaliza con erro e móstrase en consola a mensaxe “`O conxunto de claves non existe`” (ou “`Keyset does not exist`” se llo sistema operativo está en inglés).
 
-En caso de que el problema persista, abra una incidencia contra el proveedor de este hardware/software de almacén de claves.
+Este problema, que se ben pode darse en calquera versión de Windows é máis común en Windows XP, non ten solución, e débese a unha incompatibilidade de Java cos controladores CAPI (CSP, MiniDriver, etc.) do seu cartón intelixente.
+
+Probe a actualizar tanto a contorna de execución de Java como o controlador do seu cartón á última versión dispoñible.
+
+No caso de que o problema persista, abra unha incidencia contra o provedor deste hardware/software de almacén de claves.
+
+# macOS
+
+### Non se detectan cartóns intelixentes en macOS
+
+Moitos cartóns intelixentes non dispoñen dos controladores necesarios para o seu uso a través do llavero de Apple (almacén utilizado por Autofirma cando se usa a través de Safari, Chrome ou como aplicación de escritorio). No caso concreto do DNIe e os cartóns CES, Autofirma é capaz de utilizar por medio de JMulticard, o controlador Java que incorpora, pero co resto dos cartóns non é posible.
+
+Para utilizar cartóns criptográficos en macOS, instale os seus controladores PKCS#11 como dispositivos de seguridade en Mozilla Firefox e utilice Autofirma a través deste navegador.

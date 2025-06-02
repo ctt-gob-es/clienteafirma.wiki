@@ -1,19 +1,29 @@
-# CATALÁN - Comportamiento del DNIe
+# DNI electrònic
 
-## Las firmas con DNIe requieren que se introduzca el PIN por cada operación de firma
-El DNIe y los controladores que le dan soporte están desarrollados conforme a diversas normativas de seguridad, entre ellas, la norma europea EN14890. Esta norma define la necesidad de que el PIN del DNIe se presente ante cada una de las operaciones de firma.
+Autofirma utilitza per defecte la biblioteca JMulticard per a fer ús del DNIe. Només s'usaran els controladors de la targeta instal·lats en el sistema si l'usuari desactiva l'ús de JMulticard des de la interfície d'escriptori o en cas que es produeixi un error durant la càrrega de la biblioteca, com quan no es cancel·la algun dels seus diàlegs. En aquests casos, s'utilitzarà el controlador CSP o PKCS#11 de la targeta segons el magatzem de certificats seleccionat.
 
-Cualquier aplicación que no solicite el PIN de su DNIe por cada operación de firma viola esta norma de seguridad y pone en peligro sus datos ya que esa aplicación estaría almacenando, al menos temporalmente, el PIN de su DNIe.
-Por seguridad, AutoFirma solicitará el PIN de su DNIe por cada operación de firma, incluso en aquellos casos en los que se ejecute un proceso de firma masiva.
+## Les signatures amb DNIe requereixen que s'introdueixi el PIN per cada operació de signatura
 
-Tenga en cuenta que la contrafirma de un documento con múltiples firmas puede implicar que se realicen varias operaciones de firma, aunque sólo se genere una única firma electrónica. Así pues, este tipo de firmas pueden requerir que el usuario inserte varias veces el PIN de su DNIe.
+El DNIe i els controladors que li donen suport estan desenvolupats conforme a diverses normatives de seguretat, entre elles, la norma europea EN14890. Aquesta norma defineix la necessitat que el PIN del DNIe es presenti davant cadascuna de les operacions de signatura.
 
-## Solicitud del PIN antes de la firma
-Autofirma solicita el PIN de la tarjeta antes de listar los certificados del almacén y de que el usuario indique qué certificado desea utilizarla para firmar. Este comportamiento emula el de los controladores PKCS#11 de las tarjetas en donde el PIN es necesario para listar los certificados contenidos por la tarjeta y sigue la lógica de que si un usuario ha insertado el DNIe en el lector es porque lo desea utilizar.  Cuando el usuario inserta el PIN, se listan sus certificados y se abre el canal seguro con la tarjeta y, en el momento de firmar, se utiliza este canal seguro para realizar la operación de firma. A continuación, se cierra el canal seguro.
+Per defecte, AutoFirma sol·licitarà el PIN del seu DNIe per cada operació de signatura, però, quan el driver de DNIe, l'operació i l'usuari el permetin, podrà mantenir obert el canal segur amb targeta per a realitzar diverses operacions de signatura sense necessitat de tornar a inserir el PIN. Això és el que ocorre quan s'utilitza JMulticard i es marca l'opció "Recordar contrasenya durant la sessió" en una operació massiva des de l'escriptori. En el cas de signatures des del navegador web, l'aplicació web que sol·licita la signatura ha d'haver sol·licitat expressament que es reutilitzi el mateix certificat per a totes les signatures perquè aquesta opció faci efecte.
 
-Las operaciones de firma realizadas posteriormente desde la misma instancia de Autofirma, solicitarán el PIN de la tarjeta sólo en el momento de realizar la firma, momento en el cual se volverá a abrir el canal seguro con la tarjeta.
+Tingui en compte que la contrasigna d'un document amb múltiples signatures pot implicar que es realitzin diverses operacions de signatura, encara que només es generi una única signatura electrònica. Així doncs, aquest tipus de signatures poden requerir que l'usuari insereixi diverses vegades el PIN del seu DNIe si l'usuari no ha seleccionat l'opció per a permetre recordar la seva contrasenya.
 
-Si se recargase el almacén por medio de la opción correspondiente del diálogo de selección de certificados, el controlador se reiniciaría y volvería a pedir el PIN de la tarjeta para listar los certificados.
+## Sol·licitud del PIN abans de la signatura
 
-## Aparecen los certificados del DNIe en el diálogo de selección después de cancelar el diálogo de PIN
-Autofirma utiliza, por norma general, la biblioteca JMulticard para hacer uso del DNIe. Es esta biblioteca la que detecta que se encuentra un DNIe insertado en un lector y muestra el diálogo de inserción de PIN. En caso de que el usuario cancele este diálogo, se omite el uso de JMulticard y se solicita al almacén de claves el listado de certificados disponible. En el caso del almacén de Windows (utilizado por AutoFirma en el modo escritorio y cuando se ejecuta desde Internet Explorer, Edge o Chrome), si se encuentra el controlador de DNIe instalado en el sistema, el propio almacén nos devolverá los certificados del DNIe como parte de los certificados del sistema. Por ese motivo siguen apareciendo en el diálogo de selección de certificados.
+Autofirma sol·licita el PIN de la targeta abans de llistar els certificats del magatzem i que l'usuari indiqui quin certificat desitja utilitzar-la per a signar. Aquest comportament emula el dels controladors PKCS#11 de les targetes on el PIN és necessari per a llistar els certificats continguts per la targeta i segueix la lògica que si un usuari ha inserit el DNIe en el lector és perquè el desitja utilitzar. Quan l'usuari inserida el PIN, es llisten els seus certificats i s'obre el canal segur amb la targeta i, en el moment de signar, s'utilitza aquest canal segur per a realitzar l'operació de signatura. A continuació, es tanca el canal segur.
+
+Les operacions de signatura realitzades posteriorment des de la mateixa instància d'Autofirma, sol·licitaran el PIN de la targeta només en el moment de realitzar la signatura, moment en el qual es tornarà a obrir el canal segur amb la targeta.
+
+Si es recarregués el magatzem per mitjà de l'opció corresponent del diàleg de selecció de certificats, el controlador es reiniciaria i tornaria a demanar el PIN de la targeta per a llistar els certificats.
+
+## Apareixen els certificats del DNIe en el diàleg de selecció després de cancel·lar el diàleg de PIN
+
+Autofirma utilitza, per norma general, la biblioteca JMulticard per a fer ús del DNIe. És aquesta biblioteca la que detecta que es troba un DNIe inserit en un lector i mostra el diàleg d'inserció de PIN. En cas que l'usuari cancel·li aquest diàleg, s'omet l'ús de JMulticard i se sol·licita al magatzem de claus el llistat de certificats disponible. En el cas del magatzem de Windows, si es troba el controlador de DNIe instal·lat en el sistema, el propi magatzem ens retornarà els certificats del DNIe com a part dels certificats del sistema. Per aquest motiu continuen apareixent en el diàleg de selecció de certificats.
+
+## No apareix el certificat de signatura d'un DNIe
+
+El certificat de signatura del DNIe és un certificat opcional que no s'inclourà mai en els DNIe dels menors d'edat i podria tampoc incloure's quan l'usuari no hagi expressat explícitament el seu desig de tenir-lo en el moment d'expedir el DNIe en comissaria.
+
+Si detecta que Autofirma o qualsevol altre programari li permet veure el certificat d'autenticació del seu DNIe i no el certificat de signatura, acudeixi a comissaria per a expressar el seu problema.

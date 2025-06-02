@@ -1,28 +1,25 @@
-EUSKERA - Las aplicaciones iOS utilizan certificados electrónicos para firmar. Sin embargo, las aplicaciones de terceros no tienen permisos para acceder al almacén de claves del sistema, por lo que se deberán importar los certificados a la propia aplicación.
+# Ziurtagirien inportazioa iOS autofirman
 
-## Importación de un certificado desde "Archivos" ("Files")
-Para importar un certificado desde “Archivos” deberemos seguir los siguientes pasos:
-1. Abrir la aplicación Autofirma App para iOS/Portafirmas iOS.
-2. Acceder al listado de certificados de la aplicación a través de la opción “CERTIFICADO” de la pantalla principal.
-3. Pulsar sobre el símbolo ‘+’ situado en la esquina superior derecha de la pantalla.
-4. Seleccionar el enlace “Añadir más almacenes desde Files App”, tras lo cual se nos abrirá la aplicación “Archivos”.
-5. Desde la aplicación Archivos, seleccionar el archivo PKCS#12 (P12/PFX) con nuestras claves y certificados de firma. Se puede cargar este fichero desde el almacenamiento interno de nuestro dispositivo móvil, iCloud o cualquier otra ubicación disponible.
+iOS gailuek gako-biltegi bat dute, eta bertan erabiltzailearen ziurtagiriak gorde daitezke. Hala ere, Appleren aplikazioek bakarrik dute biltegi horretara sartzeko baimena. Horregatik, adibidez, erabiltzaile batek bere burua identifika dezake Safari-ren ziurtagiria duen Web batean, baina ez beste nabigatzaile batzuekin.
 
-![Añadir almacenes](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_import_files_1.png)
-![Seleccionar ubicación](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_import_files_2.png)
-![Selección almacén PKCS#12](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_import_files_3.png)
+Alderdi hori konpontzeko, Autofirma App-ek sinadura-ziurtagiriak zuzenean aplikaziora inportatzeko aukera ematen du, ondoren ziurtagiri horiek sinatzeko erabili ahal izateko. Autofirma Appen ziurtagiriak inportatzeko, jarraitu jarraibide hauei:
 
-Una vez importados los almacenes de claves en la aplicación, aparecerá disponible en el listado de “Almacenes Disponibles”. Para seleccionar el certificado que se desea utilizar de entre los importados deberemos seguir los pasos descritos en el apartado [Selección de certificado](https://github.com/ctt-gob-es/clienteafirma/wiki/Importaci%C3%B3n-de-certificados-en-iOS#selecci%C3%B3n-de-certificado).
+1. Ingalaterra Bidali zure gako-biltegia (.pfx/.p12) zure gailura posta elektroniko bidez edo igo gailutik sarbidea duzun hodeiko ostaturen batera.
 
-## Selección de certificado
-Una vez añadido un certificado a la aplicación deberemos registrarlo como aquí se describe:
-1. Desde la pantalla de inicio accederemos al apartado “CERTIFICADO” que aparecerá con el valor “Sin especificar” o mostrará los datos de un certificado previamente seleccionado.
-2. En la nueva pantalla aparecerá el listado de certificados, primeramente, vacío. Para agregar el certificado importado, pulsaremos el símbolo ‘+’ de la esquina superior derecha.
-3. En la nueva pantalla seleccionaremos el almacén importado en la aplicación, introducimos la contraseña del almacén y pulsamos el botón “Registrar” . 
-4. En el listado de certificados, ahora seleccionaremos el certificado registrado y la aplicación nos mostrará un mensaje con el resultado del proceso.
+2. Ingalaterra Sakatu Autofirma App-en pantaila nagusiko "Gehitu ziurtagiri berria" botoia.
 
-![Selección de almacén](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_select_cert_1.png)
-![Inserción de contraseña](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_select_cert_2.png)
-![Resultado de la carga](https://github.com/ctt-gob-es/clienteafirma/wiki/ios_select_cert_3.png)
+! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-1.png "App iOS autofirmaren pantaila nagusia")
 
-**ADVERTENCIA:** Se han encontrado algunos tipos de certificados que presentan problemas al seleccionarlos. Se está trabajando en la resolución de esta incidencia.
+3. Olaizola II Joan laguntzailearen pantailetara eta sakatu "Gehitu ziurtagiria" botoia.
+
+! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-2.png "Ziurtagiriak inportatzeko laguntzailea")
+
+4. Ingalaterra Hautatu aplikazioan inportatu nahi duzun ziurtagiria duen fitxategia.
+
+5. Tiran +29.53 Sartu inportatu nahi duzun biltegiaren pasahitza.
+
+! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-3.png "Aplikazioaren pasahitza sartzeko pantaila")
+
+6. D.B. Prozesua behar bezala amaitzen bada, elkarrizketa bat agertuko da horren berri emanez, eta ziurtagiria zerrenda agertuko da aplikazioaren pantaila nagusian.
+
+! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-4.png "Elkarrizketa inportazioa behar bezala amaitu dela jakinarazten duen mezuarekin")

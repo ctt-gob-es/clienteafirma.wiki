@@ -1,24 +1,37 @@
-# CATALÁN - Cuestiones genericas relacionadas con tarjetas inteligentes
+# Qüestions genericas relacionades amb targetes intel·ligents
 
-## Detección de la inserción y extracción de tarjetas
+## General
 
-A veces puede ocurrir que el navegador no detecta la extracción o introducción una tarjeta inteligente en el lector, por lo que, si no hemos introducido la tarjeta previamente a que se arranque el cliente de firma, no se encontrará el certificado.
+### Detecció de la inserció i extracció de targetes
 
-También puede ocurrir que, una vez cargado el cliente, se extraiga la tarjeta y, al realizar una operación de firma, el navegador muestre los certificados de la tarjeta aunque ya no esté presente. En este caso, la firma fallará al intentar utilizar ese certificado.
+A vegades pot ocórrer que el navegador no detecta l'extracció o introducció una targeta intel·ligent en el lector, per la qual cosa, si no hem introduït la targeta prèviament al fet que s'arrenqui Autofirma, no es trobarà el certificat.
 
-Si no ve sus certificados en diálogo de selección o si los ve aún después de extraer la tarjeta inteligente del lector, puede forzar a la recarga del almacén mediante el botón de actualizar del diálogo de selección de certificados. Si el cliente sigue sin cargar correctamente sus certificados, pruebe a insertar la tarjeta antes de iniciar la operación de firma.
+També pot ocórrer que, una vegada carregat Autofirma, s'extregui la targeta i, en realitzar una operació de signatura, el navegador mostri els certificats de la targeta encara que ja no sigui present. En aquest cas, la signatura fallarà en intentar utilitzar aquest certificat.
 
-## No aparecen los certificados en tarjeta
+Si no veu els seus certificats en diàleg de selecció o si els veu encara després d'extreure la targeta intel·ligent del lector, pot forçar a la recàrrega del magatzem mitjançant el botó d'actualitzar del diàleg de selecció de certificats. Si Autofirma segueix sense carregar correctament els seus certificats, provi d'inserir la targeta abans d'iniciar l'operació de signatura.
 
-En caso de que no aparezcan los certificados de su tarjeta inteligente en el diálogo de selección de certificados, compruebe que tiene instalado en su equipo el controlador de su tarjeta. Asegúrese de que instala una versión del controlador con la misma arquitectura que su versión de Autofirma ya que es posible que, en caso de tener distinta arquitectura (uno de 32 bits y el otro de 64 bits), Java no pueda cargar el controlador.
+### No apareixen els certificats en targeta
 
+En cas que no apareguin els certificats de la seva targeta intel·ligent en el diàleg de selecció de certificats, comprovi que té instal·lat en el seu equip el controlador de la seva targeta. Asseguri's que instal·la una versió del controlador amb la mateixa arquitectura que la seva versió d'Autofirma ja que és possible que, en cas de tenir diferent arquitectura (un de 32 bits i l'altre de 64 bits), Java no pugui carregar el controlador.
 
-## Error “El conjunto de claves no existe” al firmar con el almacén de claves de Windows
+Tingui en compte també que Autofirma o l'aplicació web que sol·licita la signatura poden estar filtrant els certificats que es mostrin a l'usuari perquè només es mostrin aquells que siguin compatibles. És comú ometre els certificats caducats i els certificats no aptes per a signatura. També es podrien filtrar els certificats segons el seu prestador.
 
-En ciertas ocasiones, cuando se usan tarjetas inteligentes, al firmar en Windows, la operación finaliza con error y se muestra en consola el mensaje “El conjunto de claves no existe” (o “Keyset does not exist” si se el sistema operativo está en inglés).
+## Windows
 
-Este problema, que si bien puede darse en cualquier versión de Windows es más común en Windows XP, no tiene solución, y se debe a una incompatibilidad de Java con los controladores CAPI (CSP, MiniDriver, etc.) de su tarjeta inteligente.
+### Error “El conjunt de claus no existeix” en signar amb el magatzem de claus de Windows
 
-Pruebe a actualizar tanto el entorno de ejecución de Java como el controlador de su tarjeta a la última versión disponible.
+En certes ocasions, quan s'usen targetes intel·ligents, en signar en Windows, l'operació finalitza amb error i es mostra en consola el missatge “`El conjunt de claus no existeix`” (o “`Keyset does not exist`” si se'l sistema operatiu està en anglès).
 
-En caso de que el problema persista, abra una incidencia contra el proveedor de este hardware/software de almacén de claves.
+Aquest problema, que si bé pot donar-se en qualsevol versió de Windows és més comuna en Windows XP, no té solució, i es deu a una incompatibilitat de Java amb els controladors CAPI (CSP, MiniDriver, etc.) de la seva targeta intel·ligent.
+
+Provi d'actualitzar tant l'entorn d'execució de Java com el controlador de la seva targeta a l'última versió disponible.
+
+En cas que el problema persisteixi, obri una incidència contra el proveïdor d'aquest maquinari/programari de magatzem de claus.
+
+# macOS
+
+### No es detecten targetes intel·ligents en macOS
+
+Moltes targetes intel·ligents no disposen dels controladors necessaris per al seu ús a través del clauer d'Apple (magatzem utilitzat per Autofirma quan s'usa a través de Safari, Chrome o com a aplicació d'escriptori). En el cas concret del DNIe i les targetes CERES, Autofirma és capaç d'utilitzar-lo per mitjà de JMulticard, el controlador Java que incorpora, però amb la resta de les targetes no és possible.
+
+Per a utilitzar targetes criptogràfiques en macOS, instal·li els seus controladors PKCS#11 com a dispositius de seguretat en Mozilla Firefox i utilitzi Autofirma a través d'aquest navegador.

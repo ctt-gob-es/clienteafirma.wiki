@@ -1,8 +1,8 @@
-# Welcome to the Client Wiki @firm
+# Welcome to the Client Wiki @firma
 
-The Client @signature is a collection of Free Software applications (EUPLv1.1 + GPLv2) of electronic signature, which allows the realization of electronic signatures in different formats and on different operating environments.
+The Client @firma is a collection of Free Software applications (EUPLv1.1 + GPLv2) of electronic signature, which allows the realization of electronic signatures in different formats and on different operating environments.
 
-The main components of the Client @signature are:
+The main components of the Client @firma are:
 
 - <b><u>Self-signature:</u></b> Desktop application for electronic signature with user certificate. It also allows the signing of web procedures that integrate AutoScript.
 - <b><u>Self-Signing App:</u></b> Android and iOS mobile applications for electronic signature. It also allows the signing of web procedures that integrate AutoScript. Some signature formats require the use of the three-phase signature service.

@@ -1,28 +1,63 @@
-VALENCIANO - Autofirma dispone de un diálogo de selección de certificados con una funcionalidad ampliada respecto al de Microsoft Windows 7, al que emula.
-Este diálogo tiene el siguiente aspecto, con sus distintas partes numeradas:
+# Diàleg de configuració de la signatura visible PDF
 
-![Diálogo de selección](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/va-ES/help/desktop-certdialog-1.png "Diálogo de selección")
+Esta interfície permet configurar les següents propietats per a la signatura visible:
 
-Estas partes del diálogo son:
-1. **Botón de refresco**: Recarga los certificados del almacén actual. Muy útil cuando se inserta una tarjeta inteligente tras la carga del aplicativo y queremos que el diálogo refleje este cambio. También puede usarse la tecla F5 refrescar el diálogo.
-2. **Botón de cambio de almacén de certificados**: Si no queremos usar el almacén de certificados por defecto, podemos seleccionar aquí otro almacén de entre las opciones disponibles para el sistema operativo actual (PKCS#12/PFX, almacén de Firefox, DNI, etc). En el caso de Linux, no será posible cambiar entre el almacén del sistema y el del navegador (se cargará el correspondiente al navegador), aunque sí se podrá cambiar a DNIe o almacenes en fichero. Si no aparece este botón o aparece desactivado, la operación se habrá ejecutado desde una aplicación web y ésta habrá restringido el uso al almacén cargado actualmente.
-3. **Botón de vista de certificados**: Permite cambiar entre varias vistas de certificados. Esta opción está enfocada a usuarios que utilizan tipos de certificados de los que no pueden ver los datos relevantes mediante la vista por defecto.
-4. **Botón de ayuda**: Abre el navegador Web con esta misma página de ayuda.
-5. **Línea de certificado**: Por cada certificado disponible para firmar, se muestra una línea con sus detalles.
+- Text a incloure en la signatura.
+- Rotació del text.
+- Format del text, en el qual es poden configurar els següents atributs del text:
+- Font.
+- Grandària.
+- Color.
+- Estil.
+- Incloure imatge.
 
-A su vez, la línea de certificados tiene los siguientes elementos:
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
 
-![Certificado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/locale/va-ES/help/desktop-certdialog-2.png "Certificado")
+La interfície està composta de tres seccions. La primera secció consta d'una vista prèvia aproximada de com quedaran les propietats triades en l'àrea seleccionada anteriorment del document.
 
-1. **Icono del certificado**: Algunos tipos de certificados (DNIe, FNMT, CNP, etc.) tendrá un icono personalizado para distinguirlo más fácilmente, el resto aparecerán un icono genérico.
-2. **Datos del certificado**: Información extraída del certificado para permitir su identificación. Por defecto, se destacará el nombre común del propietario del certificado y se mostrará también el emisor y el uso declarado. Sin embargo, estos datos pueden cambiar según la vista de certificado seleccionada.
-3. **Periodo de validez del certificado**: Intervalo de tiempo dentro del que el certificado es válido. Si el certificado se encuentra fuera del periodo de validez o está próximo a caducar, se mostrará un icono de advertencia junto al icono del certificado.
-4. **Enlace para ver detalles del certificado**: Llama al visor de certificados del sistema operativo.
+Per a incloure una imatge en la signatura s'ha de fer clic sobre esta vista prèvia, la qual cosa obrirà un menú de selecció d'arxius per a triar la imatge. També pot incloure una imatge arrossegant l'arxiu sobre el panell de vista prèvia
+o a través del diàleg de selecció accessible mitjançant el botó "Examinar".
+Per a llevar una imatge inclosa, s'ha de fer clic dret sobre la vista prèvia (en cas de fer clic dret sense que s'haja inclòs cap imatge permetrà incloure en lloc de llevar).
 
-El primer elemento, el icono del certificado, se mostrará con distinta apariencia según el estado del periodo de validez del certificado:
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png)
 
-![Icono del certificado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Icono del certificado") **Certificado en periodo de validez.**
+La segona secció conté l'àrea per a introduir el text que es desitge incloure en la signatura i les propietats configurables del text.
 
-![Icono de certificado con advertencia](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Icono de certificado con advertencia") **Certificado próximo a caducar.**
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
 
-![Icono de certificado caducado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Icono de certificado caducado") **Certificado caducado o aún no válido. Es posible que la aplicación configure que no se muestren este tipo de certificados.**
+Este àrea té un text per defecte en iniciar el diàleg que, si no és modificat, s'imprimirà en el PDF.
+
+El text pot incloure una sèrie de paraules clau que seran substituïdes pels textos apropiats del titular o emissor del certificat de signatura:
+
+- `$$SUBJECTCN$$`: Nom comú (CN, Common Name) dins del X.500 Principal del titular del certificat de signatura.
+- `$$ISSUERCN$$`: Nom comú (CN, Common Name) dins del X.500 Principal de l'emissor del certificat de signatura.
+
+- `$$CERTSERIAL$$`: Número de sèrie del certificat de signatura.
+
+- `$$SIGNDATE=PATRÓ$$`: Data de la signatura, on PATRÓ ha d'indicar el format en el qual ha de mostrar-se la data, seguint l'esquema definit per Oracle per a la classe SimpleDateFormat.
+
+- `$$GIVENNAME$$`: Nom del titular declarat en el certificat. Este valor podria no aparéixer en el certificat, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.6.4.
+
+- `$$SURNAME$$`: Cognoms del titular declarat en el certificat. Este valor podria no aparéixer en el certificat, i en aquest cas, el patró se substituirà per cadena buida.
+
+- `$$ORGANIZATION$$`: Organització del titular declarada en el certificat. Este valor podria no aparéixer en el certificat, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.6.4.
+
+- `$$REASON$$`: Raó per la qual se signa el PDF. Este valor podria no aparéixer-se establit, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.6.4.
+
+- `$$LOCATION$$`: Ciutat en la qual se signa el PDF. Este valor podria no aparéixer-se establit, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.6.4.
+
+- `$$CONTACT$$`: Informació de contacte del signant del PDF. Este valor podria no aparéixer-se establit, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.6.4.
+
+- `$$PSEUDONYM$$`: Pseudònim del certificat. Este valor podria no aparéixer en el certificat, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.9.
+
+- `$$OU$$`: Unitat Organitzativa (OU, Organization Unit) del certificat. Este valor podria no aparéixer en el certificat, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.9.
+
+- `$$OUS$$`: Unitats Organitzatives del certificat, en el cas que el certificat tinga informació sobre una o més unitats organitzatives. Este valor podria no aparéixer en el certificat, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.9.
+
+- `$$TITLE$$`: Informació sobre el lloc o rol del titular del certificat. Este valor podria no aparéixer en el certificat, i en aquest cas, el patró se substituirà per cadena buida. Incorporat en Autofirma 1.9.
+
+Així, per exemple, el text `Signat per $$SUBJECTCN$$ el dia $$SIGNDATE=dd/MM/yyyy$$.` resultarà finalment en el PDF com “Signat per Juan Ejemplo Español el dia 04/01/2016.” suposant que el CN del titular del certificat de signatura és "Juan Ejemplo Español" i que la signatura es realitza el "04/01/2016".
+
+Les opcions de configuració del text aplicaran a tot el text i no a porcions concretes d'aquest.
+
+Si la casella "Recordar configuració" està marcada, les opcions configurades ja apareixeran establides en futures operacions de signatura visible.

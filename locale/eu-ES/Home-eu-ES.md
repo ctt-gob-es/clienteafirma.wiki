@@ -1,12 +1,12 @@
-# EUSKERA - Bienvenido a la Wiki del Cliente @firma
+# Ongi etorri Bezeroaren Wikira @firma
 
-El Cliente @firma es una colección de aplicaciones Software Libre (EUPLv1.1 + GPLv2) de firma electrónica, que permite la realización de firmas electrónicas en distintos formatos y sobre diferentes entornos operativos.
+@firma Bezeroa sinadura elektronikoko Software Libreko aplikazioen bilduma bat da (EUPLv1.1 + GPLv2), eta sinadura elektronikoak hainbat formatutan eta hainbat ingurune operatibotan egiteko aukera ematen du.
 
-Los principales componentes el Cliente @firma son:
+Hauek dira @firma bezeroaren osagai nagusiak:
 
-* <b><u>Autofirma:</u></b> Aplicación de escritorio para firma electrónica con certificado de usuario. También permite la firma de trámites web que integren AutoScript.
-* <b><u>Autofirma App:</u></b> Aplicaciones móvil Android e iOS para firma electrónica. También permite la firma de trámites web que integren AutoScript. Algunos formatos de firma requieren el uso del servicio de firma trifásica.
-* <b><u>AutoScript:</u></b> JavaScript para la integración de la firma electrónica en trámites web.
-* <b><u>Servicio de firma trifásica:</u></b> Servicio que permite la composición firma en servidor. Compatible con Autofirma y Autofirma App.
+- <b><u>Autofirma:</u></b> Sinadura elektronikorako mahaigaineko aplikazioa, erabiltzaile-ziurtagiria duena. AutoScript osatzen duten web izapideak sinatzeko aukera ere ematen du.
+- <b><u>Autofirma App:</u></b> Android eta iOS mugikorretarako aplikazioak, sinadura elektronikorako. AutoScript osatzen duten web izapideak sinatzeko aukera ere ematen du. Sinadura-formatu batzuek sinadura trifasikoko zerbitzua erabiltzea eskatzen dute.
+- <b><u>AutoScript:</u></b> JavaScript, sinadura elektronikoa web-izapideetan integratzeko.
+- <b><u>Sinadura trifasikoaren zerbitzua:</u></b> Zerbitzarian sinadura konposatzeko aukera ematen duen zerbitzua. Bateragarria Autofirma eta Autofirma App-ekin.
 
-Puede acceder a la wiki en <b>otros idiomas</b> a través de los enlaces del pie de página.
+Orri-oineko esteken bidez, <b>beste hizkuntza batzuetan</b> eskura dezakezu wikia.
