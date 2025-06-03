@@ -5,13 +5,13 @@ Esta interface permite configurar as seguintes propiedades para a firma visible:
 - Texto a incluír na firma.
 - Rotación do texto.
 - Formato do texto, no que se poden configurar os seguintes atributos do texto:
-- Fonte.
-- Tamaño.
-- Cor.
-- Estilo.
+  - Fonte.
+  - Tamaño.
+  - Cor.
+  - Estilo.
 - Incluír imaxe.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1-gl-ES.png)
 
 A interface está composto de tres seccións. A primeira sección consta dunha vista previa aproximada de como quedarán as propiedades elixidas na área seleccionada anteriormente do documento.
 
@@ -19,11 +19,11 @@ Para incluír unha imaxe na firma débese facer click sobre esta vista previa, o
 ou a través do diálogo de selección accesible mediante o botón "Examinar".
 Para quitar unha imaxe incluída, débese facer click dereito sobre a vista previa (en caso de facer click dereito sen que se incluíu ningunha imaxe permitirá incluír en lugar de quitar).
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2-gl-ES.png)
 
 A segunda sección contén a área para introducir o texto que se desexe incluír na firma e as propiedades configurables do texto.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3-gl-ES.png)
 
 Esta área ten un texto por defecto ao iniciar o diálogo que, se non é modificado, imprimirase no PDF.
 

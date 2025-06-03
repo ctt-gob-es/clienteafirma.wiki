@@ -22,7 +22,7 @@ First, the computer should be restarted to ensure that no resources from the pre
 
 During the installation, you may be presented with an error such as the following:
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-error-1.png "AutoSign Setup Screen")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-error-1.png "AutoSign Setup Screen")
 
 If you already had AutoSign installed, check that it is not running, in which case the installer will not be able to overwrite the installation files. Close AutoSign and press the retry button. If AutoSign is not running, the file in question may be blocked by a previous execution or installation attempt. Restart your computer and try installing the application again.
 

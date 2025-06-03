@@ -5,13 +5,13 @@ Interfaze honen bidez, propietate hauek konfigura daitezke sinadura ikusgairako:
 - Sinaduran jarri beharreko testua.
 - Testuaren errotazioa.
 - Testuaren formatua; testuaren ezaugarri hauek konfigura daitezke:
-- Iturria.
-- Tamaina.
-- Kolorea.
-- Estiloa.
+  - Iturria.
+  - Tamaina.
+  - Kolorea.
+  - Estiloa.
 - Irudia erantsi.
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1-eu-ES.png)
 
 Interfazeak hiru atal ditu. Lehen atalean, dokumentuaren lehen hautatutako eremuan hautatutako propietateak nola geratuko diren azaltzen duen aurrebista dago, gutxi gorabehera.
 
@@ -19,11 +19,11 @@ Sinaduran irudi bat sartzeko, aurrebista horren gainean klik egin behar da, eta 
 edo "Arakatu" botoiaren bidez eskuragarri dagoen aukeraketa-elkarrizketaren bidez.
 Sartutako irudi bat kentzeko, aurrebistaren gainean eskuineko klik egin behar da (eskuineko klik egin eta irudirik sartu ez bada, kendu ordez sartu ahal izango da).
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2-eu-ES.png
 
 Bigarren atalak sinaduran sartu nahi den testua sartzeko eremua eta testuaren propietate konfiguragarriak ditu.
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3-eu-ES.png)
 
 Eremu honek testu bat du lehenespenez elkarrizketari ekitean, eta, aldatzen ez bada, PDFan inprimatuko da.
 

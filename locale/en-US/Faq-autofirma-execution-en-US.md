@@ -27,55 +27,55 @@ To install it in the Windows store:
 
 2. We will press the “Install certificate…” button of the dialog with the certificate information.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-1.png "Dialog with certificate information")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-1.png "Dialog with certificate information")
 
 3. We will press the “Next” button.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-2.png "Certicate Import Wizard")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-2.png "Certicate Import Wizard")
 
 4. We will select the option “Place all certificates in the next store” and press the button “Browse…”.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-3.png "Dialog with Store Selection Option")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-3.png "Dialog with Store Selection Option")
 
 5. We will select the “Trusted Root Certification Entities” store and press “Accept”.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-4.png "Dialog with Windows Internal Stores")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-4.png "Dialog with Windows Internal Stores")
 
 6. We will press the “Next” button once we have selected the store to which to import the certificate.
 
 7. We will press the “Finish” button of the new window.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-5.png "Import Summary Dialog")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-5.png "Import Summary Dialog")
 
 8. Finally, we will be shown the result of importing the certificate.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-6.png "Dialog with import result")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-6.png "Dialog with import result")
 
 To install it in the Firefox store (although it may vary depending on the version):
 
 1. We access the "Settings" option from the browser menu.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-1.png "Settings Access Option")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-1.png "Settings Access Option")
 
 2. We access the "Privacy & Security" section of the left panel.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-2.png "Privacy and Security Section")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-2.png "Privacy and Security Section")
 
 3. Go to the Security section and press the "View Certificates" button in the "Certificates" block.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-3.png "Certificates Section")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-3.png "Certificates Section")
 
 4. Go to the "Authorities" tab and click on the "Import" button.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-4.png "Certificate Store Authorities tab")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-4.png "Certificate Store Authorities tab")
 
 5. Select the file "`Autodesigne_ROOT.cer`" and press the "`Open`" button.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-5.png "Windows File Selection Dialog")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-5.png "Windows File Selection Dialog")
 
 6. Select the option "Trust this CA to identify websites" and press the "Accept" button.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-6.png "Dialog with certificate import options")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-6.png "Dialog with certificate import options")
 
 <b><u>Linux</u></b>
 
@@ -93,23 +93,23 @@ To install the certificate in Chrome, the process is as follows:
 
 1. We access the "Settings" option from the browser menu.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-1.png "Settings Access Option")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-1.png "Settings Access Option")
 
 2. Go to the "Privacy and security" section of the left panel.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-2.png "Privacy and Security Section")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-2.png "Privacy and Security Section")
 
 3. We move to the "Manage certificates" section.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-3.png "Certificate Management Option")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-3.png "Certificate Management Option")
 
 4. We access the list of certificates installed by us ("Installed by you").
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-4.png "Installed Local Certificate Screen")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-4.png "Installed Local Certificate Screen")
 
 5. Click the "Import" button in the "Trusted certificates" section.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-5.png "User Imported Certificates Panel")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-5.png "User Imported Certificates Panel")
 
 6. Select the file "Self-signed \_ROOT.cer" and press "Accept".
 
@@ -125,11 +125,11 @@ To install them in the system store:
 
 2. Open the context menu of the certificate "ROOT Autosignature" in the listing and click on the "Get information" option.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-1.png "Screen with certificates from trusted providers")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-1.png "Screen with certificates from trusted providers")
 
 3. Modify the value of the "When using this certificate" listing and select the "Always trust" option.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-2.png "Dialog with the certificate detail")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-2.png "Dialog with the certificate detail")
 
 4. Close the window and authorize the operation by inserting your user password when prompted.
 
@@ -156,7 +156,7 @@ Some older versions of Java 8 and earlier versions of Java 11 will not allow you
 
 ## Linux
 
-###Does not open the AutoSign graphical interface
+### Does not open the AutoSign graphical interface
 
 Many Linux distributions include a _headless_ version of the JRE by default. These versions do not support graphical interfaces, so the AutoSignature graphical interface cannot be opened (although you will be able to perform operations per console). If you try to open AutoSign from your system’s application launcher or if running it by console without parameters shows the warning “`You cannot create the graphical environment. The request is treated as a console call`", it is very likely to be affected by this problem.
 To solve this problem, install a full JRE version such as OpenJDK, configure it to run as the default Java version (when using the `java` command from the console) and reinstall AutoSign.

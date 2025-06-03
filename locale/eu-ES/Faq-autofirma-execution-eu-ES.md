@@ -27,55 +27,55 @@ Windows-en biltegian instalatzeko:
 
 2. Ingalaterra Sakatu “Instalatu ziurtagiria...” botoia, ziurtagiriaren informazioari buruzko elkarrizketan.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-1.png "Elkarrizketa ziurtagiriaren informazioarekin")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-1.png "Elkarrizketa ziurtagiriaren informazioarekin")
 
 3. Olaizola II Sakatu Hurrengoa botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-2.png "Ziurtatuak inportatzeko laguntzailea")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-2.png "Ziurtatuak inportatzeko laguntzailea")
 
 4. Ingalaterra Hautatu “Jarri ziurtagiri guztiak hurrengo biltegian” aukera, eta sakatu “Aztertu…” botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-3.png "Biltegia hautatzeko aukerarekin hitz egitea")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-3.png "Biltegia hautatzeko aukerarekin hitz egitea")
 
 5. Tiran +29.53 Hautatu “Konfiantzako erroko ziurtapen-erakundeak” biltegia, eta sakatu “Ados”.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-4.png "Elkarrizketa Windowseko barne-biltegiekin")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-4.png "Elkarrizketa Windowseko barne-biltegiekin")
 
 6. D.B. Ziurtagiria zein biltegira inportatu aukeratu ondoren, “Hurrengoa” botoia sakatuko dugu.
 
 7. Alemania Leiho berriko “Amaitu” botoia sakatuko dugu.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-5.png "Inportazioaren laburpena")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-5.png "Inportazioaren laburpena")
 
 8. Tiran +29.53 Azkenik, ziurtagiria inportatzearen emaitza erakutsiko zaigu.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-6.png "Elkarrizketa inportazioaren emaitzarekin")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-6.png "Elkarrizketa inportazioaren emaitzarekin")
 
 Firefox biltegian instalatzeko (bertsioaren arabera alda daiteke):
 
 1. Ingalaterra Nabigatzailearen menutik, "Ezarpenak" aukerara sartuko gara.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-1.png "Doikuntzetara sartzeko aukera")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-1.png "Doikuntzetara sartzeko aukera")
 
 2. Ingalaterra Ezkerreko paneleko "Pribatutasuna & Segurtasuna" atalera sartuko gara.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-2.png "Pribatutasuna eta segurtasuna" atala)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-2.png "Pribatutasuna eta segurtasuna" atala)
 
 3. Olaizola II Segurtasun-atalera joan, eta sakatu "Ziurtagiriak ikusi" blokeko "Ziurtagiriak" botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-3.png "Ziurtagirien atala")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-3.png "Ziurtagirien atala")
 
 4. Ingalaterra Sartu "Agintariak" fitxan, eta sakatu "Inportatu" botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-4.png "Ziurtagirien biltegiko aginteen fitxa")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-4.png "Ziurtagirien biltegiko aginteen fitxa")
 
 5. Tiran +29.53 Hautatu "`Autofirma_ROOT.cer`fitxategia, eta sakatu "`Abrir`botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-5.png "Windows-eko fitxategiak hautatzeko elkarrizketa")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-5.png "Windows-eko fitxategiak hautatzeko elkarrizketa")
 
 6. D.B. Markatu "CA honetan konfiantza izan webguneak identifikatzeko" aukera, eta sakatu "Ados" botoia.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-6.png "Elkarrizketa ziurtagiriak inportatzeko aukerekin")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-6.png "Elkarrizketa ziurtagiriak inportatzeko aukerekin")
 
 <b><u>Linux</u></b>
 
@@ -93,23 +93,23 @@ Ziurtagiria Chrome-n instalatzeko prozesua honako hau da:
 
 1. Ingalaterra Nabigatzailearen menutik, "`Ajustes`" ("`Settings`) aukerara sartuko gara.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-1.png "Doikuntzetara sartzeko aukera")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-1.png "Doikuntzetara sartzeko aukera")
 
 2. Ingalaterra Ezkerreko paneleko "`Pribatutasuna eta Segurtasuna`" ("`Privacy and security`) atalera sartuko gara.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-2.png "Pribatutasuna eta segurtasuna" atala)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-2.png "Pribatutasuna eta segurtasuna" atala)
 
 3. Olaizola II "Administrar certificados" ("Manage certificates") atalera joango gara.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-3.png "Ziurtagiriak administratzeko aukera")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-3.png "Ziurtagiriak administratzeko aukera")
 
 4. Ingalaterra Guk instalatutako ziurtagirien zerrendara sartuko gara ("`Installed by you`).
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-4.png "Instalatutako ziurtagiri lokalen pantaila")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-4.png "Instalatutako ziurtagiri lokalen pantaila")
 
 5. Tiran +29.53 Sakatu "`Importar`" ("`Import`) botoia, "`Certificados de confianza`" ("`Trusted certificates`) atalekoa.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-5.png "Erabiltzaileak inportatutako ziurtagirien panela")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-5.png "Erabiltzaileak inportatutako ziurtagirien panela")
 
 6. D.B. Hautatu "Autofirma_ROOT.cer" fitxategia, eta sakatu "`Aceptar`".
 
@@ -125,11 +125,11 @@ Sistemaren biltegian instalatzeko:
 
 2. Ingalaterra Ireki "Autofirma ROOT" ziurtagiriaren laster-menua zerrendan eta sakatu "Informazioa lortu" aukera.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-1.png "Konfiantzazko hornitzaileen ziurtagirien pantaila")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-1.png "Konfiantzazko hornitzaileen ziurtagirien pantaila")
 
 3. Olaizola II Aldatu "Ziurtagiri hau erabiltzean" zerrendaren balioa eta hautatu "Fidatu beti" aukera.
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-2.png "Elkarrizketa ziurtagiriaren xehetasunarekin")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-2.png "Elkarrizketa ziurtagiriaren xehetasunarekin")
 
 4. Ingalaterra Itxi leihoa eta baimendu eragiketa erabiltzaile-pasahitza sartuz eskatzen dizutenean.
 
@@ -156,7 +156,7 @@ Java 8ren bertsio zahar batzuek eta Java 11ren lehen bertsioek ez dute utziko Wi
 
 ## Linux
 
-###Ez da Autofirmaren interfaze grafikoa irekitzen
+### Ez da Autofirmaren interfaze grafikoa irekitzen
 
 Linuxen banaketa askok JREren _headless_ bertsioa dute lehenespenez. Bertsio horiek ez dute interfaze grafikorik onartzen; beraz, Autofirmaren interfaze grafikoa ezingo da ireki (nahiz eta kontsola bidezko eragiketak egin ahal izango dituen). Sistemako aplikazio-jaurtitzailetik Autofirma irekitzen saiatzen bazara edo parametrorik gabe kontsolaren bidez exekutatzean ohar hau bistaratzen bada: “`Ezin da ingurune grafikoa sortu. Eskaera kontsola bidezko dei gisa tratatzen da”, oso litekeena da arazo honek eragina izatea.
 Arazo hori konpontzeko, instalatu OpenJDK-ren JRE bertsio osoa, konfiguratu Javaren bertsio lehenetsi gisa exekutatzeko (kontsolatik `java`komandoa erabiltzean) eta instalatu Autofirma.

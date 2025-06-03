@@ -5,13 +5,13 @@ Aquesta interfície permet configurar les següents propietats per a la signatur
 - Text a incloure en la signatura.
 - Rotació del text.
 - Format del text, en el qual es poden configurar els següents atributs del text:
-- Font.
-- Grandària.
-- Color.
-- Estil.
+  - Font.
+  - Grandària.
+  - Color.
+  - Estil.
 - Incloure imatge.
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1-ca-ES.png)
 
 La interfície està composta de tres seccions. La primera secció consta d'una vista prèvia aproximada de com quedaran les propietats triades en l'àrea seleccionada anteriorment del document.
 
@@ -19,11 +19,11 @@ Per a incloure una imatge en la signatura s'ha de fer clic sobre aquesta vista p
 o a través del diàleg de selecció accessible mitjançant el botó "Examinar".
 Per a llevar una imatge inclosa, s'ha de fer clic dret sobre la vista prèvia (en cas de fer clic dret sense que s'hagi inclòs cap imatge permetrà incloure en lloc de llevar).
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2-ca-ES.png)
 
 La segona secció conté l'àrea per a introduir el text que es desitgi incloure en la signatura i les propietats configurables del text.
 
-![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3-ca-ES.png)
 
 Aquest àrea té un text per defecte en iniciar el diàleg que, si no és modificat, s'imprimirà en el PDF.
 

@@ -5,13 +5,13 @@ This interface allows you to configure the following properties for the visible 
 - Text to be included in the signature.
 - Rotation of the text.
 - Text format, in which the following text attributes can be configured:
-- Source.
-- Size.
-- Color.
-- Style.
+  - Source.
+  - Size.
+  - Color.
+  - Style.
 - Include image.
 
-![](https://raw.githubusercontent.com/ctt*gob*es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop*panelpdf*1.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-1-en-US.png)
 
 The interface is composed of three sections. The first section consists of an approximate preview of how the chosen properties will look in the previously selected area of the document.
 
@@ -19,11 +19,11 @@ To include an image in the signature you must click on this preview, which will 
 or through the selection dialog accessible by the "Browse" button.
 To remove an included image, you must right*click on the preview (if you right*click without any image being included you will allow to include rather than remove).
 
-![](https://raw.githubusercontent.com/ctt*gob*es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop*panelpdf*2.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-2-en-US.png)
 
 The second section contains the area for entering the text that you want to include in the signature and the configurable properties of the text.
 
-![](https://raw.githubusercontent.com/ctt*gob*es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop*panelpdf*3.png)
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/desktop-panelpdf-3-en-US.png)
 
 This area has a default text when you start the dialog that, if not modified, will be printed in the PDF.
 
