@@ -2,7 +2,7 @@
 
 ## Orokorra
 
-###Autofirma instalatzean, SSL konfiantza-ziurtagirien instalazioak huts egiten du
+### Autofirma instalatzean, SSL konfiantza-ziurtagirien instalazioak huts egiten du
 
 Autofirmak administratzaile-baimenak behar ditu instalatzeko eta SSL konfiantza-ziurtagiria txertatzeko online izapideetan sinadurak funtziona dezan. Ziurtagiriak instalatzeko prozesuak huts egiten badu, sartu Autofirmaren instalazioa konpontzeko atalera (“Herramientas” menua -> “Restaurar la instalación”) eta exekutatu berriz instalatzeko prozesua.
 Ziurtagirien instalazioak Firefox-en bakarrik huts egiten badu, baloratu Firefox-ek sistemaren biltegian duen konfiantza aktibatzeko aukera. Hori egin dezakezu Windows eta macOS sistemetako instalazioa instalatzean edo berrezartze-prozesuan.
@@ -14,7 +14,8 @@ Autofirma instalatzen den bitartean, web nabigatzaileen eta aplikazioaren arteko
 
 ## Windows
 
-###Instalatzaileak adierazten du Autofirmaren bertsioa instalatuta dagoela edo bertsio berriago bat dagoela
+### Instalatzaileak adierazten du Autofirmaren bertsioa instalatuta dagoela edo bertsio berriago bat dagoela
+
 Autofirma desinstalatzean, sistemako erregistro-sarrera egoiliarrak uzten dituen erroreren bat gerta daiteke, Autofirmak sisteman instalatuta jarraitzen duela pentsaraziko duena. Kasu horietan, baliteke Autofirma jada ez agertzea instalatutako programen zerrendan, baina Autofirma berriro instalatzen saiatzen zarenean, jakinaraztea bertsio berriago bat edo aplikazioaren bertsio bera instalatuta dagoela.
 Lehenik eta behin, ekipoa berrabiarazi behar da, aurreko instalazioko baliabiderik ez dela erabiltzen ziurtatzeko. Berrabiarazi ondoren, Autofirmaren instalatutako bertsioa agertzen ez bada eta EXE instalatzailetik bertsio berria instalatu ezin bada, saiatu Autofirmaren MSI instalatzailea erabiltzen. Horrek bertsio berria instalatzera behartuko du.
 
@@ -22,11 +23,11 @@ Lehenik eta behin, ekipoa berrabiarazi behar da, aurreko instalazioko baliabider
 
 Baliteke instalazioan zehar honelako errore bat agertzea:
 
-! [](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-error-1.png "Autofirma instalatzeko pantaila")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-error-1.png "Autofirma instalatzeko pantaila")
 
 Autofirma lehendik instalatuta baduzu, egiaztatu ez dela exekutatzen ari. Kasu horretan, instalatzaileak ezingo ditu gainidatzi instalazio-fitxategiak. Itxi Autofirma eta sakatu Saiatu berriro botoia. Autofirma exekutatzen ari ez bada, baliteke fitxategia blokeatuta egotea, aurrez exekutatu delako edo instalatzeko ahalegina egin delako. Berrabiarazi ekipoa eta saiatu aplikazioa berriro instalatzen.
 
-###Instalazioa blokeatuta geratzen da
+### Instalazioa blokeatuta geratzen da
 
 Windows-eko Autofirmaren instalazioa blokeatuta gera daiteke honelako pantaila bat erakutsiz:
 
@@ -35,11 +36,11 @@ Ziurtatu Autofirma itxi duzula mahaigaineko interfazea irekita baduzu, edo fresk
 
 ## Linux
 
-###Sistemaren pakete-kudeatzailearekin RPM paketea instalatzean, “`Error interna`mezua bistaratzen da
+### Sistemaren pakete-kudeatzailearekin RPM paketea instalatzean, “`Error interna`mezua bistaratzen da
 
 Baliteke sinaduraren PGP gakoa konfiantzazko biltegira inportatu ez izana. Jarraitu 4.2.2.1 Instalatzailearen PGP gako publikotik inportatzea PGP gakoa inportatzeko ataleko jarraibideei.
 
-###RPM paketea kontsolatik instalatzeak “NOKEY” errorea erakusten du
+### RPM paketea kontsolatik instalatzeak “NOKEY” errorea erakusten du
 
-Instalatzailea sinatuta dagoela baina gakoa sisteman inportatu ez dela detektatzen denean bistaratzen da “`NOKEY`mezua. Sistemaren arabera, baliteke instalatzaileak instalazio-prozesuarekin jarraitzea edo ez mezua erakutsi ondoren.
+"`NOKEY`" mezua bistaratzen da instalatzailea sinatuta dagoela detektatzen denean, baina gakoa sistemara inportatu ez denean. Sistemaren arabera, baliteke instalatzaileak instalazio-prozesuarekin jarraitzea edo ez mezua erakutsi ondoren.
 Instalatzaileak ez badu instalazioa osatzen, saiatu sinadura-gakoa sisteman inportatzen eta instalazio-prozesua errepikatzen. PGP gakoa nola inportatu kontsulta dezakezu 4.2.2.1 Instalatzailearen PGP gako publikoaren inportazioa atalean.

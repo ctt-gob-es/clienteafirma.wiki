@@ -2,28 +2,28 @@
 
 ## General
 
-### AutoSign does not open when running signatures from the browser
+### Autofirma does not open when running signatures from the browser
 
-If AutoSignature does not start when a signing operation starts from the web browser or if your _splash_ image is displayed but then the operation does not run, the problem may be that your web browser cannot communicate correctly with AutoSignature.
+If Autofirma does not start when a signing operation starts from the web browser or if your _splash_ image is displayed but then the operation does not run, the problem may be that your web browser cannot communicate correctly with Autofirma.
 
-Self-signature and the web browser are communicated through a websocket opened by the application and encrypted with an electronic certificate. If this electronic certificate is not found in the application's trusted certificate list, the browser will not be able to establish the connection and send the signing order to Automarca. To resolve this issue, first verify that AutoSignature is installed on your computer. If it is, open the application and run the installation restore function (Menu “`Tools`” -> “`Restore installation`”).
+Self-signature and the web browser are communicated through a websocket opened by the application and encrypted with an electronic certificate. If this electronic certificate is not found in the application's trusted certificate list, the browser will not be able to establish the connection and send the signing order to Autofirma. To resolve this issue, first verify that Autofirma is installed on your computer. If it is, open the application and run the installation restore function (Menu “`Tools`” -> “`Restore installation`”).
 
-In case the connection restore fails, you can manually install the user's trust certificates. To do this, first locate the file "`Automarca _ROOT.cer`" in your system and install it in the trusted store that uses your browser.
+In case the connection restore fails, you can manually install the user's trust certificates. To do this, first locate the file "`Automarca_ROOT.cer`" in your system and install it in the trusted store that uses your browser.
 
 <b><u>Windows</u></b>
 
-Find the file "`Autosignatures _ROOT.cer`" in the directory:
+Find the file "`Autofirma_ROOT.cer`" in the directory:
 
-- C:\ProgramData\AutoSignature
+- C:\ProgramData\Autofirma
 
-If it is not in the previous directory, look for it in the AutoSignature installation directory. By default:
+If it is not in the previous directory, look for it in the Autofirma installation directory. By default:
 
-- C:\Program Files\AutoSign (On 64-bit computers)
-- C:\Program Files (x86)\AutoSign (On 32-bit computers)
+- C:\Program Files\Autofirma (On 64-bit computers)
+- C:\Program Files (x86)\Autofirma (On 32-bit computers)
 
 To install it in the Windows store:
 
-1. We will double-click on the file "`Self-Signatures _ROOT.cer`".
+1. We will double-click on the file "`Autofirma_ROOT.cer`".
 
 2. We will press the “Install certificate…” button of the dialog with the certificate information.
 
@@ -69,7 +69,7 @@ To install it in the Firefox store (although it may vary depending on the versio
 
 ![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-4.png "Certificate Store Authorities tab")
 
-5. Select the file "`Autodesigne_ROOT.cer`" and press the "`Open`" button.
+5. Select the file "`Autofirma_ROOT.cer`" and press the "`Open`" button.
 
 ![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-5.png "Windows File Selection Dialog")
 
@@ -79,13 +79,13 @@ To install it in the Firefox store (although it may vary depending on the versio
 
 <b><u>Linux</u></b>
 
-Find the file "`Autosignatures _ROOT.cer`" in the directory:
+Find the file "`Autofirma_ROOT.cer`" in the directory:
 
-- $HOME/.affirms/Self-Signing
+- $HOME/.afirma/Autofirma
 
-If it is not in the previous directory, look for it in the AutoSignature installation directory. By default:
+If it is not in the previous directory, look for it in the Autofirma installation directory. By default:
 
-- /usr/lib/AutoMarca/
+- /usr/lib/Autofirma/
 
 To install it in the Firefox store, the process is analogous to that used in Windows. Follow the instructions listed above.
 
@@ -111,19 +111,19 @@ To install the certificate in Chrome, the process is as follows:
 
 ![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-5.png "User Imported Certificates Panel")
 
-6. Select the file "Self-signed \_ROOT.cer" and press "Accept".
+6. Select the file "Autofirma_ROOT.cer" and press "Accept".
 
 <b><u>macOS</u></b>
 
-Find the "`Autosign _ROOT.cer`" and "`autofirma.cer`" files in the directory:
+Find the "`Autofirma_ROOT.cer`" and "`autofirma.cer`" files in the directory:
 
-- $HOME/Library/Application Support/Self-Signing
+- $HOME/Library/Application Support/Autofirma
 
 To install them in the system store:
 
-1. Double-click on the file "`Autoscribe _ROOT.cer`" and insert your password to allow the import into the keychain of the system.
+1. Double-click on the file "`Autofirma_ROOT.cer`" and insert your password to allow the import into the keychain of the system.
 
-2. Open the context menu of the certificate "ROOT Autosignature" in the listing and click on the "Get information" option.
+2. Open the context menu of the certificate "ROOT Autofirma" in the listing and click on the "Get information" option.
 
 ![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-1.png "Screen with certificates from trusted providers")
 
@@ -141,7 +141,7 @@ To install it in the Firefox store, the process is analogous to that used in Win
 
 ### Error when importing configuration options from a file
 
-If you generate a configuration file for importing the configuration options in AutoSign and when importing it shows the error message “`The preferences file is invalid, no change will be made in the configuration`”, it is likely that the file used is not a valid XML or that has some coding problem. Verify that your configuration file is well formed and that the encoding used is correct.
+If you generate a configuration file for importing the configuration options in Autofirma and when importing it shows the error message “`The preferences file is invalid, no change will be made in the configuration`”, it is likely that the file used is not a valid XML or that has some coding problem. Verify that your configuration file is well formed and that the encoding used is correct.
 
 ## Windows
 
@@ -152,19 +152,19 @@ Some older versions of Java 8 and earlier versions of Java 11 will not allow you
 - You are running Java 21 or higher or at least a recent version of Java 8 or 11. You can check this from the “About” panel of Self-Signature.
 - That your certificate is not expired.
 - That in the Windows certificate listing appears that your certificate has a private key associated with it.
-  If your certificate appears when you use AutoSign directly, but not when you upload it from a web process, it is likely that the process is limiting what type of certificates can be used to sign the process and that your certificate is not among those allowed.
+  If your certificate appears when you use Autofirma directly, but not when you upload it from a web process, it is likely that the process is limiting what type of certificates can be used to sign the process and that your certificate is not among those allowed.
 
 ## Linux
 
-### Does not open the AutoSign graphical interface
+### Does not open the Autofirma graphical interface
 
-Many Linux distributions include a _headless_ version of the JRE by default. These versions do not support graphical interfaces, so the AutoSignature graphical interface cannot be opened (although you will be able to perform operations per console). If you try to open AutoSign from your system’s application launcher or if running it by console without parameters shows the warning “`You cannot create the graphical environment. The request is treated as a console call`", it is very likely to be affected by this problem.
-To solve this problem, install a full JRE version such as OpenJDK, configure it to run as the default Java version (when using the `java` command from the console) and reinstall AutoSign.
+Many Linux distributions include a _headless_ version of the JRE by default. These versions do not support graphical interfaces, so the Autofirma graphical interface cannot be opened (although you will be able to perform operations per console). If you try to open Autofirma from your system’s application launcher or if running it by console without parameters shows the warning “`You cannot create the graphical environment. The request is treated as a console call`", it is very likely to be affected by this problem.
+To solve this problem, install a full JRE version such as OpenJDK, configure it to run as the default Java version (when using the `java` command from the console) and reinstall Autofirma.
 
-### Self-Signing Help Doesn't Open
+### Autofirma Help Doesn't Open
 
-In certain environments it may happen that when viewing the help of the AutoFirm graphic interface the Firefox browser is opened and indicates that the page is not found or cannot be opened. The problem is due to the version of Firefox used, which does not allow you to open web pages on disk. It is known, for example, that this happens with the version of Firefox included by default in some versions of Ubuntu (confirmed in Ubuntu 22.04).
-You can see the help of Automarca by opening from another browser the same page that you are trying to open, changing your default browser for another or replacing the pre-installed version of Firefox with the official version.
+In certain environments it may happen that when viewing the help of the AutoFirma graphic interface the Firefox browser is opened and indicates that the page is not found or cannot be opened. The problem is due to the version of Firefox used, which does not allow you to open web pages on disk. It is known, for example, that this happens with the version of Firefox included by default in some versions of Ubuntu (confirmed in Ubuntu 22.04).
+You can see the help of Autofirma by opening from another browser the same page that you are trying to open, changing your default browser for another or replacing the pre-installed version of Firefox with the official version.
 
 ## macOS
 
@@ -174,4 +174,4 @@ The behavior is correct. Starting with macOS Sequoia 15.3.2, the operating syste
 
 ### Does not display the title of the upload and save file dialogs on macOS
 
-New versions of macOS omit the title of file upload and save dialogs. In the event that the integrator delegates the selection and saving of generated signatures to Automarca, he should be careful to inform the user of this so that at all times he knows what operation he is performing (loading of a data file for signature, loading of a signature file for co-signature/counter-signature, saving of a generated signature…).
+New versions of macOS omit the title of file upload and save dialogs. In the event that the integrator delegates the selection and saving of generated signatures to Autofirma, he should be careful to inform the user of this so that at all times he knows what operation he is performing (loading of a data file for signature, loading of a signature file for co-signature/counter-signature, saving of a generated signature…).

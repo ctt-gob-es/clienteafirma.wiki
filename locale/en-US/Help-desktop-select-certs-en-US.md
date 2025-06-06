@@ -24,8 +24,8 @@ In turn, the certificate line has the following elements:
 
 The first element, the certificate icon, will be displayed with different appearance depending on the state of the certificate’s validity period:
 
-![Certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Certificate icon") **Certificate in period of validity. **
+![Certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Certificate icon") **Certificate in period of validity.**
 
-![Certificate icon with warning](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Certificate icon with warning") **Certificate about to expire. **
+![Certificate icon with warning](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Certificate icon with warning") **Certificate about to expire.**
 
-![Expired certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Expired certificate icon") **Expired or not yet valid certificate. The application may configure that these types of certificates are not displayed. **
+![Expired certificate icon](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Expired certificate icon") **Expired or not yet valid certificate. The application may configure that these types of certificates are not displayed.**

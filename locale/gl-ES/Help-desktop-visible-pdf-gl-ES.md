@@ -30,6 +30,7 @@ Esta área ten un texto por defecto ao iniciar o diálogo que, se non é modific
 O texto pode incluír unha serie de palabras crave que serán substituídas polos textos apropiados do titular ou emisor do certificado de firma:
 
 - `$$SUBJECTCN$$`: Nome común (CN, Common Name) dentro do X.500 Principal do titular do certificado de firma.
+
 - `$$ISSUERCN$$`: Nome común (CN, Common Name) dentro do X.500 Principal do emisor do certificado de firma.
 
 - `$$CERTSERIAL$$`: Número de serie do certificado de firma.

@@ -11,7 +11,7 @@
 - **[Certificate Selection Dialog](/ctt-gob-es/clienteafirma/wiki/Help-desktop-select-certs-en-US)**
 - **[Visible PDF Signature](/ctt-gob-es/clienteafirma/wiki/Help-desktop-visible-pdf-en-US)**
 - **[Importing Certificates into the iOS Application](/ctt-gob-es/clienteafirma/wiki/Help-ios-import-certs-en-US)**
-- **[Signature Configuration Properties](/ctt-gob-es/clienteafirma/wiki/Help-ios-import-certs-en-US)**
+- **[Signature Configuration Properties](/ctt-gob-es/clienteafirma/wiki/Help-web-extraparams-en-US)**
 
 ## Known Issues
 

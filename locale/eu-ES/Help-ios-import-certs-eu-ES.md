@@ -4,19 +4,19 @@ iOS gailuek gako-biltegi bat dute, eta bertan erabiltzailearen ziurtagiriak gord
 
 Alderdi hori konpontzeko, Autofirma App-ek sinadura-ziurtagiriak zuzenean aplikaziora inportatzeko aukera ematen du, ondoren ziurtagiri horiek sinatzeko erabili ahal izateko. Autofirma Appen ziurtagiriak inportatzeko, jarraitu jarraibide hauei:
 
-1. Ingalaterra Bidali zure gako-biltegia (.pfx/.p12) zure gailura posta elektroniko bidez edo igo gailutik sarbidea duzun hodeiko ostaturen batera.
+1. Bidali zure gako-biltegia (.pfx/.p12) zure gailura posta elektroniko bidez edo igo gailutik sarbidea duzun hodeiko ostaturen batera.
 
-2. Ingalaterra Sakatu Autofirma App-en pantaila nagusiko "Gehitu ziurtagiri berria" botoia.
+2. Sakatu Autofirma App-en pantaila nagusiko "Gehitu ziurtagiri berria" botoia.
 
 ![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-1.png "App iOS autofirmaren pantaila nagusia")
 
-3. Olaizola II Joan laguntzailearen pantailetara eta sakatu "Gehitu ziurtagiria" botoia.
+3. Joan laguntzailearen pantailetara eta sakatu "Gehitu ziurtagiria" botoia.
 
 ![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-2.png "Ziurtagiriak inportatzeko laguntzailea")
 
-4. Ingalaterra Hautatu aplikazioan inportatu nahi duzun ziurtagiria duen fitxategia.
+4. Hautatu aplikazioan inportatu nahi duzun ziurtagiria duen fitxategia.
 
-5. Tiran +29.53 Sartu inportatu nahi duzun biltegiaren pasahitza.
+5. Sartu inportatu nahi duzun biltegiaren pasahitza.
 
 ![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/help/ios-import-ca-3.png "Aplikazioaren pasahitza sartzeko pantaila")
 

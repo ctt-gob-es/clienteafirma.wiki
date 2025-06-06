@@ -24,8 +24,8 @@ Estas partes do diálogo son:
 
 O primeiro elemento, a icona do certificado, mostrarase con distinta aparencia segundo o estado do período de validez do certificado:
 
-![Icona do certificado](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-certdialog-icon-1.png "Icona do certificado") **Certificado en período de validez.**
+![Icona do certificado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-1.png "Icona do certificado") **Certificado en período de validez.**
 
-![Icona de certificado con advertencia](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-certdialog-icon-2.png "Icona de certificado con advertencia") **Certificado próximo a caducar.**
+![Icona de certificado con advertencia](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-2.png "Icona de certificado con advertencia") **Certificado próximo a caducar.**
 
-![Icona de certificado caducado](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-certdialog-icon-3.png "Icona de certificado caducado") **Certificado caducado ou aínda non válido. É posible que a aplicación configure que non se mostren este tipo de certificados.**
+![Icona de certificado caducado](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-certdialog-icon-3.png "Icona de certificado caducado") **Certificado caducado ou aínda non válido. É posible que a aplicación configure que non se mostren este tipo de certificados.**

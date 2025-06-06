@@ -27,55 +27,55 @@ Para instalar no almacén de Windows:
 
 2. Pulsaremos o botón “Instalar certificado…” do diálogo coa información do certificado.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-import-ca-1.png "Diálogo coa información do certificado")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-1.png "Diálogo coa información do certificado")
 
 3. Pulsaremos o botón “Seguinte”.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-import-ca-2.png "Asistente de importación de certicados")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-2.png "Asistente de importación de certicados")
 
 4. Seleccionaremos a opción “Colocar todos os certificados no seguinte almacén” e pulsaremos o botón “Examinar…”.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-import-ca-3.png "Diálogo coa opción de selección do almacén")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-3.png "Diálogo coa opción de selección do almacén")
 
 5. Seleccionaremos o almacén “Entidades de certificación raíz de confianza” e pulsaremos “Aceptar”.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-import-ca-4.png "Diálogo cos almacéns internos de Windows")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-4.png "Diálogo cos almacéns internos de Windows")
 
 6. Pulsaremos o botón “Seguinte” unha vez seleccionamos o almacén ao que importar o certifciado.
 
 7. Pulsaremos o botón “Finalizar” da nova xanela.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-import-ca-5.png "Diálogo resumen da importación")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-5.png "Diálogo resumen da importación")
 
 8. Finalmente, mostrarásenos o resultado de importar o certificado.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-import-ca-6.png "Diálogo con resultado da importación")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-import-ca-6.png "Diálogo con resultado da importación")
 
 Para instalar no almacén de Firefox (aínda que pode variar segundo a versión):
 
 1. Accedemos á opción de "`Axustes`" desde o menú do navegador.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-firefox-import-ca-1.png "Opción de acceso a Axustes")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-1.png "Opción de acceso a Axustes")
 
 2. Accedemos á apartado "`Privacidade & Seguridade`" do panel da esquerda.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-firefox-import-ca-2.png "Apartado Privacidade e Seguridade")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-2.png "Apartado Privacidade e Seguridade")
 
 3. Desprazámonos á sección Seguridade e pulsamos o botón "`Ver certificados`" do bloque "`Certificados`".
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-firefox-import-ca-3.png "Sección Certificados")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-3.png "Sección Certificados")
 
 4. Accedemos á pestana "`Autoridades`" e pulsamos o botón "`Importar`".
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-firefox-import-ca-4.png "Pestana Autoridades do almacén de certificados")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-4.png "Pestana Autoridades do almacén de certificados")
 
 5. Seleccionamos o ficheiro "`Autofirma_ROOT.cer`" e pulsamos o botón "`Abrir`".
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-firefox-import-ca-5.png "Diálogo de selección de ficheiros de Windows")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-5.png "Diálogo de selección de ficheiros de Windows")
 
 6. Marcamos a opción "`Confiar neste CA para identificar sitios web`" e pulsamos o botón "`Aceptar`".
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-windows-firefox-import-ca-6.png "Diálogo coas opcións de importación de certificados")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-windows-firefox-import-ca-6.png "Diálogo coas opcións de importación de certificados")
 
 <b><ou>Linux</ou></b>
 
@@ -93,23 +93,23 @@ Para instalar o certificado en Chrome, o proceso é o seguinte:
 
 1. Accedemos á opción de "`Axustes`" ("`Settings`") desde o menú do navegador.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-linux-chrome-import-ca-1.png "Opción de acceso a Axustes")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-1.png "Opción de acceso a Axustes")
 
 2. Accedemos á apartado "`Privacidade e Seguridade`" ("`Privacy and security`") do panel da esquerda.
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-linux-chrome-import-ca-2.png "Apartado Privacidade e Seguridade")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-2.png "Apartado Privacidade e Seguridade")
 
 3. Desprazámonos á sección "`Administrar certificados`" ("`Manage certificates`").
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-linux-chrome-import-ca-3.png "Opción de administración de certificados")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-3.png "Opción de administración de certificados")
 
 4. Accedemos á listaxe de certificados instalados por nós ("`Installed by you`").
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-linux-chrome-import-ca-4.png "Pantalla de certificados locais instalados")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-4.png "Pantalla de certificados locais instalados")
 
 5. Pulsamos o botón "`Importar`" ("`Import`") da sección "`Certificados de confianza`" ("`Trusted certificates`").
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-linux-chrome-import-ca-5.png "Panel de certificados importados polo usuario")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-linux-chrome-import-ca-5.png "Panel de certificados importados polo usuario")
 
 6. Seleccionamos o ficheiro "Autofirma_ROOT.cer" e pulsamos "`Aceptar`".
 
@@ -125,11 +125,11 @@ Para instalalos no almacén do sistema:
 
 2. Abra o menú contextual do certificado "Autofirma ROOT" na listaxe e pulse na opción "Obter información".
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-macos-import-ca-1.png "Pantalla cos certificados dos provedores de confianza")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-1.png "Pantalla cos certificados dos provedores de confianza")
 
 3. Modifique o valor da listaxe "Ao utilizar este certificado" e seleccione a opción "Confiar sempre".
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/xarede/help/desktop-macos-import-ca-2.png "Diálogo co detalle do certificado")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/shared/help/desktop-macos-import-ca-2.png "Diálogo co detalle do certificado")
 
 4. Peche a xanela e autorice a operación inserindo o seu contrasinal de usuario cando se lle pida.
 
@@ -149,7 +149,7 @@ Se xerase un ficheiro de configuración para a importación das opcións de conf
 
 Algunhas versións antigas de Java 8 e as primeiras versións de Java 11 non permitirán cargar certificados de curva elíptica do almacén de Windows. Se non se lle mostran os seus certificados no almacén comprobe:
 
-- Que se está executando java 21 ou superior ou, polo menos unha versión recente de Java 8 ou 11. Pode consultar isto desde o panel “`Acerca de`” de Autofirma.
+- Que se está executando Java 21 ou superior ou, polo menos unha versión recente de Java 8 ou 11. Pode consultar isto desde o panel “`Acerca de`” de Autofirma.
 - Que o seu certificado non está caducado.
 - Que na listaxe de certificado de Windows aparece que o seu certificado ten asociado unha clave privada.
   Se o seu certificado aparece ao usar directamente Autofirma, pero non ao cargalo desde un trámite web, é probable que o trámite estea a limitar que tipo de certificados poden usarse para asinar o trámite e que o seu certificado non se atope entre os permitidos.

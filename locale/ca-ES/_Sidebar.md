@@ -19,4 +19,4 @@
 - **[Execució](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-execution-ca-ES)**
 - **[Targetes intel·ligents](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-general-ca-ES)**
 - **[DNI Electrònic](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-dnie-ca-ES)**
-- **[FNMT CERES i empleat públic](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-cets-ca-ES)**
+- **[FNMT CERES i empleat públic](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-ceres-ca-ES)**

@@ -17,6 +17,6 @@
 
 - **[Instalación](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-installation-gl-ES)**
 - **[Execución](/ctt-gob-es/clienteafirma/wiki/Faq-autofirma-execution-gl-ES)**
-- **[Cartóns intelixentes](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-xeneral-gl-ES)**
+- **[Cartóns intelixentes](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-general-gl-ES)**
 - **[DNI Electrónico](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-dnie-gl-ES)**
 - **[FNMT CES e empregado público](/ctt-gob-es/clienteafirma/wiki/Faq-smartcards-ceres-gl-ES)**

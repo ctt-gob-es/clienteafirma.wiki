@@ -30,6 +30,7 @@ Este àrea té un text per defecte en iniciar el diàleg que, si no és modifica
 El text pot incloure una sèrie de paraules clau que seran substituïdes pels textos apropiats del titular o emissor del certificat de signatura:
 
 - `$$SUBJECTCN$$`: Nom comú (CN, Common Name) dins del X.500 Principal del titular del certificat de signatura.
+
 - `$$ISSUERCN$$`: Nom comú (CN, Common Name) dins del X.500 Principal de l'emissor del certificat de signatura.
 
 - `$$CERTSERIAL$$`: Número de sèrie del certificat de signatura.

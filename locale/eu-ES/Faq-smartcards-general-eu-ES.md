@@ -20,7 +20,7 @@ Kontuan izan Autofirma edo sinadura eskatzen duen web aplikazioa erabiltzaileari
 
 ### Errorea: “Gakoen multzoa ez da existitzen” Windowseko gakoen biltegiarekin sinatzean
 
-Batzuetan, txartel adimendunak erabiltzen direnean, Windows-en sinatzean, eragiketa errorearekin amaitzen da, eta kontsolan mezu hau bistaratzen da: “`Gakoen multzoa ez da existitzen`edo “`Keyset does not exist” sistema eragilea ingelesez badago.
+Batzuetan, txartel adimendunak erabiltzen direnean, Windows-en sinatzean, eragiketa errorearekin amaitzen da, eta kontsolan mezu hau bistaratzen da: “`Gakoen multzoa ez da existitzen` edo “`Keyset does not exist`” sistema eragilea ingelesez badago.
 
 Arazo hori Windowsen edozein bertsiotan gerta daiteke, baina Windows XPn ohikoagoa da, baina ez du konponbiderik. Izan ere, Java ezin da CAPI kontrolatzaileekin (CSP, MiniDriver, etab.) bateratu. zure txartel adimenduna.
 

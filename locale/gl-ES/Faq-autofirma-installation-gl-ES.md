@@ -23,7 +23,7 @@ Primeiramente, deberíase reiniciar o equipo para asegurar que ningún recurso d
 
 É posible que durante a instalación móstreselle un erro como o que segue:
 
-![](https://raw.githubusercontent.com/ctt-gob-é/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-erro-1.png "Pantalla de instalación de Autofirma")
+![](https://raw.githubusercontent.com/ctt-gob-es/clienteafirma/refs/heads/master/media/wiki/resources/faq/desktop-windows-installation-error-1.png "Pantalla de instalación de Autofirma")
 
 Se xa tiña instalado Autofirma, comprobe que este non se está executando, nese caso o instalador non poderá sobreescribir os ficheiros de instalación. Peche Autofirma e pulse o botón reintentar. Se Autofirma non se está executando, é posible que o arquivo en cuestión atópese bloqueado por unha execución ou intento de instalación previo. Reinicie o seu equipo e probe a instalar novamente a aplicación.
 

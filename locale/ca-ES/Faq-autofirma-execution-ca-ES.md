@@ -149,7 +149,7 @@ Si generés un fitxer de configuració per a la importació de les opcions de co
 
 Algunes versions antigues de Java 8 i les primeres versions de Java 11 no permetran carregar certificats de corba el·líptica del magatzem de Windows. Si no se li mostren els seus certificats en el magatzem comprovi:
 
-- Que s'està executant java 21 o superior o, almenys una versió recent de Java 8 o 11. Pot consultar això des del panell “`Sobre`” d'Autofirma.
+- Que s'està executant Java 21 o superior o, almenys una versió recent de Java 8 o 11. Pot consultar això des del panell “`Sobre`” d'Autofirma.
 - Que el seu certificat no està caducat.
 - Que en el llistat de certificat de Windows apareix que el seu certificat té associat una clau privada.
   Si el seu certificat apareix en usar directament Autofirma, però no en carregar-lo des d'un tràmit web, és probable que el tràmit estigui limitant quin tipus de certificats poden usar-se per a signar el tràmit i que el seu certificat no es trobi entre els permesos.

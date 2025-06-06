@@ -1,8 +1,8 @@
-# Cuestións genericas relacionadas con cartóns intelixentes
+# Cuestións genericas relacionadas con tarxetas intelixentes
 
 ## Xeneral
 
-### Detección da inserción e extracción de cartóns
+### Detección da inserción e extracción de tarxetas
 
 Ás veces pode ocorrer que o navegador non detecta a extracción ou introdución un cartón intelixente no lector, polo que, se non introducimos o cartón previamente a que se arrinque Autofirma, non se atopará o certificado.
 
@@ -20,7 +20,7 @@ Teña en conta tamén que Autofirma ou a aplicación web que solicita a firma po
 
 ### Erro “O conxunto de claves non existe” ao asinar co almacén de claves de Windows
 
-En certas ocasións, cando se usan cartóns intelixentes, ao asinar en Windows, a operación finaliza con erro e móstrase en consola a mensaxe “`O conxunto de claves non existe`” (ou “`Keyset does not exist`” se llo sistema operativo está en inglés).
+En certas ocasións, cando se usan tarxetas intelixentes, ao asinar en Windows, a operación finaliza con erro e móstrase en consola a mensaxe “`O conxunto de claves non existe`” (ou “`Keyset does not exist`” se llo sistema operativo está en inglés).
 
 Este problema, que se ben pode darse en calquera versión de Windows é máis común en Windows XP, non ten solución, e débese a unha incompatibilidade de Java cos controladores CAPI (CSP, MiniDriver, etc.) do seu cartón intelixente.
 
@@ -30,8 +30,8 @@ No caso de que o problema persista, abra unha incidencia contra o provedor deste
 
 # macOS
 
-### Non se detectan cartóns intelixentes en macOS
+### Non se detectan tarxetas intelixentes en macOS
 
-Moitos cartóns intelixentes non dispoñen dos controladores necesarios para o seu uso a través do llavero de Apple (almacén utilizado por Autofirma cando se usa a través de Safari, Chrome ou como aplicación de escritorio). No caso concreto do DNIe e os cartóns CES, Autofirma é capaz de utilizar por medio de JMulticard, o controlador Java que incorpora, pero co resto dos cartóns non é posible.
+Moitos tarxetas intelixentes non dispoñen dos controladores necesarios para o seu uso a través do llavero de Apple (almacén utilizado por Autofirma cando se usa a través de Safari, Chrome ou como aplicación de escritorio). No caso concreto do DNIe e os tarxetas CES, Autofirma é capaz de utilizar por medio de JMulticard, o controlador Java que incorpora, pero co resto dos tarxetas non é posible.
 
-Para utilizar cartóns criptográficos en macOS, instale os seus controladores PKCS#11 como dispositivos de seguridade en Mozilla Firefox e utilice Autofirma a través deste navegador.
+Para utilizar tarxetas criptográficas en macOS, instale os seus controladores PKCS#11 como dispositivos de seguridade en Mozilla Firefox e utilice Autofirma a través deste navegador.

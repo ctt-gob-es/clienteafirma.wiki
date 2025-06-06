@@ -27,10 +27,10 @@
   </ul>	
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>XA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA1.</li>
-  	<li><code>XA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-256.</li>
-  	<li><code>XA-384</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-384.</li>
-  	<li><code>XA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-512.</li>
+  	<li><code>SHA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA1.</li>
+  	<li><code>SHA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-384</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-384.</li>
+  	<li><code>SHA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-512.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
   <ul>
@@ -82,7 +82,7 @@
   	<ul>
   	<li><code>true</code>:	Incluirase o atributo SigningCertificateV2 na firma.</li>
   	<li><code>false</code> (Ou outro valor):	Incluirase o atributo SigningCertificate na firma.</li>
-  	<li>Sen especificar:	Incluirase SigningCertificate se a firma utiliza un algoritmo de firma XA1 e SigningCertificateV2 para o resto de algoritmos.</li>
+  	<li>Sen especificar:	Incluirase SigningCertificate se a firma utiliza un algoritmo de firma SHA1 e SigningCertificateV2 para o resto de algoritmos.</li>
 	</ul>
   </ul>
   
@@ -105,10 +105,10 @@
   </ul>
   <li style="margin-top: 10pt"><code>precalculatedHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>XA1</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo XA1.</li>
-  	<li><code>XA-256</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo XA-256.</li>
-  	<li><code>XA-384</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo XA-284.</li>
-  	<li><code>XA-512</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo XA-512.</li>
+  	<li><code>SHA1</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo SHA1.</li>
+  	<li><code>SHA-256</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-384</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo SHA-284.</li>
+  	<li><code>SHA-512</code>: Indica que as pegadas dixitais dos datos referenciados no manifest calculáronse mediante o algoritmo SHA-512.</li>
 	</ul>
 <li style="margin-top: 10pt"><code>md<i><b>n</b></i></code>:</li>
   <ul>
@@ -164,10 +164,10 @@
   </ul>	
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>XA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA1.</li>
-  	<li><code>XA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-256.</li>
-  	<li><code>XA-384</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-384.</li>
-  	<li><code>XA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-512.</li>
+  	<li><code>SHA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA1.</li>
+  	<li><code>SHA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-512.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
   <ul>
@@ -199,9 +199,9 @@
   </ul>	
   <li style="margin-top: 10pt"><code>referencesDigestMethod</code>:</li>
   	<ul>
-  	<li><code>http://www.w3.org/2000/09/xmldsig#xa1</code>:	Usa o algoritmo XA1 para o cálculo das pegadas dixitais das referencias XML asinadas.</li>
-  	<li><code>http://www.w3.org/2001/04/xmlenc#xa256</code>:	Usa o algoritmo XA-256 para o cálculo das pegadas dixitais das referencias XML asinadas.</li>
-  	<li><code>http://www.w3.org/2001/04/xmlenc#xa512</code>:	Usa o algoritmo XA-512 para o cálculo das pegadas dixitais das referencias XML asinadas. Este é o comportamento por defecto.</li>
+  	<li><code>http://www.w3.org/2000/09/xmldsig#SHA1</code>:	Usa o algoritmo SHA1 para o cálculo das pegadas dixitais das referencias XML asinadas.</li>
+  	<li><code>http://www.w3.org/2001/04/xmlenc#xa256</code>:	Usa o algoritmo SHA-256 para o cálculo das pegadas dixitais das referencias XML asinadas.</li>
+  	<li><code>http://www.w3.org/2001/04/xmlenc#xa512</code>:	Usa o algoritmo SHA-512 para o cálculo das pegadas dixitais das referencias XML asinadas. Este é o comportamento por defecto.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>mimeType</code>:</li>
   <ul>
@@ -348,10 +348,10 @@
   </ul>	
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>XA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA1.</li>
-  	<li><code>XA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-256.</li>
-  	<li><code>XA-384</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-384.</li>
-  	<li><code>XA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-512.</li>
+  	<li><code>SHA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA1.</li>
+  	<li><code>SHA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-512.</li>
 	</ul>
   </ul>
 
@@ -578,10 +578,10 @@
   </ul>
   <li style="margin-top: 10pt"><code>policyIdentifierHashAlgorithm</code>:</li>
   	<ul>
-  	<li><code>XA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA1.</li>
-  	<li><code>XA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-256.</li>
-  	<li><code>XA-384</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-384.</li>
-  	<li><code>XA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo XA-512.</li>
+  	<li><code>SHA1</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA1.</li>
+  	<li><code>SHA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-256</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-256.</li>
+  	<li><code>SHA-512</code>:	Indica que a pegada dixital indicada no parámetro policyIdentifierHash calculouse mediante o algoritmo SHA-512.</li>
 	</ul>
   <li style="margin-top: 10pt"><code>policyQualifier</code>:</li>
   <ul>
@@ -617,7 +617,7 @@
   <ul>
   	<li><code>true</code>: Utilízase o atributo signingCertificateV2 nas firmas.</li>
   	<li><code>false</code>: Utilízase o atributo signingCertificateV1 nas firmas.</li>
-  	<li>Se omite: Utilízase o atributo signingCertificateV1 nas firmas XA1withRSA e signingCertificateV2 no resto.</li>
+  	<li>Se omite: Utilízase o atributo signingCertificateV1 nas firmas SHA1withRSA e signingCertificateV2 no resto.</li>
   </ul>
   <li style="margin-top: 10pt"><code>signReservedSize</code>:</li>
   <ul>
@@ -627,7 +627,7 @@
   <ul>
   	<li><code>true</code>: Utilízase o atributo signingCertificateV2 nas firmas.</li>
   	<li><code>false</code>: Utilízase o atributo signingCertificateV1 nas firmas.</li>
-  	<li>Se omite: Utilízase o atributo signingCertificateV1 nas firmas XA1withRSA e signingCertificateV2 no resto.</li>
+  	<li>Se omite: Utilízase o atributo signingCertificateV1 nas firmas SHA1withRSA e signingCertificateV2 no resto.</li>
   </ul>
   <li style="margin-top: 10pt"><code>allowShadowAttack</code>:</li>
   <ul>
